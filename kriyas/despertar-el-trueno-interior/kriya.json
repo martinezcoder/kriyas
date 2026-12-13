@@ -1,0 +1,1807 @@
+{
+  "titulo": "Despertar nuestro trueno interior",
+  "subtitulo": "Apoyo, movimiento de la columna y escucha interior",
+  "archivo_pdf": "Despertar_nuestro_trueno_interior_Guia_A4.pdf",
+  "pie_laminas": "Secuencia de práctica. Tiempos aproximados.",
+  "nota_anatomia": "Movimientos, respiración y anatomía aplicada.",
+  "introduccion": [
+    {
+      "titulo": "Una práctica de apoyo y escucha",
+      "texto": "La sesión comienza con un centrado en postura fácil y movilidad de pie. Continúa con una serie que combina piernas, columna, brazos y mudras. La respiración marca el ritmo y la meditación en silencio recoge el trabajo previo."
+    },
+    {
+      "titulo": "La serie y sus adaptaciones",
+      "texto": "La secuencia procede de Surat Shabd Yoga. Esta práctica conserva la serie de silla, flexiones, torsiones, candados de oso, elevaciones y arco. Añade un calentamiento, el Yoni Mudra antes de la meditación y una relajación final. Los tiempos se ajustan a esta práctica [1,2]."
+    },
+    {
+      "titulo": "Enfoque energético",
+      "texto": "En el marco tradicional, la atención parte de los centros inferiores, pasa por el corazón y llega a la coronilla. El trueno interior alude a la escucha que surge al reducir estímulos. La glándula pineal participa en los ritmos circadianos mediante la melatonina [1,4]."
+    },
+    {
+      "titulo": "Recorrido y ritmo",
+      "texto": "Reserva aproximadamente 58 minutos con las pausas y transiciones. Las flexiones y torsiones de la serie usan en ocasiones Sat al inhalar y Nam al exhalar. La respiración larga y profunda conecta la postura, el ritmo y la atención [2,3]."
+    },
+    {
+      "titulo": "Ajustes de práctica",
+      "texto": "Reduce el recorrido en la silla y el arco si pierdes estabilidad o comodidad. Usa una manta, bloques firmes o una cinta cuando haga falta. Cambia la respiración de fuego por un aliento tranquilo si aparece mareo. Puedes omitir las retenciones y realizar el Yoni Mudra en postura fácil, con contacto muy ligero [2,9]."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "trueno-01",
+      "titulo": "Postura fácil y apertura",
+      "grupo": "Apertura",
+      "tiempo": "≈ 5 min",
+      "practica": "Sigue la pauta común de apertura.",
+      "laminas": [
+        {
+          "pose": "trueno-meditar",
+          "titulo": "Postura fácil y apertura",
+          "instruccion": "Sigue el ritmo de la práctica.",
+          "respiracion": "Mantén un aliento cómodo."
+        }
+      ],
+      "energia": "Es una práctica común de la secuencia.",
+      "anatomia": {
+        "articulaciones": "En postura fácil se flexionan ambas caderas y rodillas.",
+        "fases": [
+          {
+            "nombre": "Respirar",
+            "motores": "Diafragma.",
+            "sinergistas": "Intercostales externos.",
+            "contraccion": "Cíclica durante la inspiración."
+          }
+        ],
+        "estabilizadores": "El apoyo de la pelvis o del tronco reduce la necesidad de sostén.",
+        "elongacion": "La amplitud se ajusta a la comodidad.",
+        "respiracion": "Continúa con un ritmo cómodo.",
+        "ajustes": "Usa un soporte si te resulta más cómodo.",
+        "consigna": "Deja que el aliento fluya."
+      }
+    },
+    {
+      "id": "trueno-02",
+      "titulo": "Apertura de pecho y columna",
+      "grupo": "Calentamiento",
+      "tiempo": "≈ 1 min 15 s",
+      "practica": "Entrelaza los dedos, gira las palmas hacia el techo y alarga los brazos. Abre el pecho con un arco suave. Después redondea el tronco hacia delante, acercando el mentón.",
+      "laminas": [
+        {
+          "pose": "trueno-pecho-de-pie",
+          "titulo": "Apertura de pecho y columna",
+          "instruccion": "Sigue el ritmo de la práctica.",
+          "respiracion": "Mantén un aliento cómodo."
+        }
+      ],
+      "energia": "La alternancia entre expansión y recogimiento lleva la atención al pecho y al abdomen.",
+      "anatomia": {
+        "articulaciones": "Elevación de hombros y extensión del tronco al abrir. Flexión torácica y ligera flexión de cadera al redondear.",
+        "fases": [
+          {
+            "nombre": "Apertura",
+            "motores": "Iliocostal y longísimo extienden el tronco.",
+            "sinergistas": "Deltoides anterior y serrato anterior mantienen los brazos arriba.",
+            "contraccion": "Concéntrica al abrir, isométrica si se sostiene."
+          },
+          {
+            "nombre": "Redondeo",
+            "motores": "Recto abdominal y oblicuos acompañan el cierre.",
+            "sinergistas": "La gravedad ayuda; los erectores pueden graduar el descenso.",
+            "contraccion": "Freno excéntrico posterior según el rango."
+          }
+        ],
+        "estabilizadores": "Glúteo mayor y pared abdominal pueden contener el exceso de extensión lumbar.",
+        "elongacion": "Recto abdominal al abrir; erectores al redondear, con o sin freno activo.",
+        "respiracion": "El diafragma y los intercostales externos acompañan la apertura. La pared abdominal dosifica la salida de aire [5].",
+        "ajustes": "Un arco más corto limita el desplazamiento pélvico hacia delante.",
+        "consigna": "Mantén un rango que te deje respirar con comodidad.",
+        "evidencia": "Inferencia biomecánica. [5,10]"
+      },
+      "figuras_anatomicas": [
+        {
+          "pie": "Funciones musculares orientativas para la ejecución descrita.",
+          "paneles": [
+            {
+              "pose": "trueno-pecho-de-pie",
+              "fase": "Apertura y redondeo",
+              "musculos": [
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "motor",
+                  "marca": [
+                    38,
+                    246
+                  ],
+                  "trazos": [
+                    [
+                      77,
+                      252,
+                      101,
+                      315,
+                      19
+                    ]
+                  ]
+                },
+                {
+                  "musculo": "Deltoides anterior",
+                  "funcion": "sinergista",
+                  "marca": [
+                    106,
+                    137
+                  ],
+                  "trazos": [
+                    [
+                      77,
+                      189,
+                      111,
+                      160,
+                      24
+                    ]
+                  ]
+                },
+                {
+                  "musculo": "Recto abdominal",
+                  "funcion": "motor",
+                  "marca": [
+                    351,
+                    303
+                  ],
+                  "trazos": [
+                    [
+                      274,
+                      235,
+                      274,
+                      292,
+                      19
+                    ]
+                  ],
+                  "proyeccion": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trueno-03",
+      "titulo": "Bisagra con brazos largos",
+      "grupo": "Calentamiento",
+      "tiempo": "≈ 1 min 15 s",
+      "practica": "Eleva los brazos y abre el pecho suavemente. Luego lleva la pelvis hacia atrás e inclínate desde las caderas, con los brazos hacia delante y las palmas juntas.",
+      "laminas": [
+        {
+          "pose": "trueno-bisagra",
+          "titulo": "Bisagra con brazos largos",
+          "instruccion": "Sigue el ritmo de la práctica.",
+          "respiracion": "Mantén un aliento cómodo."
+        }
+      ],
+      "energia": "La respiración enlaza la expansión y la sensación de apoyo en los pies.",
+      "anatomia": {
+        "articulaciones": "Flexión de cadera y elevación de brazos durante la bisagra. El tronco conserva una línea larga.",
+        "fases": [
+          {
+            "nombre": "Descenso",
+            "motores": "La gravedad flexiona la cadera.",
+            "sinergistas": "Glúteo mayor e isquiotibiales dosifican la inclinación.",
+            "contraccion": "Excéntrica de extensores de cadera."
+          },
+          {
+            "nombre": "Regreso",
+            "motores": "Glúteo mayor y porción larga del bíceps femoral extienden la cadera.",
+            "sinergistas": "Iliocostal y longísimo sostienen la columna.",
+            "contraccion": "Concéntrica de cadera, isométrica vertebral si conserva su forma."
+          }
+        ],
+        "estabilizadores": "Serrato anterior y trapecio superior e inferior sostienen la rotación superior escapular.",
+        "elongacion": "Semitendinoso, semimembranoso y cabeza larga del bíceps femoral en flexión de cadera con rodilla poco flexionada.",
+        "respiracion": "Diafragma al subir. Oblicuos acompañan la exhalación al inclinarse [5].",
+        "ajustes": "Acortar la bajada permite conservar el movimiento en la cadera.",
+        "consigna": "Mantén un rango que te deje respirar con comodidad.",
+        "evidencia": "La EMG de los erectores en flexión sostenida en laboratorio es una referencia indirecta [11]."
+      },
+      "figuras_anatomicas": [
+        {
+          "pie": "Funciones musculares orientativas para la ejecución descrita.",
+          "paneles": [
+            {
+              "pose": "trueno-bisagra",
+              "fase": "Bisagra",
+              "musculos": [
+                {
+                  "musculo": "Glúteo mayor",
+                  "funcion": "motor",
+                  "marca": [
+                    225,
+                    217
+                  ],
+                  "trazos": [
+                    [
+                      254,
+                      262,
+                      272,
+                      308,
+                      34
+                    ]
+                  ]
+                },
+                {
+                  "musculo": "Isquiotibiales",
+                  "funcion": "elongación",
+                  "marca": [
+                    313,
+                    388
+                  ],
+                  "trazos": [
+                    [
+                      266,
+                      342,
+                      284,
+                      428,
+                      28
+                    ]
+                  ]
+                },
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "estabilizador",
+                  "marca": [
+                    366,
+                    200
+                  ],
+                  "trazos": [
+                    [
+                      272,
+                      256,
+                      372,
+                      256,
+                      23
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trueno-04",
+      "titulo": "Flexiones de pie y manos detrás",
+      "grupo": "Calentamiento",
+      "tiempo": "≈ 2 min + ≈ 35 s",
+      "practica": "Alarga los brazos. Inclínate a un lado, vuelve y cambia. Lleva la cadera en sentido contrario. Completa el ciclo con una apertura suave y una flexión hacia delante.",
+      "laminas": [
+        {
+          "pose": "trueno-laterales-de-pie",
+          "titulo": "Flexiones de pie y manos detrás",
+          "instruccion": "Sigue el ritmo de la práctica.",
+          "respiracion": "Mantén un aliento cómodo."
+        }
+      ],
+      "energia": "El movimiento alterna la expansión lateral de las costillas con una fase de recogimiento.",
+      "anatomia": {
+        "articulaciones": "Inclinación toracolumbar y desplazamiento pélvico. El sostén final combina flexión de cadera y extensión glenohumeral.",
+        "fases": [
+          {
+            "nombre": "Inclinación",
+            "motores": "La gravedad contribuye; oblicuos y cuadrado lumbar regulan el recorrido.",
+            "sinergistas": "Glúteos medios controlan el desplazamiento pélvico.",
+            "contraccion": "Freno excéntrico del costado opuesto; retorno concéntrico."
+          },
+          {
+            "nombre": "Sostén final",
+            "motores": "Deltoides posterior eleva los brazos detrás; la gravedad sostiene la flexión.",
+            "sinergistas": "Trapecio medio y romboides regulan la posición escapular.",
+            "contraccion": "Predomina el sostén isométrico de los brazos."
+          }
+        ],
+        "estabilizadores": "Glúteo medio y sóleo ayudan a conservar el apoyo de ambos pies.",
+        "elongacion": "Oblicuos del lado convexo; isquiotibiales en la flexión final y deltoides anterior con extensión del brazo.",
+        "respiracion": "Las costillas del lado convexo tienen margen para expandirse. Evita bloquear el aliento al sostener [5].",
+        "ajustes": "El agarre puede hacerse con una cinta más larga para reducir la extensión de hombros.",
+        "consigna": "Mantén un rango que te deje respirar con comodidad.",
+        "evidencia": "La EMG de inclinación en otros apoyos orienta la lectura de oblicuos [7]."
+      },
+      "figuras_anatomicas": [
+        {
+          "pie": "Funciones musculares orientativas para la ejecución descrita.",
+          "paneles": [
+            {
+              "pose": "trueno-laterales-de-pie",
+              "fase": "Flexión lateral",
+              "musculos": [
+                {
+                  "musculo": "Oblicuos",
+                  "funcion": "motor",
+                  "marca": [
+                    198,
+                    233
+                  ],
+                  "trazos": [
+                    [
+                      149,
+                      216,
+                      164,
+                      281,
+                      25
+                    ]
+                  ],
+                  "proyeccion": true
+                },
+                {
+                  "musculo": "Glúteo medio",
+                  "funcion": "estabilizador",
+                  "marca": [
+                    94,
+                    303
+                  ],
+                  "trazos": [
+                    [
+                      129,
+                      292,
+                      134,
+                      346,
+                      25
+                    ]
+                  ],
+                  "proyeccion": true
+                }
+              ]
+            },
+            {
+              "pose": "trueno-manos-detras",
+              "fase": "Sostén de manos",
+              "musculos": [
+                {
+                  "musculo": "Deltoides posterior",
+                  "funcion": "motor",
+                  "marca": [
+                    175,
+                    172
+                  ],
+                  "trazos": [
+                    [
+                      149,
+                      201,
+                      169,
+                      229,
+                      20
+                    ]
+                  ]
+                },
+                {
+                  "musculo": "Isquiotibiales",
+                  "funcion": "elongación",
+                  "marca": [
+                    30,
+                    309
+                  ],
+                  "trazos": [
+                    [
+                      83,
+                      229,
+                      86,
+                      344,
+                      17
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trueno-05",
+      "titulo": "Marcha cruzada",
+      "grupo": "Calentamiento",
+      "tiempo": "≈ 1 min 40 s",
+      "practica": "Levanta una rodilla y el brazo contrario. Baja con control y cambia de lado. Deja que los pies vuelvan bajo la pelvis.",
+      "laminas": [
+        {
+          "pose": "trueno-marcha",
+          "titulo": "Marcha cruzada",
+          "instruccion": "Sigue el ritmo de la práctica.",
+          "respiracion": "Mantén un aliento cómodo."
+        }
+      ],
+      "energia": "La alternancia lleva la atención del apoyo estable al movimiento coordinado.",
+      "anatomia": {
+        "articulaciones": "En la pierna móvil se flexionan cadera y rodilla. El hombro contrario se flexiona con rotación superior escapular.",
+        "fases": [
+          {
+            "nombre": "Elevar",
+            "motores": "Iliopsoas en el muslo elevado y deltoides anterior en el brazo contrario.",
+            "sinergistas": "Sartorio y serrato anterior acompañan.",
+            "contraccion": "Concéntrica en la elevación."
+          },
+          {
+            "nombre": "Bajar",
+            "motores": "La gravedad devuelve las extremidades.",
+            "sinergistas": "Flexores de cadera y hombro pueden dosificar la bajada.",
+            "contraccion": "Freno excéntrico si se controla el descenso."
+          }
+        ],
+        "estabilizadores": "Glúteo medio de la pierna de apoyo limita la caída de la pelvis. Oblicuos regulan el giro.",
+        "elongacion": "Glúteo mayor del lado que eleva el muslo; dorsal ancho del lado del brazo elevado, según la amplitud.",
+        "respiracion": "El diafragma sostiene la inspiración. Ajusta la velocidad de los pasos al aliento.",
+        "ajustes": "Una elevación menor reduce el balanceo del tronco.",
+        "consigna": "Mantén un rango que te deje respirar con comodidad.",
+        "evidencia": "Inferencia biomecánica. [5,6,10]"
+      },
+      "figuras_anatomicas": [
+        {
+          "pie": "Funciones musculares orientativas para la ejecución descrita.",
+          "paneles": [
+            {
+              "pose": "trueno-marcha",
+              "fase": "Apoyo y elevación",
+              "musculos": [
+                {
+                  "musculo": "Iliopsoas",
+                  "funcion": "motor",
+                  "marca": [
+                    139,
+                    336
+                  ],
+                  "trazos": [
+                    [
+                      115,
+                      311,
+                      115,
+                      356,
+                      20
+                    ]
+                  ],
+                  "proyeccion": true
+                },
+                {
+                  "musculo": "Deltoides anterior",
+                  "funcion": "motor",
+                  "marca": [
+                    20,
+                    220
+                  ],
+                  "trazos": [
+                    [
+                      52,
+                      201,
+                      64,
+                      220,
+                      16
+                    ]
+                  ]
+                },
+                {
+                  "musculo": "Glúteo medio de apoyo",
+                  "funcion": "estabilizador",
+                  "marca": [
+                    187,
+                    369
+                  ],
+                  "trazos": [
+                    [
+                      135,
+                      343,
+                      139,
+                      382,
+                      20
+                    ]
+                  ],
+                  "proyeccion": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trueno-06",
+      "titulo": "Silla con agarre por dentro",
+      "grupo": "Kriya 1",
+      "tiempo": "≈ 1 min 35 s",
+      "practica": "Separa bien los pies, con las puntas un poco hacia fuera. Flexiona las rodillas e inclínate hacia delante. Pasa los brazos por dentro y toma los tobillos o las pantorrillas bajas si llegas con comodidad.",
+      "laminas": [
+        {
+          "pose": "trueno-silla",
+          "titulo": "Silla con agarre por dentro",
+          "instruccion": "Sigue el ritmo de la práctica.",
+          "respiracion": "Mantén un aliento cómodo."
+        }
+      ],
+      "energia": "La base amplia sirve de referencia para trabajar el arraigo, asociado a los centros inferiores de la tradición [1].",
+      "anatomia": {
+        "articulaciones": "Flexión de rodillas y caderas, con abducción y rotación externa de cadera. El agarre añade flexión de los dedos.",
+        "fases": [
+          {
+            "nombre": "Entrada",
+            "motores": "La gravedad baja el peso.",
+            "sinergistas": "Vastos y glúteo mayor frenan la entrada.",
+            "contraccion": "Excéntrica de extensores."
+          },
+          {
+            "nombre": "Sostén y salida",
+            "motores": "Los vastos mantienen las rodillas y el glúteo mayor estabiliza la cadera.",
+            "sinergistas": "Sóleo controla la tibia; la mano mantiene una tracción ligera.",
+            "contraccion": "Isométrica en el sostén; concéntrica en la salida."
+          }
+        ],
+        "estabilizadores": "Glúteo medio y rotadores cortos contribuyen a orientar el fémur. La planta de ambos pies recibe la carga.",
+        "elongacion": "Aductores con la base ampliada; sóleo según el avance de las tibias.",
+        "respiracion": "Respiración costal y diafragmática mientras se sostiene la flexión [5].",
+        "ajustes": "Disminuir la flexión y relajar el agarre ayuda a mantener la trayectoria de rodillas sobre los pies.",
+        "consigna": "Mantén un rango que te deje respirar con comodidad.",
+        "evidencia": "EMG de vasto medial y erectores en sentadillas con cambios de tobillo; variante sin agarre [8]."
+      },
+      "figuras_anatomicas": [
+        {
+          "pie": "Funciones musculares orientativas para la ejecución descrita.",
+          "paneles": [
+            {
+              "pose": "trueno-silla",
+              "fase": "Sostén",
+              "musculos": [
+                {
+                  "musculo": "Vastos",
+                  "funcion": "motor",
+                  "marca": [
+                    109,
+                    558
+                  ],
+                  "trazos": [
+                    [
+                      279,
+                      376,
+                      364,
+                      571,
+                      97
+                    ]
+                  ],
+                  "proyeccion": true
+                },
+                {
+                  "musculo": "Glúteo mayor",
+                  "funcion": "estabilizador",
+                  "marca": [
+                    121,
+                    312
+                  ],
+                  "trazos": [
+                    [
+                      194,
+                      363,
+                      291,
+                      312,
+                      109
+                    ]
+                  ],
+                  "proyeccion": true
+                },
+                {
+                  "musculo": "Aductores",
+                  "funcion": "elongación",
+                  "marca": [
+                    630,
+                    610
+                  ],
+                  "trazos": [
+                    [
+                      679,
+                      584,
+                      715,
+                      649,
+                      73
+                    ]
+                  ],
+                  "proyeccion": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trueno-07",
+      "titulo": "Piernas abiertas · flexión alterna",
+      "grupo": "Kriya 2",
+      "tiempo": "≈ 3 min",
+      "practica": "Abre las piernas en V. Crece en el centro y orienta el pecho hacia una pierna antes de bajar. Vuelve y cambia de lado.",
+      "laminas": [
+        {
+          "pose": "trueno-diagonales",
+          "titulo": "Piernas abiertas · flexión alterna",
+          "instruccion": "Sigue el ritmo de la práctica.",
+          "respiracion": "Mantén un aliento cómodo."
+        }
+      ],
+      "energia": "La práctica tradicional sitúa la atención en la base y en la libertad para dirigir el movimiento desde la pelvis [1].",
+      "anatomia": {
+        "articulaciones": "Abducción de caderas con rodillas extendidas. La diagonal combina flexión de cadera y giro del tronco.",
+        "fases": [
+          {
+            "nombre": "Descenso",
+            "motores": "La gravedad asiste la flexión.",
+            "sinergistas": "Oblicuos orientan el tórax; iliocostal y longísimo pueden frenarlo.",
+            "contraccion": "Excéntrica de los extensores si se regula el descenso."
+          },
+          {
+            "nombre": "Regreso",
+            "motores": "Extensores de cadera y columna recuperan el eje.",
+            "sinergistas": "Los oblicuos deshacen el giro.",
+            "contraccion": "Concéntrica al regresar."
+          }
+        ],
+        "estabilizadores": "Apoyos isquiáticos y multífidos regulan el giro. Los vastos pueden mantener las rodillas extendidas.",
+        "elongacion": "Isquiotibiales de la pierna hacia la que se inclina y aductores según la apertura.",
+        "respiracion": "La exhalación acompaña el descenso; permite expansión costal al volver.",
+        "ajustes": "Una manta eleva la pelvis y facilita la bisagra con menos flexión lumbar.",
+        "consigna": "Mantén un rango que te deje respirar con comodidad.",
+        "evidencia": "Inferencia biomecánica. [5,6]"
+      },
+      "figuras_anatomicas": [
+        {
+          "pie": "Funciones musculares orientativas para la ejecución descrita.",
+          "paneles": [
+            {
+              "pose": "trueno-diagonales",
+              "fase": "Flexión hacia una pierna",
+              "musculos": [
+                {
+                  "musculo": "Erectores espinales · freno",
+                  "funcion": "motor",
+                  "marca": [
+                    283,
+                    121
+                  ],
+                  "trazos": [
+                    [
+                      213,
+                      167,
+                      263,
+                      196,
+                      25
+                    ]
+                  ],
+                  "proyeccion": true
+                },
+                {
+                  "musculo": "Isquiotibiales",
+                  "funcion": "elongación",
+                  "marca": [
+                    114,
+                    190
+                  ],
+                  "trazos": [
+                    [
+                      104,
+                      242,
+                      188,
+                      247,
+                      25
+                    ]
+                  ],
+                  "proyeccion": true
+                },
+                {
+                  "musculo": "Aductores",
+                  "funcion": "elongación",
+                  "marca": [
+                    352,
+                    293
+                  ],
+                  "trazos": [
+                    [
+                      283,
+                      247,
+                      327,
+                      253,
+                      25
+                    ]
+                  ],
+                  "proyeccion": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trueno-08",
+      "titulo": "Flexiones espinales en postura fácil",
+      "grupo": "Kriya 3",
+      "tiempo": "≈ 1 min 35 s",
+      "practica": "Con las manos en las piernas, abre el pecho hacia delante y después redondea la espalda. Deja que la pelvis acompañe el movimiento y mantén la cabeza estable.",
+      "laminas": [
+        {
+          "pose": "trueno-flexiones-espinales",
+          "titulo": "Flexiones espinales en postura fácil",
+          "instruccion": "Sigue el ritmo de la práctica.",
+          "respiracion": "Mantén un aliento cómodo."
+        }
+      ],
+      "energia": "La alternancia con Sat Nam sostiene una atención continua al eje de la columna [1].",
+      "anatomia": {
+        "articulaciones": "Anteversión y retroversión pélvicas con extensión y flexión vertebral. La cabeza queda cerca del eje.",
+        "fases": [
+          {
+            "nombre": "Abrir",
+            "motores": "Iliocostal y longísimo extienden el tronco.",
+            "sinergistas": "La tracción suave de las manos facilita el gesto.",
+            "contraccion": "Concéntrica posterior."
+          },
+          {
+            "nombre": "Redondear",
+            "motores": "Recto abdominal y oblicuos acompañan la retroversión.",
+            "sinergistas": "Los extensores pueden graduar el recorrido.",
+            "contraccion": "Concéntrica abdominal y posible freno excéntrico posterior."
+          }
+        ],
+        "estabilizadores": "Flexores cervicales profundos y multífidos limitan oscilaciones fuera del plano.",
+        "elongacion": "Abdominales en apertura; extensores espinales al redondear.",
+        "respiracion": "Al inhalar desciende el diafragma y se expanden las costillas. El cierre abdominal acompaña la espiración.",
+        "ajustes": "Acortar el gesto y mantener la nuca larga reduce la compensación cervical.",
+        "consigna": "Mantén un rango que te deje respirar con comodidad.",
+        "evidencia": "La investigación EMG citada analiza otros ejercicios de tronco [7]."
+      },
+      "figuras_anatomicas": [
+        {
+          "pie": "Funciones musculares orientativas para la ejecución descrita.",
+          "paneles": [
+            {
+              "pose": "trueno-flexiones-espinales",
+              "fase": "Abrir y redondear",
+              "musculos": [
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "motor",
+                  "marca": [
+                    219,
+                    184
+                  ],
+                  "trazos": [
+                    [
+                      180,
+                      154,
+                      180,
+                      257,
+                      21
+                    ]
+                  ]
+                },
+                {
+                  "musculo": "Recto abdominal",
+                  "funcion": "motor",
+                  "marca": [
+                    351,
+                    201
+                  ],
+                  "trazos": [
+                    [
+                      346,
+                      223,
+                      360,
+                      270,
+                      21
+                    ]
+                  ],
+                  "proyeccion": true
+                },
+                {
+                  "musculo": "Flexores cervicales profundos",
+                  "funcion": "estabilizador",
+                  "marca": [
+                    458,
+                    111
+                  ],
+                  "trazos": [
+                    [
+                      399,
+                      175,
+                      424,
+                      158,
+                      13
+                    ]
+                  ],
+                  "proyeccion": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trueno-09",
+      "titulo": "Torsiones con manos en los hombros",
+      "grupo": "Kriya 4",
+      "tiempo": "≈ 1 min 40 s",
+      "practica": "Pon las manos en los hombros con los pulgares hacia atrás y los codos abiertos. Gira a la izquierda y a la derecha manteniendo el peso sobre ambos isquiones.",
+      "laminas": [
+        {
+          "pose": "trueno-torsiones-espinales",
+          "titulo": "Torsiones con manos en los hombros",
+          "instruccion": "Sigue el ritmo de la práctica.",
+          "respiracion": "Mantén un aliento cómodo."
+        }
+      ],
+      "energia": "La voz mental y el giro sincronizado orientan la atención hacia el pecho [1].",
+      "anatomia": {
+        "articulaciones": "Rotación torácica con hombros abducidos y codos flexionados. Pelvis relativamente estable.",
+        "fases": [
+          {
+            "nombre": "Giro izquierdo",
+            "motores": "Oblicuo externo derecho e interno izquierdo orientan el giro del tórax sobre la pelvis.",
+            "sinergistas": "Rotadores segmentarios acompañan.",
+            "contraccion": "Concéntrica al iniciar."
+          },
+          {
+            "nombre": "Giro derecho",
+            "motores": "Oblicuo externo izquierdo e interno derecho inician el giro contrario.",
+            "sinergistas": "Los rotadores del lado opuesto pueden frenar.",
+            "contraccion": "Alterna aceleración concéntrica y freno excéntrico."
+          }
+        ],
+        "estabilizadores": "Multífidos y musculatura escapular mantienen el eje y la altura de los codos.",
+        "elongacion": "Pared abdominal del sentido contrario, según la amplitud y la posición del tórax.",
+        "respiracion": "La fase izquierda coincide con la inspiración y la derecha con la espiración. Deja expandir las costillas [5].",
+        "ajustes": "Reduce el giro de la cabeza si adelanta al tórax. Bajar un poco los codos alivia los hombros.",
+        "consigna": "Mantén un rango que te deje respirar con comodidad.",
+        "evidencia": "Inferencia biomecánica para esta variante. [5,10]"
+      },
+      "figuras_anatomicas": [
+        {
+          "pie": "Funciones musculares orientativas para la ejecución descrita.",
+          "paneles": [
+            {
+              "pose": "trueno-torsiones-espinales",
+              "fase": "Giro alterno",
+              "musculos": [
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "motor",
+                  "marca": [
+                    63,
+                    251
+                  ],
+                  "trazos": [
+                    [
+                      101,
+                      216,
+                      143,
+                      266,
+                      23
+                    ]
+                  ],
+                  "proyeccion": true
+                },
+                {
+                  "musculo": "Deltoides",
+                  "funcion": "estabilizador",
+                  "marca": [
+                    323,
+                    135
+                  ],
+                  "trazos": [
+                    [
+                      296,
+                      139,
+                      307,
+                      162,
+                      19
+                    ]
+                  ]
+                },
+                {
+                  "musculo": "Multífidos",
+                  "funcion": "estabilizador",
+                  "marca": [
+                    460,
+                    228
+                  ],
+                  "trazos": [
+                    [
+                      407,
+                      212,
+                      418,
+                      259,
+                      15
+                    ]
+                  ],
+                  "proyeccion": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trueno-10",
+      "titulo": "Candado de oso ante el pecho",
+      "grupo": "Kriya 5",
+      "tiempo": "≈ 2 min 30 s",
+      "practica": "Engancha los dedos frente al pecho. Orienta la palma derecha hacia ti y la izquierda hacia delante. Tira hacia ambos lados sin separar las manos y lleva la atención al entrecejo.",
+      "laminas": [
+        {
+          "pose": "trueno-candado-corazon",
+          "titulo": "Candado de oso ante el pecho",
+          "instruccion": "Sigue el ritmo de la práctica.",
+          "respiracion": "Mantén un aliento cómodo."
+        }
+      ],
+      "energia": "El gesto lleva la atención al corazón y al entrecejo en la lectura tradicional de la kriya [1].",
+      "anatomia": {
+        "articulaciones": "Codos flexionados, antebrazos en orientaciones opuestas y flexión de las articulaciones de los dedos.",
+        "fases": [
+          {
+            "nombre": "Tracción",
+            "motores": "Flexores superficial y profundo de los dedos aseguran el enganche.",
+            "sinergistas": "Deltoides posterior y trapecio medio transmiten la tracción.",
+            "contraccion": "Isométrica mientras ambos lados se equilibran."
+          }
+        ],
+        "estabilizadores": "Extensores de muñeca y manguito rotador limitan la pérdida de alineación.",
+        "elongacion": "El pectoral mayor puede ganar longitud si los brazos se abren sin adelantar los hombros.",
+        "respiracion": "El diafragma e intercostales conservan el movimiento respiratorio frente al sostén del tronco.",
+        "ajustes": "Reducir la fuerza si suben los hombros o la muñeca se desvía.",
+        "consigna": "Mantén un rango que te deje respirar con comodidad.",
+        "evidencia": "Inferencia biomecánica. [5,10]"
+      },
+      "figuras_anatomicas": [
+        {
+          "pie": "Funciones musculares orientativas para la ejecución descrita.",
+          "paneles": [
+            {
+              "pose": "trueno-candado-corazon",
+              "fase": "Tracción sostenida",
+              "musculos": [
+                {
+                  "musculo": "Flexores de dedos",
+                  "funcion": "motor",
+                  "marca": [
+                    472,
+                    125
+                  ],
+                  "trazos": [
+                    [
+                      448,
+                      244,
+                      478,
+                      261,
+                      38
+                    ]
+                  ],
+                  "proyeccion": true
+                },
+                {
+                  "musculo": "Deltoides posterior",
+                  "funcion": "sinergista",
+                  "marca": [
+                    42,
+                    157
+                  ],
+                  "trazos": [
+                    [
+                      91,
+                      212,
+                      121,
+                      233,
+                      33
+                    ]
+                  ],
+                  "proyeccion": true
+                },
+                {
+                  "musculo": "Extensores de muñeca",
+                  "funcion": "estabilizador",
+                  "marca": [
+                    188,
+                    315
+                  ],
+                  "trazos": [
+                    [
+                      260,
+                      244,
+                      224,
+                      261,
+                      22
+                    ]
+                  ],
+                  "proyeccion": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trueno-11",
+      "titulo": "Candado de oso sobre la coronilla",
+      "grupo": "Kriya 6",
+      "tiempo": "≈ 2 min",
+      "practica": "Mantén el mismo candado unos diez centímetros por encima de la coronilla. Deja espacio entre los hombros y las orejas y dirige la atención arriba.",
+      "laminas": [
+        {
+          "pose": "trueno-candado-coronilla",
+          "titulo": "Candado de oso sobre la coronilla",
+          "instruccion": "Sigue el ritmo de la práctica.",
+          "respiracion": "Mantén un aliento cómodo."
+        }
+      ],
+      "energia": "El cambio de altura desplaza la atención del pecho a la coronilla en la práctica tradicional [1].",
+      "anatomia": {
+        "articulaciones": "Elevación humeral con rotación superior escapular; codos flexionados, dedos enganchados.",
+        "fases": [
+          {
+            "nombre": "Elevar y sostener",
+            "motores": "Deltoides anterior y medio elevan el brazo.",
+            "sinergistas": "Serrato anterior y trapecio superior e inferior orientan la escápula.",
+            "contraccion": "Concéntrica al subir e isométrica al sostener."
+          },
+          {
+            "nombre": "Descenso",
+            "motores": "La gravedad ayuda a bajar el brazo.",
+            "sinergistas": "Los elevadores escapulares y glenohumerales frenan.",
+            "contraccion": "Excéntrica durante un descenso activo."
+          }
+        ],
+        "estabilizadores": "Flexores de dedos conservan el candado. Multífidos y oblicuos regulan el tronco.",
+        "elongacion": "Dorsal ancho y redondo mayor según el grado de elevación humeral.",
+        "respiracion": "Sigue el ritmo del diafragma sin expandir en exceso las costillas inferiores.",
+        "ajustes": "Bajar la altura del agarre ayuda si se arquea la zona lumbar.",
+        "consigna": "Mantén un rango que te deje respirar con comodidad.",
+        "evidencia": "Inferencia biomecánica. [5,10]"
+      },
+      "figuras_anatomicas": [
+        {
+          "pie": "Funciones musculares orientativas para la ejecución descrita.",
+          "paneles": [
+            {
+              "pose": "trueno-candado-coronilla",
+              "fase": "Brazos arriba",
+              "musculos": [
+                {
+                  "musculo": "Deltoides",
+                  "funcion": "motor",
+                  "marca": [
+                    67,
+                    251
+                  ],
+                  "trazos": [
+                    [
+                      134,
+                      198,
+                      151,
+                      239,
+                      25
+                    ]
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "sinergista",
+                  "marca": [
+                    281,
+                    274
+                  ],
+                  "trazos": [
+                    [
+                      247,
+                      245,
+                      268,
+                      297,
+                      21
+                    ]
+                  ],
+                  "proyeccion": true
+                },
+                {
+                  "musculo": "Flexores de dedos",
+                  "funcion": "estabilizador",
+                  "marca": [
+                    210,
+                    105
+                  ],
+                  "trazos": [
+                    [
+                      189,
+                      47,
+                      210,
+                      47,
+                      21
+                    ]
+                  ],
+                  "proyeccion": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trueno-12",
+      "titulo": "Elevación de pelvis con piernas largas",
+      "grupo": "Kriya 7",
+      "tiempo": "≈ 35 s",
+      "practica": "Siéntate con las piernas juntas y largas. Presiona con ambas manos junto a las caderas, aligera o eleva la pelvis y vuelve a apoyarla con control.",
+      "laminas": [
+        {
+          "pose": "trueno-elevacion-pelvis",
+          "titulo": "Elevación de pelvis con piernas largas",
+          "instruccion": "Sigue el ritmo de la práctica.",
+          "respiracion": "Mantén un aliento cómodo."
+        }
+      ],
+      "energia": "El ejercicio vuelve al apoyo antes de proseguir con la flexión y el arco [1].",
+      "anatomia": {
+        "articulaciones": "Empuje en cadena cerrada del miembro superior, con codos extendidos y piernas largas.",
+        "fases": [
+          {
+            "nombre": "Subir",
+            "motores": "Tríceps sostiene la extensión del codo y pectoral menor y dorsal ancho pueden contribuir al empuje escapular.",
+            "sinergistas": "Serrato anterior fija la escápula a la caja torácica.",
+            "contraccion": "Isométrica de codos si ya están extendidos, concéntrica en el ascenso de la pelvis."
+          },
+          {
+            "nombre": "Bajar",
+            "motores": "La gravedad devuelve la pelvis al suelo.",
+            "sinergistas": "El mismo apoyo del brazo desacelera el descenso.",
+            "contraccion": "Freno excéntrico según la distancia."
+          }
+        ],
+        "estabilizadores": "Oblicuos y transverso regulan la pelvis. Si los talones se despegan, iliopsoas y recto femoral aumentan su papel.",
+        "elongacion": "Isquiotibiales por la combinación de cadera flexionada y rodilla extendida.",
+        "respiracion": "La inspiración acompaña el empuje y la exhalación el descenso.",
+        "ajustes": "Bloques estables pueden reducir la exigencia de muñeca y mejorar el alcance.",
+        "consigna": "Mantén un rango que te deje respirar con comodidad.",
+        "evidencia": "Inferencia biomecánica. [5,6,10]"
+      },
+      "figuras_anatomicas": [
+        {
+          "pie": "Funciones musculares orientativas para la ejecución descrita.",
+          "paneles": [
+            {
+              "pose": "trueno-elevacion-pelvis",
+              "fase": "Empuje de manos",
+              "musculos": [
+                {
+                  "musculo": "Tríceps braquial",
+                  "funcion": "motor",
+                  "marca": [
+                    30,
+                    213
+                  ],
+                  "trazos": [
+                    [
+                      50,
+                      220,
+                      60,
+                      295,
+                      30
+                    ]
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "estabilizador",
+                  "marca": [
+                    140,
+                    178
+                  ],
+                  "trazos": [
+                    [
+                      75,
+                      192,
+                      90,
+                      254,
+                      25
+                    ]
+                  ],
+                  "proyeccion": true
+                },
+                {
+                  "musculo": "Isquiotibiales",
+                  "funcion": "elongación",
+                  "marca": [
+                    261,
+                    439
+                  ],
+                  "trazos": [
+                    [
+                      150,
+                      329,
+                      276,
+                      350,
+                      20
+                    ]
+                  ],
+                  "proyeccion": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trueno-13",
+      "titulo": "Flexión lateral sentada en V",
+      "grupo": "Kriya 8",
+      "tiempo": "≈ 2 min 30 s",
+      "practica": "Abre las piernas en V. Inclina el tronco de lado y lleva la mano de ese lado hacia el pie. Alarga el otro brazo por encima de la cabeza y repite al otro lado.",
+      "laminas": [
+        {
+          "pose": "trueno-laterales-en-v",
+          "titulo": "Flexión lateral sentada en V",
+          "instruccion": "Sigue el ritmo de la práctica.",
+          "respiracion": "Mantén un aliento cómodo."
+        }
+      ],
+      "energia": "La amplitud lateral vuelve a dirigir la atención desde los apoyos hacia las costillas [1].",
+      "anatomia": {
+        "articulaciones": "Abducción de caderas, flexión lateral del tronco y elevación del brazo superior. El pecho conserva orientación anterior.",
+        "fases": [
+          {
+            "nombre": "Inclinarse",
+            "motores": "La gravedad facilita la caída lateral; oblicuos del lado convexo pueden frenar.",
+            "sinergistas": "Cuadrado lumbar y paravertebrales regulan el recorrido.",
+            "contraccion": "Excéntrica en el lado que frena."
+          },
+          {
+            "nombre": "Volver",
+            "motores": "Oblicuos, cuadrado lumbar e iliocostal recuperan el eje.",
+            "sinergistas": "Serrato anterior acompaña el brazo elevado.",
+            "contraccion": "Concéntrica del lado que alza el tronco."
+          }
+        ],
+        "estabilizadores": "Carga isquiática y aductores regulan la apertura; serrato y trapecio sostienen la escápula elevada.",
+        "elongacion": "Oblicuos y dorsal ancho del costado superior; aductores por la V de las piernas.",
+        "respiracion": "La costilla superior puede seguir expandiéndose sin hundirse sobre el muslo.",
+        "ajustes": "Apoyar la mano antes del pie y mantener el otro isquion pesado reduce la rotación.",
+        "consigna": "Mantén un rango que te deje respirar con comodidad.",
+        "evidencia": "La EMG de inclinación del tronco en otros apoyos apoya la función general de los oblicuos [7]."
+      },
+      "figuras_anatomicas": [
+        {
+          "pie": "Funciones musculares orientativas para la ejecución descrita.",
+          "paneles": [
+            {
+              "pose": "trueno-laterales-en-v",
+              "fase": "Inclinación lateral",
+              "musculos": [
+                {
+                  "musculo": "Oblicuos · freno",
+                  "funcion": "motor",
+                  "marca": [
+                    662,
+                    496
+                  ],
+                  "trazos": [
+                    [
+                      845,
+                      454,
+                      809,
+                      565,
+                      43
+                    ]
+                  ],
+                  "proyeccion": true
+                },
+                {
+                  "musculo": "Dorsal ancho",
+                  "funcion": "elongación",
+                  "marca": [
+                    717,
+                    377
+                  ],
+                  "trazos": [
+                    [
+                      937,
+                      282,
+                      845,
+                      394,
+                      51
+                    ]
+                  ],
+                  "proyeccion": true
+                },
+                {
+                  "musculo": "Aductores",
+                  "funcion": "elongación",
+                  "marca": [
+                    1342,
+                    659
+                  ],
+                  "trazos": [
+                    [
+                      1066,
+                      719,
+                      1268,
+                      745,
+                      51
+                    ]
+                  ],
+                  "proyeccion": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trueno-14",
+      "titulo": "Postura del arco",
+      "grupo": "Kriya 9",
+      "tiempo": "≈ 1 min 20 s",
+      "practica": "Túmbate boca abajo, dobla las rodillas y sujeta los tobillos. Empuja los pies hacia atrás y arriba para elevar el pecho. Mantén la mirada algo hacia abajo.",
+      "laminas": [
+        {
+          "pose": "trueno-arco",
+          "titulo": "Postura del arco",
+          "instruccion": "Sigue el ritmo de la práctica.",
+          "respiracion": "Mantén un aliento cómodo."
+        }
+      ],
+      "energia": "El arco precede a la escucha del aliento y de las sensaciones internas durante el descanso [1].",
+      "anatomia": {
+        "articulaciones": "Extensión de cadera y columna, flexión de rodilla, extensión de hombro y agarre de los tobillos.",
+        "fases": [
+          {
+            "nombre": "Elevar",
+            "motores": "Glúteo mayor, isquiotibiales y erectores elevan las piernas y el tórax.",
+            "sinergistas": "Deltoides posterior transmite la tracción al brazo.",
+            "contraccion": "Concéntrica al elevar."
+          },
+          {
+            "nombre": "Sostener y bajar",
+            "motores": "Los extensores sostienen el arco y frenan la bajada.",
+            "sinergistas": "Los flexores de dedos mantienen el agarre.",
+            "contraccion": "Isométrica durante el arco y excéntrica al bajar."
+          }
+        ],
+        "estabilizadores": "Serrato y manguito rotador ayudan a mantener los hombros; el abdomen transmite apoyo al suelo.",
+        "elongacion": "Recto femoral por la extensión de cadera y flexión de rodilla. Pectoral mayor según la posición de hombros.",
+        "respiracion": "La pared abdominal contribuye a la espiración activa de fuego. Con aliento largo, el diafragma sostiene la inspiración [5,9].",
+        "ajustes": "Una elevación menor alivia la extensión lumbar y permite mantener la nuca larga.",
+        "consigna": "Mantén un rango que te deje respirar con comodidad.",
+        "evidencia": "Inferencia biomecánica para el arco con esta pauta respiratoria. [5,6,10]"
+      },
+      "figuras_anatomicas": [
+        {
+          "pie": "Funciones musculares orientativas para la ejecución descrita.",
+          "paneles": [
+            {
+              "pose": "trueno-arco",
+              "fase": "Sostén del arco",
+              "musculos": [
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "motor",
+                  "marca": [
+                    344,
+                    252
+                  ],
+                  "trazos": [
+                    [
+                      281,
+                      255,
+                      360,
+                      225,
+                      20
+                    ]
+                  ]
+                },
+                {
+                  "musculo": "Glúteo mayor",
+                  "funcion": "motor",
+                  "marca": [
+                    186,
+                    306
+                  ],
+                  "trazos": [
+                    [
+                      207,
+                      272,
+                      254,
+                      276,
+                      20
+                    ]
+                  ]
+                },
+                {
+                  "musculo": "Recto femoral",
+                  "funcion": "elongación",
+                  "marca": [
+                    106,
+                    299
+                  ],
+                  "trazos": [
+                    [
+                      106,
+                      255,
+                      201,
+                      282,
+                      24
+                    ]
+                  ],
+                  "proyeccion": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trueno-15",
+      "titulo": "Yoni Mudra",
+      "grupo": "Kriya 10",
+      "tiempo": "≈ 1 min 15 s",
+      "practica": "Elige un asiento estable. La variante usa el talón izquierdo como apoyo y el pie derecho sobre el muslo izquierdo. También sirve medio loto o postura fácil. Lleva los pulgares a los oídos, los índices sobre los párpados sin presionarlos, los medios a la nariz y los dos últimos dedos a los labios.",
+      "laminas": [
+        {
+          "pose": "trueno-yoni",
+          "titulo": "Yoni Mudra",
+          "instruccion": "Sigue el ritmo de la práctica.",
+          "respiracion": "Mantén un aliento cómodo."
+        }
+      ],
+      "energia": "El contacto de las manos reduce estímulos externos y dirige la atención hacia la escucha interior. Es una adaptación de esta práctica [1].",
+      "anatomia": {
+        "articulaciones": "La cadera del pie sobre el muslo se flexiona, abduce y rota externamente. La otra rodilla queda en flexión profunda. Hombros y codos sostienen el contacto de los dedos.",
+        "fases": [
+          {
+            "nombre": "Sostén",
+            "motores": "Deltoides anterior y braquial mantienen las manos ante la cara.",
+            "sinergistas": "Músculos intrínsecos ajustan el contacto de los dedos.",
+            "contraccion": "Isométrica suave de hombro, codo y manos."
+          }
+        ],
+        "estabilizadores": "Erectores espinales conservan la vertical. Serrato anterior y trapecio acompañan el apoyo escapular.",
+        "elongacion": "Aductores de la cadera que se abre; vastos de la pierna que queda con la rodilla más flexionada.",
+        "respiracion": "La inspiración depende del diafragma con las fosas libres. En la pausa se suspende el flujo sin aumentar la presión con los dedos.",
+        "ajustes": "Si el apoyo carga la rodilla o el empeine, cambia a postura fácil. Evita comprimir ojos y oídos.",
+        "consigna": "Mantén un rango que te deje respirar con comodidad.",
+        "evidencia": "Inferencia biomecánica para los apoyos indicados. [5,6,10]"
+      },
+      "figuras_anatomicas": [
+        {
+          "pie": "Funciones musculares orientativas para la ejecución descrita.",
+          "paneles": [
+            {
+              "pose": "trueno-yoni",
+              "fase": "Sostén del mudra",
+              "musculos": [
+                {
+                  "musculo": "Deltoides anterior",
+                  "funcion": "motor",
+                  "marca": [
+                    66,
+                    128
+                  ],
+                  "trazos": [
+                    [
+                      131,
+                      147,
+                      143,
+                      179,
+                      23
+                    ]
+                  ]
+                },
+                {
+                  "musculo": "Braquial",
+                  "funcion": "motor",
+                  "marca": [
+                    358,
+                    137
+                  ],
+                  "trazos": [
+                    [
+                      286,
+                      137,
+                      274,
+                      151,
+                      18
+                    ]
+                  ],
+                  "proyeccion": true
+                },
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "estabilizador",
+                  "marca": [
+                    340,
+                    266
+                  ],
+                  "trazos": [
+                    [
+                      203,
+                      197,
+                      203,
+                      261,
+                      23
+                    ]
+                  ],
+                  "proyeccion": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trueno-16",
+      "titulo": "Meditación en silencio",
+      "grupo": "Meditación",
+      "tiempo": "≈ 3 min 40 s",
+      "practica": "Siéntate en postura fácil con las manos en las rodillas. Quédate en silencio y abre la atención a la amplitud que percibes.",
+      "laminas": [
+        {
+          "pose": "trueno-meditar",
+          "titulo": "Meditación en silencio",
+          "instruccion": "Sigue el ritmo de la práctica.",
+          "respiracion": "Mantén un aliento cómodo."
+        }
+      ],
+      "energia": "La inmensidad y la escucha interior se usan como objetos de contemplación [1].",
+      "anatomia": {
+        "articulaciones": "Caderas flexionadas, abducidas y en rotación externa. Manos apoyadas en las rodillas.",
+        "fases": [
+          {
+            "nombre": "Sostén",
+            "motores": "Iliocostal y longísimo sostienen el tronco cerca de la vertical.",
+            "sinergistas": "Multífidos y pared abdominal ajustan el eje.",
+            "contraccion": "Isométrica de baja intensidad para el sostén del asiento."
+          }
+        ],
+        "estabilizadores": "Los isquiones y el apoyo de las manos reducen las demandas de equilibrio.",
+        "elongacion": "Los aductores pueden ganar longitud por la apertura de las caderas.",
+        "respiracion": "Diafragma e intercostales externos coordinan la inspiración; la espiración en reposo se apoya en el retroceso elástico [5].",
+        "ajustes": "Elevar el asiento o apoyar las rodillas permite ajustar la apertura y la vertical.",
+        "consigna": "Mantén un rango que te deje respirar con comodidad.",
+        "evidencia": "Inferencia biomecánica. [5,6]"
+      },
+      "figuras_anatomicas": [
+        {
+          "pie": "Funciones musculares orientativas para la ejecución descrita.",
+          "paneles": [
+            {
+              "pose": "trueno-meditar",
+              "fase": "Sostén sentado",
+              "musculos": [
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "motor",
+                  "marca": [
+                    274,
+                    250
+                  ],
+                  "trazos": [
+                    [
+                      203,
+                      171,
+                      203,
+                      276,
+                      25
+                    ]
+                  ],
+                  "proyeccion": true
+                },
+                {
+                  "musculo": "Diafragma",
+                  "funcion": "sinergista",
+                  "marca": [
+                    122,
+                    237
+                  ],
+                  "trazos": [
+                    [
+                      169,
+                      215,
+                      241,
+                      215,
+                      21
+                    ]
+                  ],
+                  "proyeccion": true
+                },
+                {
+                  "musculo": "Aductores",
+                  "funcion": "elongación",
+                  "marca": [
+                    181,
+                    394
+                  ],
+                  "trazos": [
+                    [
+                      160,
+                      337,
+                      118,
+                      328,
+                      21
+                    ]
+                  ],
+                  "proyeccion": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trueno-17",
+      "titulo": "Savasana",
+      "grupo": "Relajación",
+      "tiempo": "≈ 5 min 10 s",
+      "practica": "Túmbate boca arriba. Deja caer el peso y gira las palmas hacia arriba.",
+      "laminas": [
+        {
+          "pose": "trueno-savasana",
+          "titulo": "Savasana",
+          "instruccion": "Sigue el ritmo de la práctica.",
+          "respiracion": "Mantén un aliento cómodo."
+        }
+      ],
+      "energia": "Es una práctica común de la secuencia.",
+      "anatomia": {
+        "articulaciones": "En reposo supino, ambas caderas y rodillas quedan cerca de la extensión.",
+        "fases": [
+          {
+            "nombre": "Respirar",
+            "motores": "Diafragma.",
+            "sinergistas": "Intercostales externos.",
+            "contraccion": "Cíclica durante la inspiración."
+          }
+        ],
+        "estabilizadores": "El apoyo de la pelvis o del tronco reduce la necesidad de sostén.",
+        "elongacion": "La amplitud se ajusta a la comodidad.",
+        "respiracion": "Continúa con un ritmo cómodo.",
+        "ajustes": "Usa un soporte si te resulta más cómodo.",
+        "consigna": "Deja que el aliento fluya."
+      }
+    },
+    {
+      "id": "trueno-18",
+      "titulo": "Despertar e incorporarse",
+      "grupo": "Regreso",
+      "tiempo": "≈ 45 s",
+      "practica": "Mueve manos y pies y estírate. Cruza una rodilla al otro lado y cambia. Frota manos y pies, recoge las rodillas y vuelve a sentarte despacio.",
+      "laminas": [
+        {
+          "pose": "trueno-regreso",
+          "titulo": "Despertar e incorporarse",
+          "instruccion": "Sigue el ritmo de la práctica.",
+          "respiracion": "Mantén un aliento cómodo."
+        }
+      ],
+      "energia": "El regreso permite recuperar el contacto con el movimiento tras el reposo. El libro explica la torsión común.",
+      "anatomia": {
+        "articulaciones": "Flexión de caderas, rodillas y columna durante el balanceo final.",
+        "fases": [
+          {
+            "nombre": "Recoger y balancear",
+            "motores": "Recto abdominal y oblicuos conservan el tronco agrupado.",
+            "sinergistas": "Bíceps y braquial sostienen el abrazo de las rodillas.",
+            "contraccion": "Sostén isométrico y regulación excéntrica en el retroceso."
+          }
+        ],
+        "estabilizadores": "Flexores cervicales profundos regulan el mentón. El suelo recibe el peso que cambia de apoyo.",
+        "elongacion": "Iliocostal y longísimo al agrupar la columna.",
+        "respiracion": "La exhalación puede acompañar el recogimiento si se conserva el aliento libre.",
+        "ajustes": "Mantén un balanceo corto o gira de lado para sentarte con las manos.",
+        "consigna": "Mantén un rango que te deje respirar con comodidad.",
+        "evidencia": "Inferencia biomecánica. [5,6,10]"
+      },
+      "figuras_anatomicas": [
+        {
+          "pie": "Funciones musculares orientativas para la ejecución descrita.",
+          "paneles": [
+            {
+              "pose": "trueno-regreso",
+              "fase": "Recogimiento final",
+              "musculos": [
+                {
+                  "musculo": "Recto abdominal",
+                  "funcion": "motor",
+                  "marca": [
+                    261,
+                    439
+                  ],
+                  "trazos": [
+                    [
+                      276,
+                      366,
+                      306,
+                      379,
+                      23
+                    ]
+                  ],
+                  "proyeccion": true
+                },
+                {
+                  "musculo": "Bíceps braquial",
+                  "funcion": "sinergista",
+                  "marca": [
+                    376,
+                    306
+                  ],
+                  "trazos": [
+                    [
+                      291,
+                      361,
+                      341,
+                      338,
+                      18
+                    ]
+                  ]
+                },
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "elongación",
+                  "marca": [
+                    131,
+                    379
+                  ],
+                  "trazos": [
+                    [
+                      196,
+                      393,
+                      261,
+                      407,
+                      27
+                    ]
+                  ],
+                  "proyeccion": true
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trueno-19",
+      "titulo": "El Eterno Sol y Sat Nam",
+      "grupo": "Cierre",
+      "tiempo": "≈ 1 min",
+      "practica": "Canta en postura fácil.",
+      "laminas": [
+        {
+          "pose": "trueno-canto",
+          "titulo": "El Eterno Sol y Sat Nam",
+          "instruccion": "Sigue el ritmo de la práctica.",
+          "respiracion": "Mantén un aliento cómodo."
+        }
+      ],
+      "energia": "Es una práctica común de la secuencia.",
+      "anatomia": {
+        "articulaciones": "En postura fácil se flexionan ambas caderas y rodillas.",
+        "fases": [
+          {
+            "nombre": "Respirar",
+            "motores": "Diafragma.",
+            "sinergistas": "Intercostales externos.",
+            "contraccion": "Cíclica durante la inspiración."
+          }
+        ],
+        "estabilizadores": "El apoyo de la pelvis o del tronco reduce la necesidad de sostén.",
+        "elongacion": "La amplitud se ajusta a la comodidad.",
+        "respiracion": "Continúa con un ritmo cómodo.",
+        "ajustes": "Usa un soporte si te resulta más cómodo.",
+        "consigna": "Deja que el aliento fluya."
+      }
+    }
+  ]
+}

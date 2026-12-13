@@ -79,7 +79,7 @@ def heading(style, eyebrow, title, subtitle):
             para(subtitle, style["subtitle"])]
 
 
-def figure_reader(path):
+def figure_reader(path, *, grayscale=False):
     with Image.open(path) as source:
         image = Image.new("RGBA", source.size, "white")
         image.alpha_composite(source.convert("RGBA"))
@@ -90,7 +90,7 @@ def figure_reader(path):
         pad = 7
         rgb = rgb.crop((max(0, left - pad), max(0, top - pad),
                         min(rgb.width, right + pad), min(rgb.height, bottom + pad)))
-    return ImageReader(rgb)
+    return ImageReader(rgb.convert("L") if grayscale else rgb)
 
 
 def image_in_box(canvas, image, x, y, width, height, mirror=False):

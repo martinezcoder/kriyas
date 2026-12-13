@@ -981,5 +981,111 @@
     "archivo": "sitali-fuego-abdominal-sentado.png",
     "variante": "Sentada con el tronco erguido, piernas largas algo más abiertas que las caderas, manos entrelazadas sobre el abdomen bajo y lengua en U durante el fuego oral",
     "procedencia": "Ilustración editorial generada para la revisión de Relajar la espalda baja"
+  },
+  "trueno-oracion": {
+    "archivo": "despertar-el-trueno-interior/oracion.png",
+    "variante": "oracion",
+    "procedencia": "Ilustración de la guía de referencia aportada por el instructor"
+  },
+  "trueno-pecho-de-pie": {
+    "archivo": "despertar-el-trueno-interior/pecho-de-pie.png",
+    "variante": "pecho de pie",
+    "procedencia": "Ilustración de la guía de referencia aportada por el instructor"
+  },
+  "trueno-bisagra": {
+    "archivo": "despertar-el-trueno-interior/bisagra.png",
+    "variante": "bisagra",
+    "procedencia": "Ilustración de la guía de referencia aportada por el instructor"
+  },
+  "trueno-laterales-de-pie": {
+    "archivo": "despertar-el-trueno-interior/laterales-de-pie.png",
+    "variante": "laterales de pie",
+    "procedencia": "Ilustración de la guía de referencia aportada por el instructor"
+  },
+  "trueno-manos-detras": {
+    "archivo": "despertar-el-trueno-interior/manos-detras.png",
+    "variante": "manos detras",
+    "procedencia": "Ilustración de la guía de referencia aportada por el instructor"
+  },
+  "trueno-marcha": {
+    "archivo": "despertar-el-trueno-interior/marcha.png",
+    "variante": "marcha",
+    "procedencia": "Ilustración de la guía de referencia aportada por el instructor"
+  },
+  "trueno-silla": {
+    "archivo": "despertar-el-trueno-interior/silla.png",
+    "variante": "silla",
+    "procedencia": "Ilustración adaptada a la variante observada"
+  },
+  "trueno-diagonales": {
+    "archivo": "despertar-el-trueno-interior/diagonales.png",
+    "variante": "diagonales",
+    "procedencia": "Ilustración de la guía de referencia aportada por el instructor"
+  },
+  "trueno-flexiones-espinales": {
+    "archivo": "despertar-el-trueno-interior/flexiones-espinales.png",
+    "variante": "flexiones espinales",
+    "procedencia": "Ilustración de la guía de referencia aportada por el instructor"
+  },
+  "trueno-torsiones-espinales": {
+    "archivo": "despertar-el-trueno-interior/torsiones-espinales.png",
+    "variante": "torsiones espinales",
+    "procedencia": "Ilustración de la guía de referencia aportada por el instructor"
+  },
+  "trueno-candado-corazon": {
+    "archivo": "despertar-el-trueno-interior/candado-corazon.png",
+    "variante": "candado corazon",
+    "procedencia": "Ilustración de la guía de referencia aportada por el instructor"
+  },
+  "trueno-candado-coronilla": {
+    "archivo": "despertar-el-trueno-interior/candado-coronilla.png",
+    "variante": "candado coronilla",
+    "procedencia": "Ilustración de la guía de referencia aportada por el instructor"
+  },
+  "trueno-elevacion-pelvis": {
+    "archivo": "despertar-el-trueno-interior/elevacion-pelvis.png",
+    "variante": "elevacion pelvis",
+    "procedencia": "Ilustración de la guía de referencia aportada por el instructor"
+  },
+  "trueno-laterales-en-v": {
+    "archivo": "despertar-el-trueno-interior/laterales-en-v.png",
+    "variante": "laterales en v",
+    "procedencia": "Ilustración adaptada a la variante observada"
+  },
+  "trueno-arco": {
+    "archivo": "despertar-el-trueno-interior/arco.png",
+    "variante": "arco",
+    "procedencia": "Ilustración de la guía de referencia aportada por el instructor"
+  },
+  "trueno-yoni": {
+    "archivo": "despertar-el-trueno-interior/yoni.png",
+    "variante": "yoni",
+    "procedencia": "Ilustración de la guía de referencia aportada por el instructor"
+  },
+  "trueno-meditar": {
+    "archivo": "despertar-el-trueno-interior/meditar.png",
+    "variante": "meditar",
+    "procedencia": "Ilustración de la guía de referencia aportada por el instructor"
+  },
+  "trueno-savasana": {
+    "archivo": "despertar-el-trueno-interior/savasana.png",
+    "variante": "savasana",
+    "procedencia": "Ilustración de la guía de referencia aportada por el instructor"
+  },
+  "trueno-regreso": {
+    "archivo": "despertar-el-trueno-interior/regreso.png",
+    "variante": "regreso",
+    "procedencia": "Ilustración de la guía de referencia aportada por el instructor"
+  },
+  "trueno-canto": {
+    "archivo": "despertar-el-trueno-interior/canto.png",
+    "variante": "canto",
+    "procedencia": "Ilustración de la guía de referencia aportada por el instructor"
+  },
+  "trueno-laterales-en-v-reflejo": {
+    "archivo": "despertar-el-trueno-interior/laterales-en-v.png",
+    "variante": "laterales en v",
+    "procedencia": "Ilustración adaptada a la variante observada",
+    "espejo": true
   }
 }

@@ -1,0 +1,450 @@
+[
+  {
+    "origen": [
+      1,
+      2
+    ],
+    "grupo": "Apertura",
+    "titulo": "Postura fácil y apertura",
+    "tiempo": "≈ 3 min de centrado + ≈ 2 min 40 s de mantras",
+    "figuras": [
+      [
+        "sukhasana-base",
+        "Centrado"
+      ],
+      [
+        "oracion-sentada",
+        "Mantra"
+      ]
+    ],
+    "final": "Continúa con tres repeticiones del Mangala Charan y suelta los brazos al terminar.",
+    "tipo": "apertura"
+  },
+  {
+    "origen": [
+      3,
+      4
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Pinza dinámica",
+    "tiempo": "≈ 1 min 40 s",
+    "figuras": [
+      [
+        "pinza-dinamica-cinta-erguida",
+        "A · Alarga"
+      ],
+      [
+        "pinza-dinamica-inclinada",
+        "B · Inclina"
+      ]
+    ],
+    "instruccion": "Estira ambas piernas. Sujeta los dedos gordos o usa una cinta. Inclínate desde las caderas y regresa sin tirones.",
+    "respiracion": "Inhala y crece al subir. Exhala al inclinarte."
+  },
+  {
+    "origen": [
+      5,
+      6,
+      7
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Piernas abiertas · de lado a lado",
+    "tiempo": "≈ 1 min 15 s",
+    "figuras": [
+      [
+        "piernas-abiertas-manos-piernas",
+        "A · Centro"
+      ],
+      [
+        "piernas-abiertas-inclinacion-izquierda",
+        "B · Izquierda"
+      ],
+      [
+        "piernas-abiertas-inclinacion-derecha",
+        "C · Derecha"
+      ]
+    ],
+    "instruccion": "Abre las piernas y apoya una mano en cada pierna. Inclínate hacia un lado, vuelve al centro y cambia. Eleva el asiento si necesitas apoyo.",
+    "respiracion": "Inhala en el centro y exhala en cada lado."
+  },
+  {
+    "origen": [
+      8
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Piernas abiertas · flexión central",
+    "tiempo": "≈ 1 min 15 s",
+    "figuras": [
+      [
+        "piernas-abiertas-inclinacion-centro",
+        ""
+      ]
+    ],
+    "instruccion": "Con las manos en las piernas, inclínate hacia el espacio entre ellas. Mantén la espalda larga en la vuelta.",
+    "respiracion": "Exhala al bajar e inhala al subir."
+  },
+  {
+    "origen": [
+      9,
+      10
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Gato y vaca con dedos hacia atrás",
+    "tiempo": "≈ 1 min 30 s",
+    "figuras": [
+      [
+        "vaca-dedos-hacia-rodillas",
+        "A · Vaca"
+      ],
+      [
+        "gato-dedos-hacia-rodillas",
+        "B · Gato"
+      ]
+    ],
+    "instruccion": "A cuatro apoyos, orienta los dedos hacia las rodillas y las caras internas de los codos al frente. Alterna abrir el pecho y redondear la espalda.",
+    "respiracion": "Inhala en vaca y exhala en gato.",
+    "final": "Reduce el giro de las manos si te cargan las muñecas."
+  },
+  {
+    "origen": [
+      11,
+      12
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Apertura y flexión sobre los talones",
+    "tiempo": "≈ 1 min 15 s",
+    "figuras": [
+      [
+        "talones-candado-apertura",
+        "A · Abre"
+      ],
+      [
+        "talones-candado-flexion",
+        "B · Flexiona"
+      ]
+    ],
+    "instruccion": "Siéntate sobre los talones con las manos unidas detrás. Abre el pecho y luego inclínate hacia delante mientras las manos se alejan de la espalda.",
+    "respiracion": "Inhala al abrir. Exhala al inclinarte."
+  },
+  {
+    "origen": [
+      13,
+      14
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Pistón en antebrazos",
+    "tiempo": "≈ 1 min",
+    "figuras": [
+      [
+        "piston-antebrazos-izquierda",
+        "A · Izquierda"
+      ],
+      [
+        "piston-antebrazos-derecha",
+        "B · Derecha"
+      ]
+    ],
+    "instruccion": "Reclínate sobre los antebrazos con el pecho abierto. Recoge una rodilla y alarga la pierna contraria sin apoyarla. Alterna con continuidad.",
+    "respiracion": "Inhala al recoger la rodilla izquierda y exhala al recoger la derecha.",
+    "final": "Alarga ambas piernas y bájalas al exhalar."
+  },
+  {
+    "origen": [
+      15
+    ],
+    "grupo": "Pausa",
+    "titulo": "Reposo boca arriba",
+    "tiempo": "≈ 40 s",
+    "figuras": [
+      [
+        "savasana-palmas-arriba",
+        ""
+      ]
+    ],
+    "instruccion": "Descansa boca arriba con las palmas hacia el techo.",
+    "respiracion": "Deja que el aliento recupere su ritmo."
+  },
+  {
+    "origen": [
+      16
+    ],
+    "grupo": "Kriya 1",
+    "titulo": "Mesa invertida",
+    "tiempo": "≈ 1 min 25 s",
+    "figuras": [
+      [
+        "mesa-invertida-cabeza-atras",
+        ""
+      ]
+    ],
+    "instruccion": "Apoya las manos detrás y los pies paralelos. Eleva la pelvis hasta alinear tronco y muslos. Puedes mantener la cabeza alineada con el tronco.",
+    "respiracion": "Respira largo y profundo. Mantén un cierre raíz muy suave si ya lo practicas.",
+    "final": "Baja al exhalar. Reposa sentado unos 30 s y mueve las muñecas."
+  },
+  {
+    "origen": [
+      17,
+      18
+    ],
+    "grupo": "Kriya 2",
+    "titulo": "Rueda o puente sobre hombros",
+    "tiempo": "≈ 1 min 20 s · elige una variante",
+    "figuras": [
+      [
+        "rueda-manos-pies",
+        "Rueda"
+      ],
+      [
+        "puente-hombros-arco-candado",
+        "Puente"
+      ]
+    ],
+    "instruccion": "En rueda, coloca las manos junto a las orejas y empuja desde palmas y pies. En puente, eleva pelvis y pecho con los hombros apoyados y manos entrelazadas bajo el tronco.",
+    "respiracion": "Respira con comodidad. Usa fuego solo en la variante que domines.",
+    "final": "Baja con control. Descansa boca arriba ≈ 1 min."
+  },
+  {
+    "origen": [
+      19,
+      20
+    ],
+    "grupo": "Kriya 3",
+    "titulo": "Langosta con frente apoyada",
+    "tiempo": "≈ 1 min + ≈ 45 s de reposo",
+    "figuras": [
+      [
+        "langosta-frente-apoyada-candado",
+        "A · Elevación"
+      ],
+      [
+        "reposo-prono-mejilla",
+        "B · Reposo"
+      ]
+    ],
+    "instruccion": "Boca abajo, entrelaza las manos atrás. Apoya la frente y eleva los brazos y las piernas juntas sin levantar el pecho.",
+    "respiracion": "Usa la respiración de fuego si la conoces o respira lento y profundo.",
+    "final": "Exhala al bajar. Descansa sobre una mejilla."
+  },
+  {
+    "origen": [
+      21,
+      22
+    ],
+    "grupo": "Serie 4A",
+    "titulo": "Saludo al sol",
+    "tiempo": "1 vuelta · repite con la otra pierna",
+    "figuras": [
+      [
+        "saludo-sol-oracion-de-pie",
+        "Oración"
+      ],
+      [
+        "saludo-sol-brazos-arriba",
+        "Brazos"
+      ],
+      [
+        "saludo-sol-flexion-de-pie",
+        "Flexión"
+      ],
+      [
+        "saludo-sol-zancada-baja",
+        "Zancada"
+      ],
+      [
+        "saludo-sol-plancha-alta",
+        "Plancha"
+      ],
+      [
+        "saludo-sol-ocho-apoyos",
+        "Ocho apoyos"
+      ],
+      [
+        "saludo-sol-cobra-baja",
+        "Cobra"
+      ],
+      [
+        "perro-boca-abajo-simetrico",
+        "Perro"
+      ]
+    ],
+    "instruccion": "Desde la oración de pie, sube los brazos, flexiona, lleva la pierna derecha atrás y pasa por plancha, ocho apoyos, cobra y perro. Vuelve en orden inverso desde la zancada y cambia la pierna de inicio.",
+    "respiracion": "Inhala al elevar brazos, entrar en zancada y abrir en cobra. Exhala en flexión, ocho apoyos y perro. En plancha respira con comodidad."
+  },
+  {
+    "origen": [
+      23
+    ],
+    "grupo": "Serie 4B",
+    "titulo": "Mariposa dinámica",
+    "tiempo": "≈ 1 min",
+    "figuras": [
+      [
+        "mariposa-rodillas-altas",
+        "A · Rodillas arriba"
+      ],
+      [
+        "mariposa-rodillas-bajas",
+        "B · Rodillas abajo"
+      ]
+    ],
+    "instruccion": "Junta las plantas de los pies y sujétalos con las manos. Alarga la espalda y mueve las rodillas como alas, sin empujarlas.",
+    "respiracion": "Respira con naturalidad."
+  },
+  {
+    "origen": [
+      24,
+      25
+    ],
+    "grupo": "Kriya 5",
+    "titulo": "Loto de Kundalini",
+    "tiempo": "≈ 1 min 30 s · elige una variante",
+    "figuras": [
+      [
+        "loto-kundalini-piernas-extendidas",
+        "Piernas largas"
+      ],
+      [
+        "loto-kundalini-rodillas-flexionadas",
+        "Rodillas flexionadas"
+      ]
+    ],
+    "instruccion": "Sujeta cada dedo gordo y abre las piernas elevadas en V. Estíralas hasta donde conserves la espalda larga. Puedes mantener las rodillas dobladas o apoyar la espalda.",
+    "respiracion": "Respira con fuego si la técnica te resulta cómoda; si no, respira lento.",
+    "final": "Dobla las rodillas y baja los pies. Descansa sentado ≈ 40 s."
+  },
+  {
+    "origen": [
+      26,
+      27,
+      28,
+      29
+    ],
+    "grupo": "Kriya 6",
+    "titulo": "Extender y recoger en cuadrupedia",
+    "tiempo": "≈ 1 min por lado",
+    "figuras": [
+      [
+        "cuadrupedia-extension-derecha",
+        "A · Extiende derecha"
+      ],
+      [
+        "cuadrupedia-recoger-derecha",
+        "B · Recoge derecha"
+      ],
+      [
+        "cuadrupedia-extension-izquierda",
+        "A · Extiende izquierda"
+      ],
+      [
+        "cuadrupedia-recoger-izquierda",
+        "B · Recoge izquierda"
+      ]
+    ],
+    "instruccion": "Apoya ambas manos y una rodilla. Alarga la pierna libre hacia atrás y luego acerca esa rodilla a la frente al redondear la espalda.",
+    "respiracion": "Inhala al extender la pierna y exhala al recoger.",
+    "final": "Cambia de lado. Al final, baja la pelvis hacia los talones."
+  },
+  {
+    "origen": [
+      30
+    ],
+    "grupo": "Integración",
+    "titulo": "Balasana",
+    "tiempo": "≈ 45 s",
+    "figuras": [
+      [
+        "balasana-brazos-a-los-lados",
+        ""
+      ]
+    ],
+    "instruccion": "Lleva la pelvis a los talones, apoya la frente y deja los brazos a los lados.",
+    "respiracion": "Deja que la respiración fluya."
+  },
+  {
+    "origen": [
+      31
+    ],
+    "grupo": "Relajación",
+    "titulo": "Savasana",
+    "tiempo": "≈ 6 min",
+    "figuras": [
+      [
+        "savasana-palmas-arriba",
+        ""
+      ]
+    ],
+    "instruccion": "Túmbate boca arriba y deja reposar las piernas y las manos.",
+    "respiracion": "Respira sin dirigir el ritmo."
+  },
+  {
+    "origen": [
+      32
+    ],
+    "grupo": "Regreso",
+    "titulo": "Torsión suave e incorporación",
+    "tiempo": "≈ 1 min",
+    "figuras": [
+      [
+        "torsion-supina-una-rodilla",
+        ""
+      ]
+    ],
+    "instruccion": "Mueve manos y pies, estírate y cruza una rodilla al lado contrario. Cambia de lado y vuelve a sentarte despacio.",
+    "respiracion": "Respira con naturalidad."
+  },
+  {
+    "origen": [
+      33,
+      34
+    ],
+    "grupo": "Meditación",
+    "titulo": "Dedos en tijera",
+    "tiempo": "≈ 5 min 15 s",
+    "figuras": [
+      [
+        "tijera-mudra-abierto",
+        "A · Abre"
+      ],
+      [
+        "tijera-mudra-cerrado",
+        "B · Junta"
+      ]
+    ],
+    "instruccion": "Codos junto al cuerpo y antebrazos verticales. Palmas al frente. Sujeta anular y meñique bajo el pulgar. Abre y junta índice y medio con ritmo regular.",
+    "respiracion": "Respira largo y profundo por la nariz a tu ritmo."
+  },
+  {
+    "origen": [
+      35
+    ],
+    "grupo": "Meditación",
+    "titulo": "Tijera con respiración por la boca",
+    "tiempo": "≈ 2 min 20 s",
+    "figuras": [
+      [
+        "tijera-respiracion-boca-o",
+        ""
+      ]
+    ],
+    "instruccion": "Continúa el movimiento de los dedos y forma una O pequeña con los labios.",
+    "respiracion": "Inhala y exhala por la boca, recogiendo un poco el ombligo al exhalar.",
+    "final": "Haz cuatro ciclos de terminación con una pausa cómoda y una exhalación por la boca. Relaja las manos y reposa ≈ 45 s."
+  },
+  {
+    "origen": [
+      36
+    ],
+    "grupo": "Cierre",
+    "titulo": "El Eterno Sol y Sat Nam",
+    "tiempo": "≈ 2 min con la quietud previa",
+    "figuras": [
+      [
+        "oracion-sentada",
+        ""
+      ]
+    ],
+    "final": "Permanece unos instantes sintiendo el contacto de la pelvis con el suelo.",
+    "tipo": "cierre",
+    "repeticiones": "El Eterno Sol × 2 · Sat Nam × 3"
+  }
+]

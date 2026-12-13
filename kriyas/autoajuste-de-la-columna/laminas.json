@@ -1,0 +1,404 @@
+[
+  {
+    "origen": [
+      1,
+      2
+    ],
+    "grupo": "Apertura",
+    "titulo": "Postura fácil y apertura",
+    "tiempo": "≈ 5 min de centrado + ≈ 2 min de mantras",
+    "figuras": [
+      [
+        "autoajuste-de-la-columna-01",
+        "Centrado"
+      ],
+      [
+        "autoajuste-de-la-columna-02",
+        "Mantra"
+      ]
+    ],
+    "final": "Visualiza el eje de la tierra a la coronilla. Canta también el Mangala Charan tres veces. Puedes cerrar con mulbandh suave.",
+    "tipo": "apertura"
+  },
+  {
+    "origen": [
+      3,
+      4
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Brazos arriba y en cruz",
+    "tiempo": "≈ 3 min",
+    "figuras": [
+      [
+        "autoajuste-de-la-columna-03",
+        "A · Arriba"
+      ],
+      [
+        "autoajuste-de-la-columna-04",
+        "B · En cruz"
+      ]
+    ],
+    "instruccion": "Siéntate sobre los talones. Desde el pecho, estira ambos brazos arriba. Vuelve al pecho y ábrelos en cruz con los dedos hacia arriba.",
+    "respiracion": "Inhala al elevar o abrir. Exhala al volver al pecho."
+  },
+  {
+    "origen": [
+      5,
+      6
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Torsiones en postura de roca",
+    "tiempo": "≈ 2 min",
+    "figuras": [
+      [
+        "autoajuste-de-la-columna-05",
+        "A · Izquierda"
+      ],
+      [
+        "autoajuste-de-la-columna-06",
+        "B · Derecha"
+      ]
+    ],
+    "instruccion": "Desde roca, crece con los brazos arriba. Gira el tronco a un lado, vuelve al centro y cambia.",
+    "respiracion": "Inhala en el centro y exhala en cada giro."
+  },
+  {
+    "origen": [
+      7,
+      8,
+      9
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Gato-vaca alargado y Balasana",
+    "tiempo": "≈ 2 min + ≈ 30 s de pausa",
+    "figuras": [
+      [
+        "autoajuste-de-la-columna-07",
+        "A · Vaca"
+      ],
+      [
+        "autoajuste-de-la-columna-08",
+        "B · Gato"
+      ],
+      [
+        "autoajuste-de-la-columna-09",
+        "Pausa"
+      ]
+    ],
+    "instruccion": "Apoya manos bajo hombros y rodillas algo atrás. Alterna abrir el pecho y redondear la espalda, con el abdomen suave.",
+    "respiracion": "Inhala en vaca y exhala en gato.",
+    "final": "Lleva la pelvis hacia los talones, estira los brazos y descansa."
+  },
+  {
+    "origen": [
+      10
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Vaca con pies elevados",
+    "tiempo": "≈ 1 min 20 s",
+    "figuras": [
+      [
+        "autoajuste-de-la-columna-10",
+        ""
+      ]
+    ],
+    "instruccion": "Desde manos y rodillas, abre el pecho. Eleva los pies detrás sin perder el apoyo de las rodillas.",
+    "respiracion": "Inhala al elevar los pies y exhala al volver."
+  },
+  {
+    "origen": [
+      11,
+      12
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "De vaca a perro boca abajo",
+    "tiempo": "≈ 1 min",
+    "figuras": [
+      [
+        "autoajuste-de-la-columna-11",
+        "A · Vaca"
+      ],
+      [
+        "autoajuste-de-la-columna-12",
+        "B · Perro"
+      ]
+    ],
+    "instruccion": "Abre el pecho en cuatro apoyos, flexiona los dedos de los pies y empuja el suelo para llevar la pelvis arriba y atrás.",
+    "respiracion": "Inhala en vaca. Exhala en perro. Vuelve al apoyo de rodillas al inhalar."
+  },
+  {
+    "origen": [
+      13,
+      14,
+      15,
+      16
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Media pinza y cruce de cadera",
+    "tiempo": "≈ 1 min 15 s y ≈ 1 min 10 s de pinza",
+    "figuras": [
+      [
+        "autoajuste-de-la-columna-13",
+        "A · Pinza izquierda"
+      ],
+      [
+        "autoajuste-de-la-columna-14",
+        "B · Cruce derecho"
+      ],
+      [
+        "autoajuste-de-la-columna-15",
+        "A · Pinza derecha"
+      ],
+      [
+        "autoajuste-de-la-columna-16",
+        "B · Cruce izquierdo"
+      ]
+    ],
+    "instruccion": "Alarga una pierna e inclínate desde la cadera. Después lleva el pie de la pierna doblada sobre el muslo contrario y sostén el cruce. Repite la pinza y el cruce al otro lado.",
+    "respiracion": "En la pinza, inhala al crecer y exhala al inclinarte. Respira libre en cada cruce durante ≈ 1 min."
+  },
+  {
+    "origen": [
+      17,
+      18
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Pinza sentada dinámica",
+    "tiempo": "≈ 1 min 15 s",
+    "figuras": [
+      [
+        "autoajuste-de-la-columna-17",
+        "A · Crece"
+      ],
+      [
+        "autoajuste-de-la-columna-18",
+        "B · Inclínate"
+      ]
+    ],
+    "instruccion": "Alarga ambas piernas. Sujeta pies, tobillos o una cinta y desliza el tronco hacia delante desde las caderas.",
+    "respiracion": "Inhala al crecer. Exhala al inclinarte.",
+    "variante": "Deja que las rodillas se flexionen un poco si necesitas mantener la nuca larga."
+  },
+  {
+    "origen": [
+      19,
+      20,
+      21
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Círculos abdominales y balanceo",
+    "tiempo": "≈ 1 min 20 s + ≈ 20 s de balanceo",
+    "figuras": [
+      [
+        "autoajuste-de-la-columna-19",
+        "A · Extiende"
+      ],
+      [
+        "autoajuste-de-la-columna-20",
+        "B · Recoge"
+      ],
+      [
+        "autoajuste-de-la-columna-21",
+        "Pausa"
+      ]
+    ],
+    "instruccion": "Apoya las manos detrás. Reclina el tronco y estira las piernas juntas en diagonal. Después flexiona las rodillas y acércalas mientras redondeas el tronco.",
+    "respiracion": "Inhala al extender las piernas. Exhala al recoger.",
+    "final": "Túmbate, abraza las rodillas y balancéate con suavidad."
+  },
+  {
+    "origen": [
+      22,
+      23,
+      24
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Puente dinámico y balanceo",
+    "tiempo": "≈ 1 min 45 s + ≈ 30 s de balanceo",
+    "figuras": [
+      [
+        "autoajuste-de-la-columna-22",
+        "A · Apoya"
+      ],
+      [
+        "autoajuste-de-la-columna-23",
+        "B · Eleva"
+      ],
+      [
+        "autoajuste-de-la-columna-24",
+        "Pausa"
+      ]
+    ],
+    "instruccion": "Boca arriba, apoya las plantas con las rodillas flexionadas. Eleva la pelvis y lleva los brazos hacia atrás; vuelve a apoyar la espalda con control.",
+    "respiracion": "Inhala al subir y exhala al bajar.",
+    "final": "Abraza las rodillas y balancea el peso. Gira de lado antes de incorporarte."
+  },
+  {
+    "origen": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "grupo": "Kriya 1",
+    "titulo": "Árbol con dos posiciones de brazos",
+    "tiempo": "≈ 1 min por lado",
+    "figuras": [
+      [
+        "autoajuste-de-la-columna-25",
+        "A · Pie derecho"
+      ],
+      [
+        "autoajuste-de-la-columna-26",
+        "B · Brazos arriba"
+      ],
+      [
+        "autoajuste-de-la-columna-27",
+        "A · Pie izquierdo"
+      ],
+      [
+        "autoajuste-de-la-columna-28",
+        "B · Brazos arriba"
+      ]
+    ],
+    "instruccion": "Enraíza un pie y apoya el otro en el muslo interno, la pantorrilla o junto al tobillo. Une las palmas al pecho, fija la mirada y eleva los brazos si tienes estabilidad.",
+    "respiracion": "Respira largo y suave.",
+    "final": "Baja lentamente y cambia de lado.",
+    "variante": "Evita apoyar el pie contra la rodilla; puedes usar una pared."
+  },
+  {
+    "origen": [
+      29,
+      30
+    ],
+    "grupo": "Kriya 2",
+    "titulo": "Sentadillas con manos en la coronilla",
+    "tiempo": "21 repeticiones",
+    "figuras": [
+      [
+        "autoajuste-de-la-columna-29",
+        "A · Arriba"
+      ],
+      [
+        "autoajuste-de-la-columna-30",
+        "B · Abajo"
+      ]
+    ],
+    "instruccion": "Junta los talones y abre las puntas unos 60° entre sí. Entrelaza los dedos sobre la coronilla. Baja hasta donde puedas mantener los talones y orientar las rodillas hacia los pies.",
+    "respiracion": "Inhala al bajar y exhala al subir.",
+    "final": "En la última subida, inhala y suelta tras un mulbandh suave si lo practicas."
+  },
+  {
+    "origen": [
+      31
+    ],
+    "grupo": "Kriya 3",
+    "titulo": "Bombeos de pelvis en inclinación",
+    "tiempo": "4 tandas de 11",
+    "figuras": [
+      [
+        "autoajuste-de-la-columna-31a",
+        "A · Eleva"
+      ],
+      [
+        "autoajuste-de-la-columna-31b",
+        "B · Baja"
+      ]
+    ],
+    "instruccion": "Abre las piernas e inclínate desde las caderas. Pasa las manos por dentro de las piernas para tomar los pies. Haz bombeos pequeños de pelvis.",
+    "respiracion": "Inhala al elevar la pelvis y exhala al bajarla.",
+    "final": "Incorpórate y respira entre tandas.",
+    "variante": "Apoya las manos en las tibias si quedan lejos los pies."
+  },
+  {
+    "origen": [
+      32,
+      33,
+      34
+    ],
+    "grupo": "Kriya 4",
+    "titulo": "Inclinaciones laterales y quietud",
+    "tiempo": "≈ 3 min 30 s + ≈ 45 s de quietud",
+    "figuras": [
+      [
+        "autoajuste-de-la-columna-32",
+        "A · Izquierda"
+      ],
+      [
+        "autoajuste-de-la-columna-33",
+        "B · Derecha"
+      ],
+      [
+        "autoajuste-de-la-columna-34",
+        "Pausa"
+      ]
+    ],
+    "instruccion": "Inclínate hacia la izquierda, con la mano izquierda hacia el tobillo y el brazo contrario en arco. Vuelve al centro y repite al otro lado.",
+    "respiracion": "Inhala al volver al centro y exhala en la inclinación.",
+    "final": "Siéntate y observa la respiración y el peso de la pelvis."
+  },
+  {
+    "origen": [
+      35
+    ],
+    "grupo": "Relajación",
+    "titulo": "Savasana",
+    "tiempo": "≈ 7 min",
+    "figuras": [
+      [
+        "autoajuste-de-la-columna-35",
+        ""
+      ]
+    ],
+    "instruccion": "Túmbate boca arriba. Deja descansar piernas y brazos.",
+    "respiracion": "Respira de forma natural.",
+    "final": "Recoge las rodillas y balancéate suavemente al regresar."
+  },
+  {
+    "origen": [
+      36,
+      37,
+      38,
+      39
+    ],
+    "grupo": "Meditación",
+    "titulo": "Adi Shakti · Visualización y canto",
+    "tiempo": "≈ 3 min 30 s + 2 min 45 s + 3 min + 4 min",
+    "figuras": [
+      [
+        "autoajuste-de-la-columna-36",
+        "A · Espiral"
+      ],
+      [
+        "autoajuste-de-la-columna-37",
+        "B · Luz"
+      ],
+      [
+        "autoajuste-de-la-columna-38",
+        "C · Sa Ta Na Ma"
+      ],
+      [
+        "autoajuste-de-la-columna-39",
+        "D · Adi Shakti"
+      ]
+    ],
+    "instruccion": "En postura fácil, une pulgar e índice e imagina una espiral en el vientre. Lleva después las manos en copa a la altura de los ojos e imagina un haz de luz entre ellas. Mantén el gesto para recitar Sa Ta Na Ma y cantar Adi Shakti.",
+    "respiracion": "Observa las pausas naturales del aliento en la primera fase. Respira largo y profundo con las manos en copa.",
+    "final": "Suelta el cierre raíz al exhalar, si lo practicas."
+  },
+  {
+    "origen": [
+      40
+    ],
+    "grupo": "Cierre",
+    "titulo": "El Eterno Sol y Sat Nam",
+    "tiempo": "≈ 1 min 30 s",
+    "figuras": [
+      [
+        "autoajuste-de-la-columna-40",
+        ""
+      ]
+    ],
+    "tipo": "cierre"
+  }
+]

@@ -22,9 +22,11 @@ El proyecto incluye las tipografías DejaVu y su licencia en `assets/fonts/`. Pa
 
 ## Libro y guías compactas
 
-`libro/indice.json` contiene el orden de lectura, los recuadros comunes de cada capítulo y los ajustes de edición. `libro/practicas_comunes.json` define la apertura, el reposo y el cierre. Al añadir una kriya, regístrala en el índice e identifica sus recuadros comunes con `postura-facil`, `adi-mantra`, `savasana`, `torsion-rodilla-cruzada` o `eterno-sol`. Conserva las variantes de la clase en `notas` o en la ficha correspondiente.
+`libro/indice.json` contiene el orden de lectura, los recuadros comunes de cada capítulo y los ajustes de edición. Cada `laminas.json` reúne las figuras, el tiempo, las instrucciones para el alumnado y el aliento de cada ejercicio. La lista `origen` conserva la relación con los recuadros de partida. El primer cuadro usa `apertura` y el último `cierre` de `libro/apertura_cierre.json`; añade a esos cuadros las variantes de la clase. `libro/practicas_comunes.json` contiene la explicación general de Savasana y de la torsión de regreso.
 
-El comando publica `libro/output/Libro_de_Kriyas_A4.pdf` y una guía A4 individual por kriya. El libro y todas las guías individuales colocan cuatro fichas por página en una rejilla 2 × 2. La última página de fichas de cada kriya contiene las que falten. El libro enlaza desde el índice a las prácticas comunes y a cada capítulo. Savasana y la torsión de una rodilla cruzada se desarrollan en la sección común del libro y se resumen en las láminas de cada secuencia que las incluye. Las guías individuales conservan las definiciones de apertura y del canto de cierre. Las páginas de introducción, láminas y referencias se incorporan con folios actualizados. `--solo-libro` permite regenerar únicamente el volumen. Para revisar una guía registrada, usa `kriya-guides validate <carpeta>`.
+El comando publica `libro/output/Libro_de_Kriyas_A4.pdf` y una guía A4 individual por kriya. Tras la introducción se imprimen las láminas de práctica en blanco y negro. Cada recuadro agrupa las fases de un ejercicio. Las fichas docentes llevan mapas musculares en color y se enlazan desde las láminas. Ambas secciones usan una rejilla 2 × 2 y su última página contiene los recuadros que falten. Savasana y la torsión de una rodilla cruzada se resumen en la secuencia y se desarrollan al principio del libro. `--solo-libro` permite regenerar únicamente el volumen. Para revisar una guía registrada, usa `kriya-guides validate <carpeta>`.
+
+Tras validar una nueva kriya, crea un commit con la guía y la actualización del libro, súbelo a `origin/main` y verifica la publicación. [Repositorio en GitHub](https://github.com/martinezcoder/kriyas)
 
 ## Organización y decisiones
 

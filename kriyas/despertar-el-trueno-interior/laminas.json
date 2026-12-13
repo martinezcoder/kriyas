@@ -1,0 +1,342 @@
+[
+  {
+    "origen": [
+      1
+    ],
+    "grupo": "Apertura",
+    "titulo": "Postura fácil y apertura",
+    "tiempo": "≈ 5 min",
+    "figuras": [
+      [
+        "trueno-meditar",
+        "Centrado"
+      ],
+      [
+        "trueno-oracion",
+        "Mantra"
+      ]
+    ],
+    "final": "Canta también el Mangala Charan. Si practicas mula bandha, aplícalo suavemente antes de soltar.",
+    "tipo": "apertura"
+  },
+  {
+    "origen": [
+      2
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Apertura de pecho y columna",
+    "tiempo": "≈ 1 min 15 s",
+    "figuras": [
+      [
+        "trueno-pecho-de-pie",
+        "Abre · Redondea"
+      ]
+    ],
+    "instruccion": "Entrelaza los dedos, gira las palmas hacia el techo y alarga los brazos. Abre el pecho con un arco suave. Después redondea el tronco hacia delante, acercando el mentón.",
+    "respiracion": "Inhala al abrir. Exhala al curvarte y recoge un poco el ombligo.",
+    "final": "Quédate un instante en la apertura al inhalar. Exhala y baja los brazos."
+  },
+  {
+    "origen": [
+      3
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Bisagra con brazos largos",
+    "tiempo": "≈ 1 min 15 s",
+    "figuras": [
+      [
+        "trueno-bisagra",
+        "Apertura · Bisagra"
+      ]
+    ],
+    "instruccion": "Eleva los brazos y abre el pecho suavemente. Luego lleva la pelvis hacia atrás e inclínate desde las caderas, con los brazos hacia delante y las palmas juntas.",
+    "respiracion": "Inhala al subir. Exhala al inclinarte.",
+    "final": "Vuelve arriba, exhala y relaja los brazos.",
+    "variante": "Mantén las rodillas blandas si lo necesitas."
+  },
+  {
+    "origen": [
+      4
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Flexiones de pie y manos detrás",
+    "tiempo": "≈ 2 min + ≈ 35 s",
+    "figuras": [
+      [
+        "trueno-laterales-de-pie",
+        "Lados"
+      ],
+      [
+        "trueno-manos-detras",
+        "Sostén final"
+      ]
+    ],
+    "instruccion": "Alarga los brazos. Inclínate a un lado, vuelve y cambia. Lleva la cadera en sentido contrario. Completa el ciclo con una apertura suave y una flexión hacia delante.",
+    "respiracion": "Inhala al volver al centro o al abrirte. Exhala hacia los lados y hacia delante.",
+    "final": "En la última flexión, entrelaza las manos detrás de la espalda y respira largo y profundo. Suelta el agarre antes de subir."
+  },
+  {
+    "origen": [
+      5
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Marcha cruzada",
+    "tiempo": "≈ 1 min 40 s",
+    "figuras": [
+      [
+        "trueno-marcha",
+        "Alterna ambos lados"
+      ]
+    ],
+    "instruccion": "Levanta una rodilla y el brazo contrario. Baja con control y cambia de lado. Deja que los pies vuelvan bajo la pelvis.",
+    "respiracion": "Inhala al elevar y exhala al bajar. Puedes acompasar varios pasos a un aliento cómodo.",
+    "final": "Quédate de pie con las palmas al frente. Recupera el aliento durante ≈ 50 s."
+  },
+  {
+    "origen": [
+      6
+    ],
+    "grupo": "Kriya 1",
+    "titulo": "Silla con agarre por dentro",
+    "tiempo": "≈ 1 min 35 s",
+    "figuras": [
+      [
+        "trueno-silla",
+        ""
+      ]
+    ],
+    "instruccion": "Separa bien los pies, con las puntas un poco hacia fuera. Flexiona las rodillas e inclínate hacia delante. Pasa los brazos por dentro y toma los tobillos o las pantorrillas bajas si llegas con comodidad.",
+    "respiracion": "Respira largo y profundo. Piensa Sat al inhalar y Nam al exhalar.",
+    "final": "Inhala. Al exhalar suelta el agarre e incorpórate despacio.",
+    "variante": "Flexiona menos las rodillas y mantén el tronco más alto si necesitas reducir la carga."
+  },
+  {
+    "origen": [
+      7
+    ],
+    "grupo": "Kriya 2",
+    "titulo": "Piernas abiertas · flexión alterna",
+    "tiempo": "≈ 3 min",
+    "figuras": [
+      [
+        "trueno-diagonales",
+        "Alterna las diagonales"
+      ]
+    ],
+    "instruccion": "Abre las piernas en V. Crece en el centro y orienta el pecho hacia una pierna antes de bajar. Vuelve y cambia de lado.",
+    "respiracion": "Inhala en el centro. Exhala al acercarte a cada pierna.",
+    "final": "Vuelve al centro y dobla las rodillas despacio.",
+    "variante": "Si la pelvis cae hacia atrás, siéntate sobre una manta.",
+    "repeticiones": "26 hacia cada lado"
+  },
+  {
+    "origen": [
+      8
+    ],
+    "grupo": "Kriya 3",
+    "titulo": "Flexiones espinales en postura fácil",
+    "tiempo": "≈ 1 min 35 s",
+    "figuras": [
+      [
+        "trueno-flexiones-espinales",
+        "Pecho abierto · Espalda redonda"
+      ]
+    ],
+    "instruccion": "Con las manos en las piernas, abre el pecho hacia delante y después redondea la espalda. Deja que la pelvis acompañe el movimiento y mantén la cabeza estable.",
+    "respiracion": "Inhala al abrir pensando Sat. Exhala al curvarte pensando Nam.",
+    "final": "Vuelve al centro y observa las sensaciones."
+  },
+  {
+    "origen": [
+      9
+    ],
+    "grupo": "Kriya 4",
+    "titulo": "Torsiones con manos en los hombros",
+    "tiempo": "≈ 1 min 40 s",
+    "figuras": [
+      [
+        "trueno-torsiones-espinales",
+        "Izquierda · Derecha"
+      ]
+    ],
+    "instruccion": "Pon las manos en los hombros con los pulgares hacia atrás y los codos abiertos. Gira a la izquierda y a la derecha manteniendo el peso sobre ambos isquiones.",
+    "respiracion": "Inhala al girar a la izquierda pensando Sat. Exhala a la derecha pensando Nam.",
+    "final": "Detente en el centro, respira y baja los brazos."
+  },
+  {
+    "origen": [
+      10
+    ],
+    "grupo": "Kriya 5",
+    "titulo": "Candado de oso ante el pecho",
+    "tiempo": "≈ 2 min 30 s",
+    "figuras": [
+      [
+        "trueno-candado-corazon",
+        "Agarre y tracción"
+      ]
+    ],
+    "instruccion": "Engancha los dedos frente al pecho. Orienta la palma derecha hacia ti y la izquierda hacia delante. Tira hacia ambos lados sin separar las manos y lleva la atención al entrecejo.",
+    "respiracion": "Mantén un aliento largo y profundo. Al final se proponen tres pausas breves tras exhalar.",
+    "final": "Después de la última pausa, inhala y suelta el agarre. Omite las pausas si hay esfuerzo."
+  },
+  {
+    "origen": [
+      11
+    ],
+    "grupo": "Kriya 6",
+    "titulo": "Candado de oso sobre la coronilla",
+    "tiempo": "≈ 2 min",
+    "figuras": [
+      [
+        "trueno-candado-coronilla",
+        "Manos sobre la coronilla"
+      ]
+    ],
+    "instruccion": "Mantén el mismo candado unos diez centímetros por encima de la coronilla. Deja espacio entre los hombros y las orejas y dirige la atención arriba.",
+    "respiracion": "Respira largo y profundo. La última exhalación puede ir seguida de una pausa breve y cómoda.",
+    "final": "Inhala y vuelve a bajar los brazos lentamente."
+  },
+  {
+    "origen": [
+      12
+    ],
+    "grupo": "Kriya 7",
+    "titulo": "Elevación de pelvis con piernas largas",
+    "tiempo": "≈ 35 s",
+    "figuras": [
+      [
+        "trueno-elevacion-pelvis",
+        "Empuja · Baja"
+      ]
+    ],
+    "instruccion": "Siéntate con las piernas juntas y largas. Presiona con ambas manos junto a las caderas, aligera o eleva la pelvis y vuelve a apoyarla con control.",
+    "respiracion": "Inhala al subir y exhala al bajar.",
+    "final": "Al terminar, respira y nota el peso sobre los apoyos.",
+    "variante": "Prueba con dos bloques firmes si necesitas altura.",
+    "repeticiones": "26 repeticiones"
+  },
+  {
+    "origen": [
+      13
+    ],
+    "grupo": "Kriya 8",
+    "titulo": "Flexión lateral sentada en V",
+    "tiempo": "≈ 2 min 30 s",
+    "figuras": [
+      [
+        "trueno-laterales-en-v",
+        "A · Un lado"
+      ],
+      [
+        "trueno-laterales-en-v-reflejo",
+        "B · Otro lado"
+      ]
+    ],
+    "instruccion": "Abre las piernas en V. Inclina el tronco de lado y lleva la mano de ese lado hacia el pie. Alarga el otro brazo por encima de la cabeza y repite al otro lado.",
+    "respiracion": "Inhala en el centro. Exhala hacia cada lado.",
+    "final": "Vuelve al centro y recoge las piernas poco a poco.",
+    "variante": "Acerca la mano al muslo si necesitas un recorrido más corto.",
+    "repeticiones": "26 ciclos alternos"
+  },
+  {
+    "origen": [
+      14
+    ],
+    "grupo": "Kriya 9",
+    "titulo": "Postura del arco",
+    "tiempo": "≈ 1 min 20 s",
+    "figuras": [
+      [
+        "trueno-arco",
+        ""
+      ]
+    ],
+    "instruccion": "Túmbate boca abajo, dobla las rodillas y sujeta los tobillos. Empuja los pies hacia atrás y arriba para elevar el pecho. Mantén la mirada algo hacia abajo.",
+    "respiracion": "Si conoces la respiración de fuego, exhala hacia dentro desde el abdomen y deja que se expanda al inhalar. Puedes respirar largo y profundo.",
+    "final": "Baja despacio y descansa boca abajo ≈ 1 min 25 s.",
+    "variante": "Usa una cinta o una manta bajo la pelvis si mejora el apoyo."
+  },
+  {
+    "origen": [
+      15
+    ],
+    "grupo": "Kriya 10",
+    "titulo": "Yoni Mudra",
+    "tiempo": "≈ 1 min 15 s",
+    "figuras": [
+      [
+        "trueno-yoni",
+        ""
+      ]
+    ],
+    "instruccion": "Elige un asiento estable. La variante usa el talón izquierdo como apoyo y el pie derecho sobre el muslo izquierdo. También sirve medio loto o postura fácil. Lleva los pulgares a los oídos, los índices sobre los párpados sin presionarlos, los medios a la nariz y los dos últimos dedos a los labios.",
+    "respiracion": "Inhala y exhala con las fosas libres. Haz una pausa breve al terminar de exhalar si resulta cómoda.",
+    "final": "Suelta las manos e incorpórate al asiento despacio.",
+    "repeticiones": "5 ciclos"
+  },
+  {
+    "origen": [
+      16
+    ],
+    "grupo": "Meditación",
+    "titulo": "Meditación en silencio",
+    "tiempo": "≈ 3 min 40 s",
+    "figuras": [
+      [
+        "trueno-meditar",
+        ""
+      ]
+    ],
+    "instruccion": "Siéntate en postura fácil con las manos en las rodillas. Quédate en silencio y abre la atención a la amplitud que percibes.",
+    "respiracion": "Deja que la respiración encuentre su propio ritmo."
+  },
+  {
+    "origen": [
+      17
+    ],
+    "grupo": "Relajación",
+    "titulo": "Savasana",
+    "tiempo": "≈ 5 min 10 s",
+    "figuras": [
+      [
+        "trueno-savasana",
+        ""
+      ]
+    ],
+    "instruccion": "Túmbate boca arriba. Deja caer el peso y gira las palmas hacia arriba.",
+    "respiracion": "Deja fluir la respiración."
+  },
+  {
+    "origen": [
+      18
+    ],
+    "grupo": "Regreso",
+    "titulo": "Despertar e incorporarse",
+    "tiempo": "≈ 45 s",
+    "figuras": [
+      [
+        "trueno-regreso",
+        ""
+      ]
+    ],
+    "instruccion": "Mueve manos y pies y estírate. Cruza una rodilla al otro lado y cambia. Frota manos y pies, recoge las rodillas y vuelve a sentarte despacio.",
+    "respiracion": "Respira sin forzar."
+  },
+  {
+    "origen": [
+      19
+    ],
+    "grupo": "Cierre",
+    "titulo": "El Eterno Sol y Sat Nam",
+    "tiempo": "≈ 1 min",
+    "figuras": [
+      [
+        "trueno-canto",
+        ""
+      ]
+    ],
+    "repeticiones": "El Eterno Sol × 2 · Sat Nam × 3",
+    "tipo": "cierre"
+  }
+]

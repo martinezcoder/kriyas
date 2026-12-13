@@ -1,0 +1,376 @@
+[
+  {
+    "origen": [
+      1,
+      2
+    ],
+    "grupo": "Apertura",
+    "titulo": "Postura fácil y apertura",
+    "tiempo": "≈ 2 min 30 s de centrado + ≈ 2 min 30 s de mantras",
+    "figuras": [
+      [
+        "sukhasana-base",
+        "Centrado"
+      ],
+      [
+        "oracion-sentada",
+        "Mantra"
+      ]
+    ],
+    "final": "Tras el Adi Mantra, canta el Mangala Charan Mantra.",
+    "tipo": "apertura"
+  },
+  {
+    "origen": [
+      3,
+      4
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Flexiones de columna con agarre",
+    "tiempo": "≈ 1 min 15 s",
+    "figuras": [
+      [
+        "flexion-sentada-abrir",
+        "A · Pecho abierto"
+      ],
+      [
+        "flexion-sentada-recoger",
+        "B · Espalda redonda"
+      ]
+    ],
+    "instruccion": "Toma el tobillo delantero con ambas manos. Deja los codos flexibles y mece la pelvis de delante hacia atrás, acompañando el gesto con la columna.",
+    "respiracion": "Inhala al abrir el pecho. Exhala al redondear la espalda.",
+    "final": "Vuelve al centro y suelta el tobillo."
+  },
+  {
+    "origen": [
+      5,
+      6
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Giros con manos en los hombros",
+    "tiempo": "≈ 1 min",
+    "figuras": [
+      [
+        "giro-hombros-izq",
+        "A · Izquierda"
+      ],
+      [
+        "giro-hombros-der",
+        "B · Derecha"
+      ]
+    ],
+    "instruccion": "Coloca las manos sobre los hombros y abre los codos. Gira a cada lado llevando la cabeza con el tórax.",
+    "respiracion": "Inhala al girar a la izquierda. Exhala a la derecha.",
+    "final": "Vuelve al centro y baja los brazos."
+  },
+  {
+    "origen": [
+      7
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Círculos cervicales suaves",
+    "tiempo": "≈ 55 s",
+    "figuras": [
+      [
+        "cuello-circulo",
+        ""
+      ]
+    ],
+    "instruccion": "Con las manos en las rodillas, deja caer suavemente la cabeza hacia delante. Dibuja un círculo pequeño y lento; cambia el sentido al volver al frente.",
+    "respiracion": "Inhala al subir y exhala al bajar sin mover los hombros."
+  },
+  {
+    "origen": [
+      8,
+      9
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Gato y vaca",
+    "tiempo": "≈ 40 s",
+    "figuras": [
+      [
+        "vaca-manos-adelante",
+        "A · Vaca"
+      ],
+      [
+        "gato-manos-adelante",
+        "B · Gato"
+      ]
+    ],
+    "instruccion": "Apoya las manos bajo los hombros, con los dedos hacia delante, y las rodillas al ancho de las caderas. Alterna elevar el pecho y redondear la columna.",
+    "respiracion": "Inhala al elevar el esternón y los isquiones. Exhala al empujar el suelo y redondearte."
+  },
+  {
+    "origen": [
+      10
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Perro boca abajo con pedaleo",
+    "tiempo": "≈ 45 s",
+    "figuras": [
+      [
+        "perro-pedaleo",
+        ""
+      ]
+    ],
+    "instruccion": "Desde cuatro apoyos, lleva la pelvis arriba y atrás. Dobla una rodilla mientras alargas la otra y alterna. Puedes dejar las dos rodillas suaves al final.",
+    "respiracion": "Exhala al subir a perro. Respira libre durante el pedaleo e inhala antes de regresar."
+  },
+  {
+    "origen": [
+      11,
+      12,
+      13
+    ],
+    "grupo": "Kriya",
+    "titulo": "Inclinaciones alternas con brazos atrás",
+    "tiempo": "≈ 7 min",
+    "figuras": [
+      [
+        "straddle-har-izq",
+        "A · Izquierda"
+      ],
+      [
+        "straddle-brazos-atras",
+        "B · Centro"
+      ],
+      [
+        "straddle-har-der",
+        "C · Derecha"
+      ]
+    ],
+    "instruccion": "Siéntate con las piernas abiertas en V. Entrelaza las manos detrás de la pelvis. Inclínate sobre una pierna dejando que las manos se alejen de la espalda; vuelve erguido y cambia de lado.",
+    "respiracion": "Canta Har al bajar y Haray al volver al centro.",
+    "final": "Inhala en el centro, alarga los brazos hacia atrás y descansa."
+  },
+  {
+    "origen": [
+      14,
+      15,
+      16,
+      17
+    ],
+    "grupo": "Kriya",
+    "titulo": "Inclinaciones con flexión al centro",
+    "tiempo": "≈ 1 min 55 s",
+    "figuras": [
+      [
+        "straddle-har-izq",
+        "A · Izquierda"
+      ],
+      [
+        "straddle-har-centro",
+        "B · Flexión al centro"
+      ],
+      [
+        "straddle-har-der",
+        "C · Derecha"
+      ],
+      [
+        "straddle-brazos-atras",
+        "D · Vertical"
+      ]
+    ],
+    "instruccion": "Mantén las piernas en V y las manos entrelazadas detrás. Inclínate a la izquierda, hacia el suelo entre ambas piernas y a la derecha. Vuelve a la vertical entre gestos.",
+    "respiracion": "Canta Har al bajar y Haray al subir.",
+    "final": "Al terminar, afloja los brazos, las muñecas y las piernas."
+  },
+  {
+    "origen": [
+      18,
+      19
+    ],
+    "grupo": "Kriya",
+    "titulo": "Torsión con candado por encima",
+    "tiempo": "≈ 3 min",
+    "figuras": [
+      [
+        "straddle-giro-alto-izq",
+        "A · Izquierda"
+      ],
+      [
+        "straddle-giro-alto-der",
+        "B · Derecha"
+      ]
+    ],
+    "instruccion": "Sigue en V. Entrelaza los dedos por encima de la cabeza y deja los codos ligeramente flexionados. Gira el tronco a ambos lados.",
+    "respiracion": "Inhala hacia la izquierda y exhala hacia la derecha. Mantén el mantra mental.",
+    "final": "Regresa al centro. Si ya practicas mulbandh, aplícalo suavemente antes de exhalar."
+  },
+  {
+    "origen": [
+      20,
+      21
+    ],
+    "grupo": "Kriya",
+    "titulo": "Torsión con candado frente al pecho",
+    "tiempo": "≈ 3 min",
+    "figuras": [
+      [
+        "straddle-giro-pecho-izq",
+        "A · Izquierda"
+      ],
+      [
+        "straddle-giro-pecho-der",
+        "B · Derecha"
+      ]
+    ],
+    "instruccion": "Con las piernas en V, entrelaza los dedos delante del esternón. Deja que las manos acompañen el giro del pecho.",
+    "respiracion": "Inhala a la izquierda y exhala a la derecha con el mantra mental.",
+    "final": "Alarga la columna en el centro, suelta al exhalar y afloja las piernas."
+  },
+  {
+    "origen": [
+      22,
+      23
+    ],
+    "grupo": "Kriya",
+    "titulo": "Incorporación con fuego por la boca",
+    "tiempo": "≈ 7 min",
+    "figuras": [
+      [
+        "sitali-fuego-abdominal-supino",
+        "A · Boca arriba"
+      ],
+      [
+        "sitali-fuego-abdominal-sentado",
+        "B · Tronco erguido"
+      ]
+    ],
+    "instruccion": "Túmbate con las piernas largas, un poco más abiertas que las caderas. Une las manos sobre el abdomen bajo. Incorpórate hasta sentarte y vuelve a bajar con control.",
+    "respiracion": "Con la lengua en U, inhala y exhala por la boca en pulsos. Adapta el ritmo si necesitas más aire.",
+    "final": "Descansa boca arriba."
+  },
+  {
+    "origen": [
+      24
+    ],
+    "grupo": "Kriya",
+    "titulo": "Silla baja · Cuervo",
+    "tiempo": "≈ 3 min 30 s",
+    "figuras": [
+      [
+        "silla-profunda-oracion",
+        ""
+      ]
+    ],
+    "instruccion": "Baja a una sentadilla con ambos talones apoyados. Deja que las rodillas sigan la dirección de los pies. Junta las palmas al esternón y abre el pecho.",
+    "respiracion": "Canta Har Har Mukande y recoge un poco el ombligo en cada Har.",
+    "final": "Suelta y estira las piernas antes de la rana."
+  },
+  {
+    "origen": [
+      25,
+      26
+    ],
+    "grupo": "Kriya",
+    "titulo": "Rana de Kundalini",
+    "tiempo": "≈ 3 min 30 s",
+    "figuras": [
+      [
+        "rana-kundalini-baja",
+        "A · Cuclillas"
+      ],
+      [
+        "rana-kundalini-alta",
+        "B · Pelvis arriba"
+      ]
+    ],
+    "instruccion": "En cuclillas, mantén los talones juntos y altos. Apoya las yemas de los dedos delante. Eleva la pelvis, alarga las rodillas y vuelve a bajar con control.",
+    "respiracion": "Pulsa el ombligo en Har Har. En Mukande, sube la pelvis y deja caer la cabeza.",
+    "variante": "Eleva las manos sobre bloques firmes si lo necesitas."
+  },
+  {
+    "origen": [
+      27
+    ],
+    "grupo": "Pausa",
+    "titulo": "Quietud sentada",
+    "tiempo": "≈ 4 min 30 s",
+    "figuras": [
+      [
+        "sukhasana-base",
+        ""
+      ]
+    ],
+    "instruccion": "Vuelve a una postura fácil cómoda. Apoya las manos en las rodillas y deja caer los hombros.",
+    "respiracion": "Observa cómo la respiración recupera su ritmo."
+  },
+  {
+    "origen": [
+      28
+    ],
+    "grupo": "Relajación",
+    "titulo": "Savasana",
+    "tiempo": "≈ 8 min 20 s",
+    "figuras": [
+      [
+        "savasana-palmas-arriba",
+        ""
+      ]
+    ],
+    "instruccion": "Túmbate boca arriba. Cúbrete si quieres y lleva la atención a los puntos de apoyo.",
+    "respiracion": "Deja fluir el aliento."
+  },
+  {
+    "origen": [
+      29,
+      30
+    ],
+    "grupo": "Regreso",
+    "titulo": "Torsión suave y regreso al asiento",
+    "tiempo": "≈ 30 s + 3–4 balanceos",
+    "figuras": [
+      [
+        "torsion-supina-una-rodilla",
+        "A · Torsión"
+      ],
+      [
+        "supino-abrazo-rodillas",
+        "B · Rodillas al pecho"
+      ]
+    ],
+    "instruccion": "Cruza una rodilla hacia el lado opuesto y cambia. Abraza las rodillas y balancéate para sentarte.",
+    "respiracion": "Respira sin forzar.",
+    "final": "Si el balanceo no te resulta cómodo, gira de lado e incorpórate con las manos."
+  },
+  {
+    "origen": [
+      31
+    ],
+    "grupo": "Meditación",
+    "titulo": "Brazos asimétricos",
+    "tiempo": "≈ 7 min 15 s",
+    "figuras": [
+      [
+        "meditacion-brazos-asimetricos",
+        ""
+      ]
+    ],
+    "instruccion": "Eleva el brazo derecho al lado de la oreja y el izquierdo en diagonal, a unos 60° del suelo. Palmas al frente y pulgares recogidos hacia la base del meñique.",
+    "respiracion": "Respira largo y profundo. Para terminar, inhala, haz una pausa breve mientras sacudes las manos y exhala con fuerza por la boca.",
+    "final": "Haz tres ciclos de cierre y baja los brazos."
+  },
+  {
+    "origen": [
+      32,
+      33
+    ],
+    "grupo": "Cierre",
+    "titulo": "El Eterno Sol y Sat Nam",
+    "tiempo": "≈ 1 min 30 s",
+    "figuras": [
+      [
+        "oracion-sentada",
+        "Canto"
+      ],
+      [
+        "sukhasana-reverencia",
+        "Reverencia"
+      ]
+    ],
+    "final": "Tras la dedicatoria, inclínate sobre las piernas cruzadas con las manos en oración. Vuelve despacio.",
+    "tipo": "cierre"
+  }
+]

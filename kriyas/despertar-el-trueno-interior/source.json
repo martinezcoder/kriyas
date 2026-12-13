@@ -1,0 +1,35 @@
+{
+  "url": "https://www.youtube.com/watch?v=Hog_eL-WYf8",
+  "video_id": "Hog_eL-WYf8",
+  "titulo_fuente": "Kriya Kundalini Yoga | Despertar el trueno interior | 1 hora",
+  "canal": "Rama Kaur",
+  "duracion_segundos": 3503,
+  "captura": {
+    "fecha": "2026-12-13",
+    "metodo": "Panel de YouTube y exportación nativa de la integración de Chrome en Codex",
+    "sha256": "c014d5b4cda4dea5778dbd6cdc56720395d6b94418b4bd478cd26aab77073209",
+    "comprobacion": {
+      "video": "Hog_eL-WYf8",
+      "language": "es",
+      "captions": "auto-generated",
+      "cues": 696,
+      "first": "0:01",
+      "last": "58:17",
+      "duration": "58:23",
+      "gaps": [
+        {
+          "from": "48:11",
+          "to": "50:58",
+          "seconds": 167
+        },
+        {
+          "from": "55:14",
+          "to": "56:04",
+          "seconds": 50
+        }
+      ]
+    }
+  },
+  "referencia_tradicional": "https://www.shaktakaur.com/yogic-resources/surat-shabd-yoga-awakening-inner-thunder-kriya",
+  "nota": "La exportación coincide con los límites visibles del panel. Los intervalos largos corresponden a meditación y relajación con música; el reconocimiento de mantras es irregular."
+}

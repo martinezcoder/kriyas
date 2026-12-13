@@ -1,0 +1,554 @@
+[
+  {
+    "origen": [
+      1,
+      2
+    ],
+    "grupo": "Apertura",
+    "titulo": "Postura fácil y apertura",
+    "tiempo": "≈ 2 min de centrado + ≈ 2 min 30 s de mantra",
+    "figuras": [
+      [
+        "the-brain-doctor-01",
+        "Centrado"
+      ],
+      [
+        "the-brain-doctor-02",
+        "Mantra"
+      ]
+    ],
+    "final": "Lleva la atención a la coronilla. Aplica mulbandh suave al terminar si ya lo practicas.",
+    "tipo": "apertura"
+  },
+  {
+    "origen": [
+      3,
+      4
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Círculos sufíes",
+    "tiempo": "≈ 2 min",
+    "figuras": [
+      [
+        "the-brain-doctor-03",
+        "A · Delante"
+      ],
+      [
+        "the-brain-doctor-04",
+        "B · Detrás"
+      ]
+    ],
+    "instruccion": "Pon las manos en las rodillas o los tobillos. Dibuja círculos con el torso, apoyando ambos isquiones. Cambia de sentido.",
+    "respiracion": "Inhala al pasar delante y exhala al pasar detrás, recogiendo un poco el abdomen."
+  },
+  {
+    "origen": [
+      5,
+      6
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Mariposa dinámica",
+    "tiempo": "≈ 45 s",
+    "figuras": [
+      [
+        "the-brain-doctor-05",
+        "A · Arriba"
+      ],
+      [
+        "the-brain-doctor-06",
+        "B · Abajo"
+      ]
+    ],
+    "instruccion": "Junta las plantas de los pies y acércalas al asiento. Deja que las rodillas suban y bajen sin empujarlas.",
+    "respiracion": "Respira con fluidez."
+  },
+  {
+    "origen": [
+      7,
+      8
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Media pinza dinámica",
+    "tiempo": "≈ 1 min por lado",
+    "figuras": [
+      [
+        "the-brain-doctor-07",
+        "A · Alarga"
+      ],
+      [
+        "the-brain-doctor-08",
+        "B · Inclina"
+      ]
+    ],
+    "instruccion": "Extiende una pierna y acerca la otra planta al muslo interno. Sujeta el pie, el tobillo o una cinta e inclínate desde las caderas.",
+    "respiracion": "Inhala al alargar, exhala al inclinarte.",
+    "final": "Antes de cambiar de lado, haz la pinza en medio loto si te resulta cómoda."
+  },
+  {
+    "origen": [
+      9
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Pinza en medio loto",
+    "tiempo": "≈ 30 s por lado",
+    "figuras": [
+      [
+        "the-brain-doctor-09",
+        ""
+      ]
+    ],
+    "instruccion": "Con una pierna extendida, lleva el pie contrario sobre el muslo. Inclínate con suavidad. Al terminar el lado, repite ambas pinzas con la otra pierna.",
+    "respiracion": "Respira con naturalidad.",
+    "final": "Si la rodilla se carga, conserva la planta junto al muslo interno."
+  },
+  {
+    "origen": [
+      10,
+      11
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Pinza completa dinámica",
+    "tiempo": "≈ 1 min 30 s",
+    "figuras": [
+      [
+        "the-brain-doctor-10",
+        "A · Brazos arriba"
+      ],
+      [
+        "the-brain-doctor-11",
+        "B · Inclínate"
+      ]
+    ],
+    "instruccion": "Estira las dos piernas. Eleva los brazos con las palmas mirándose y después inclínate hacia las piernas.",
+    "respiracion": "Inhala al elevar y alargar. Exhala al inclinarte."
+  },
+  {
+    "origen": [
+      12,
+      13
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Gato y vaca",
+    "tiempo": "≈ 1 min 30 s",
+    "figuras": [
+      [
+        "the-brain-doctor-12",
+        "A · Vaca"
+      ],
+      [
+        "the-brain-doctor-13",
+        "B · Gato"
+      ]
+    ],
+    "instruccion": "Apoya manos bajo hombros y rodillas bajo caderas. Abre el pecho y luego empuja el suelo para redondear la espalda.",
+    "respiracion": "Inhala en vaca y exhala en gato."
+  },
+  {
+    "origen": [
+      14,
+      15
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "De vaca a perro boca abajo",
+    "tiempo": "≈ 1 min",
+    "figuras": [
+      [
+        "the-brain-doctor-14",
+        "A · Vaca"
+      ],
+      [
+        "the-brain-doctor-15",
+        "B · Perro"
+      ]
+    ],
+    "instruccion": "Desde vaca, apoya los dedos de los pies y eleva la pelvis hacia perro boca abajo. Deja la cabeza suelta y vuelve a vaca.",
+    "respiracion": "Inhala al volver a vaca. Exhala al subir hacia perro."
+  },
+  {
+    "origen": [
+      16
+    ],
+    "grupo": "Pausa",
+    "titulo": "Balasana",
+    "tiempo": "≈ 30 s",
+    "figuras": [
+      [
+        "the-brain-doctor-16",
+        ""
+      ]
+    ],
+    "instruccion": "Acerca la pelvis a los talones, apoya la frente y alarga los brazos delante.",
+    "respiracion": "Deja fluir la respiración."
+  },
+  {
+    "origen": [
+      17,
+      18
+    ],
+    "grupo": "Calentamiento",
+    "titulo": "Pistón en antebrazos",
+    "tiempo": "≈ 1 min 30 s",
+    "figuras": [
+      [
+        "the-brain-doctor-17",
+        "A · Izquierda"
+      ],
+      [
+        "the-brain-doctor-18",
+        "B · Derecha"
+      ]
+    ],
+    "instruccion": "Reclínate sobre los antebrazos. Alterna acercar una rodilla al pecho y alargar la otra pierna.",
+    "respiracion": "Inhala al acercar la izquierda. Exhala al recoger la derecha."
+  },
+  {
+    "origen": [
+      19
+    ],
+    "grupo": "Pausa",
+    "titulo": "Savasana breve",
+    "tiempo": "≈ 40 s",
+    "figuras": [
+      [
+        "the-brain-doctor-19",
+        ""
+      ]
+    ],
+    "instruccion": "Reposa boca arriba con las palmas hacia el cielo.",
+    "respiracion": "Deja que la respiración se tranquilice."
+  },
+  {
+    "origen": [
+      20,
+      21
+    ],
+    "grupo": "Kriya 1",
+    "titulo": "Impulsos en loto o postura fácil",
+    "tiempo": "≈ 1 min 30 s",
+    "figuras": [
+      [
+        "the-brain-doctor-20",
+        "A · Apoya"
+      ],
+      [
+        "the-brain-doctor-21",
+        "B · Eleva"
+      ]
+    ],
+    "instruccion": "Siéntate en loto o postura fácil. Apoya las manos junto a las caderas y empuja para elevar y bajar el asiento con control.",
+    "respiracion": "Acompaña el gesto con respiración de fuego si ya la practicas."
+  },
+  {
+    "origen": [
+      22,
+      23
+    ],
+    "grupo": "Kriya 2",
+    "titulo": "Elevación del torso boca abajo",
+    "tiempo": "26 repeticiones",
+    "figuras": [
+      [
+        "the-brain-doctor-22",
+        "A · Baja"
+      ],
+      [
+        "the-brain-doctor-23",
+        "B · Eleva"
+      ]
+    ],
+    "instruccion": "Túmbate boca abajo y entrelaza las manos a la altura lumbar. Eleva el pecho manteniendo las piernas apoyadas.",
+    "respiracion": "Inhala al elevar el pecho y exhala al bajar."
+  },
+  {
+    "origen": [
+      24
+    ],
+    "grupo": "Pausa",
+    "titulo": "Descanso boca abajo",
+    "tiempo": "Después de la elevación del torso",
+    "figuras": [
+      [
+        "the-brain-doctor-24",
+        ""
+      ]
+    ],
+    "instruccion": "Apoya una mejilla y suelta el peso de los brazos y las piernas.",
+    "respiracion": "Respira sin forzar."
+  },
+  {
+    "origen": [
+      25,
+      26
+    ],
+    "grupo": "Kriya 3",
+    "titulo": "Elevar el torso y flexionar las piernas",
+    "tiempo": "26 repeticiones",
+    "figuras": [
+      [
+        "the-brain-doctor-25",
+        "A · Apoya"
+      ],
+      [
+        "the-brain-doctor-26",
+        "B · Eleva"
+      ]
+    ],
+    "instruccion": "Desde boca abajo, mantén las manos entrelazadas detrás. Eleva el pecho y acerca los talones a los glúteos.",
+    "respiracion": "Inhala al subir y exhala al regresar al suelo."
+  },
+  {
+    "origen": [
+      27
+    ],
+    "grupo": "Pausa",
+    "titulo": "Descanso boca abajo",
+    "tiempo": "Después de la elevación con piernas",
+    "figuras": [
+      [
+        "the-brain-doctor-27",
+        ""
+      ]
+    ],
+    "instruccion": "Deja caer brazos y piernas y apoya una mejilla.",
+    "respiracion": "Respira libre y observa las sensaciones."
+  },
+  {
+    "origen": [
+      28,
+      29
+    ],
+    "grupo": "Kriya 4",
+    "titulo": "Impulso de piernas y pelvis",
+    "tiempo": "26 repeticiones",
+    "figuras": [
+      [
+        "the-brain-doctor-28",
+        "A · Apoya"
+      ],
+      [
+        "the-brain-doctor-29",
+        "B · Eleva"
+      ]
+    ],
+    "instruccion": "Túmbate boca arriba y entrelaza los dedos sobre el ombligo. Eleva las piernas juntas y deja que la pelvis acompañe. Devuelve el peso al suelo con control.",
+    "respiracion": "Inhala al elevar. Exhala al regresar.",
+    "final": "Puedes apoyar las manos a los lados para ganar estabilidad."
+  },
+  {
+    "origen": [
+      30
+    ],
+    "grupo": "Pausa",
+    "titulo": "Savasana breve",
+    "tiempo": "≈ 1 min",
+    "figuras": [
+      [
+        "the-brain-doctor-30",
+        ""
+      ]
+    ],
+    "instruccion": "Relaja las piernas con las palmas hacia arriba.",
+    "respiracion": "Deja que el aliento se haga tranquilo."
+  },
+  {
+    "origen": [
+      31,
+      32
+    ],
+    "grupo": "Kriya 5",
+    "titulo": "Cuervo con palmadas",
+    "tiempo": "26 repeticiones",
+    "figuras": [
+      [
+        "the-brain-doctor-31",
+        "A · Al pecho"
+      ],
+      [
+        "the-brain-doctor-32",
+        "B · Arriba"
+      ]
+    ],
+    "instruccion": "Abre los pies y orienta las puntas hacia fuera. Baja a sentadilla con una palmada al pecho. Ponte de pie y da una palmada arriba.",
+    "respiracion": "Exhala al bajar e inhala al subir.",
+    "variante": "Puedes hacer una sentadilla menos profunda."
+  },
+  {
+    "origen": [
+      33
+    ],
+    "grupo": "Pausa",
+    "titulo": "Tadasana",
+    "tiempo": "≈ 25 s",
+    "figuras": [
+      [
+        "the-brain-doctor-33",
+        ""
+      ]
+    ],
+    "instruccion": "Quédate de pie con los brazos sueltos.",
+    "respiracion": "Respira profundo y recupera el aliento."
+  },
+  {
+    "origen": [
+      34
+    ],
+    "grupo": "Transición",
+    "titulo": "Estiramiento de cuádriceps",
+    "tiempo": "Breve · ambos lados",
+    "figuras": [
+      [
+        "the-brain-doctor-34",
+        ""
+      ]
+    ],
+    "instruccion": "Flexiona una rodilla y toma el pie por detrás. Mantén el tronco erguido, suelta y repite al otro lado.",
+    "respiracion": "Respira con naturalidad."
+  },
+  {
+    "origen": [
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "grupo": "Kriya 6",
+    "titulo": "Har Har Har Hari · Palmas y palmadas",
+    "tiempo": "≈ 2 min",
+    "figuras": [
+      [
+        "the-brain-doctor-35",
+        "Bombeo"
+      ],
+      [
+        "the-brain-doctor-36",
+        "A · Suelo"
+      ],
+      [
+        "the-brain-doctor-37",
+        "B · Arriba"
+      ],
+      [
+        "the-brain-doctor-38",
+        "C · Frente"
+      ],
+      [
+        "the-brain-doctor-39",
+        "D · Detrás"
+      ]
+    ],
+    "instruccion": "En postura fácil, abre los brazos con las palmas hacia abajo. Tras tres bombeos, toca el suelo. Repite los bombeos antes de cada palmada, primero arriba, luego delante y finalmente detrás de la cabeza.",
+    "respiracion": "Coordina los tres bombeos con Har Har Har y cada apoyo o palmada con Hari."
+  },
+  {
+    "origen": [
+      40
+    ],
+    "grupo": "Kriya 7",
+    "titulo": "La misma secuencia con Guru Gaitri",
+    "tiempo": "≈ 2 min 30 s",
+    "figuras": [
+      [
+        "the-brain-doctor-40",
+        ""
+      ]
+    ],
+    "instruccion": "Vuelve a los bombeos y los cuatro gestos del cuadro anterior, ahora con Guru Gaitri.",
+    "respiracion": "Deja que el aire siga el canto. Las palmadas coinciden con Apaaray y Akaamay."
+  },
+  {
+    "origen": [
+      41
+    ],
+    "grupo": "Kriya 8",
+    "titulo": "Repetición de Har Har Har Hari",
+    "tiempo": "≈ 3 min",
+    "figuras": [
+      [
+        "the-brain-doctor-41",
+        ""
+      ]
+    ],
+    "instruccion": "Suelta los hombros y repite los bombeos y las cuatro posiciones de manos de Har Har Har Hari.",
+    "respiracion": "Coordina la respiración con el canto.",
+    "final": "Cierra con una inhalación y un mulbandh suave si lo practicas."
+  },
+  {
+    "origen": [
+      42,
+      43,
+      44
+    ],
+    "grupo": "Kriya 9",
+    "titulo": "Escucha, canto y silencio",
+    "tiempo": "≈ 1 min 30 s + ≈ 6 min 30 s + ≈ 1 min",
+    "figuras": [
+      [
+        "the-brain-doctor-42",
+        "A · Escucha"
+      ],
+      [
+        "the-brain-doctor-43",
+        "B · Canto"
+      ],
+      [
+        "the-brain-doctor-44",
+        "C · Quietud"
+      ]
+    ],
+    "instruccion": "Siéntate con índice y pulgar juntos sobre las rodillas. Escucha primero. Canta después y deja que el torso, los hombros y las manos se muevan libremente. Termina en silencio.",
+    "respiracion": "Deja que el aire siga el canto. Al parar, siente la respiración y los apoyos."
+  },
+  {
+    "origen": [
+      45
+    ],
+    "grupo": "Relajación",
+    "titulo": "Savasana",
+    "tiempo": "≈ 6 min 30 s",
+    "figuras": [
+      [
+        "the-brain-doctor-45",
+        ""
+      ]
+    ],
+    "instruccion": "Túmbate boca arriba y deja las palmas hacia el cielo.",
+    "respiracion": "Respira con naturalidad."
+  },
+  {
+    "origen": [
+      46,
+      47
+    ],
+    "grupo": "Regreso",
+    "titulo": "Torsión suave y regreso al asiento",
+    "tiempo": "Breve · ambos lados",
+    "figuras": [
+      [
+        "the-brain-doctor-46",
+        "A · Torsión"
+      ],
+      [
+        "the-brain-doctor-47",
+        "B · Regreso"
+      ]
+    ],
+    "instruccion": "Mueve dedos y tobillos. Cruza una rodilla al lado opuesto y cambia. Abraza las rodillas y rueda suavemente para sentarte.",
+    "respiracion": "Mantén el aliento libre y vuelve a sentarte con calma."
+  },
+  {
+    "origen": [
+      48
+    ],
+    "grupo": "Cierre",
+    "titulo": "El Eterno Sol y Sat Nam",
+    "tiempo": "≈ 1 min",
+    "figuras": [
+      [
+        "the-brain-doctor-48",
+        ""
+      ]
+    ],
+    "tipo": "cierre"
+  }
+]

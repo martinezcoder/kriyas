@@ -1,34 +1,7 @@
 [
   {
-    "titulo": "Apertura",
-    "subtitulo": "Asiento, atención y canto inicial",
-    "practicas": [
-      {
-        "id": "postura-facil",
-        "titulo": "Postura fácil · Sukhasana",
-        "pose": "sukhasana-base",
-        "texto": [
-          "Siéntate sobre los isquiones, cruza las piernas con comodidad y apoya las manos sobre los muslos o las rodillas. Alarga el tronco, deja caer los hombros y recoge apenas el mentón.",
-          "Eleva el asiento con una manta firme si la pelvis cae hacia atrás. Puedes apoyar las rodillas o sentarte en una silla con los pies en el suelo.",
-          "Las caderas se flexionan, se abren y rotan hacia fuera. Los extensores del tronco sostienen la vertical con poca carga. Deja espacio para que el diafragma y las costillas se muevan."
-        ]
-      },
-      {
-        "id": "adi-mantra",
-        "titulo": "Adi Mantra · Ong Namo Guru Dev Namo",
-        "pose": "oracion-sentada",
-        "texto": [
-          "Desde postura fácil, reúne las palmas a la altura del esternón. Inhala con comodidad y canta Ong Namo Guru Dev Namo al exhalar. Repite tres veces y deja una toma de aire entre cada repetición.",
-          "En la tradición del Kundalini Yoga, este canto sirve para centrar la atención y conectar con la sabiduría interior. Mantén la presión de las palmas ligera y permite que la voz siga el flujo del aire.",
-          "Algunas clases añaden el Mangala Charan Mantra tras el Adi Mantra. Su comienzo es Aad Guray Nameh, seguido de Jugaad Guray Nameh, Sat Guray Nameh y Siri Guru Devay Nameh."
-        ]
-      }
-    ]
-  },
-  {
     "titulo": "Savasana y regreso",
     "subtitulo": "Relajación boca arriba y transición al movimiento",
-    "solo_libro": true,
     "practicas": [
       {
         "id": "savasana",
@@ -58,40 +31,132 @@
           "pose": "savasana-palmas-arriba",
           "fase": "Savasana · inspiración",
           "musculos": [
-            {"musculo": "Diafragma", "funcion": "motor", "marca": [184, 33], "trazos": [[153, 65, 161, 107, 17]], "proyeccion": true},
-            {"musculo": "Intercostales externos", "funcion": "sinergista", "marca": [107, 123], "trazos": [[111, 71, 134, 86, 8], [114, 81, 137, 96, 8], [119, 92, 140, 106, 7]], "proyeccion": true}
+            {
+              "musculo": "Diafragma",
+              "funcion": "motor",
+              "marca": [
+                184,
+                33
+              ],
+              "trazos": [
+                [
+                  153,
+                  65,
+                  161,
+                  107,
+                  17
+                ]
+              ],
+              "proyeccion": true
+            },
+            {
+              "musculo": "Intercostales externos",
+              "funcion": "sinergista",
+              "marca": [
+                107,
+                123
+              ],
+              "trazos": [
+                [
+                  111,
+                  71,
+                  134,
+                  86,
+                  8
+                ],
+                [
+                  114,
+                  81,
+                  137,
+                  96,
+                  8
+                ],
+                [
+                  119,
+                  92,
+                  140,
+                  106,
+                  7
+                ]
+              ],
+              "proyeccion": true
+            }
           ]
         },
         {
           "pose": "torsion-supina-una-rodilla",
           "fase": "Torsión · descenso con control",
           "musculos": [
-            {"musculo": "Oblicuo externo · freno", "funcion": "motor", "marca": [173, 185], "trazos": [[170, 110, 211, 151, 27]]},
-            {"musculo": "Multífidos", "funcion": "estabilizador", "marca": [217, 50], "trazos": [[190, 101, 223, 119, 10]], "proyeccion": true},
-            {"musculo": "Glúteo medio · fibras posteriores", "funcion": "elongación", "marca": [333, 104], "trazos": [[212, 143, 239, 178, 22]], "proyeccion": true}
+            {
+              "musculo": "Oblicuo externo · freno",
+              "funcion": "motor",
+              "marca": [
+                173,
+                185
+              ],
+              "trazos": [
+                [
+                  170,
+                  110,
+                  211,
+                  151,
+                  27
+                ]
+              ]
+            },
+            {
+              "musculo": "Multífidos",
+              "funcion": "estabilizador",
+              "marca": [
+                217,
+                50
+              ],
+              "trazos": [
+                [
+                  190,
+                  101,
+                  223,
+                  119,
+                  10
+                ]
+              ],
+              "proyeccion": true
+            },
+            {
+              "musculo": "Glúteo medio · fibras posteriores",
+              "funcion": "elongación",
+              "marca": [
+                333,
+                104
+              ],
+              "trazos": [
+                [
+                  212,
+                  143,
+                  239,
+                  178,
+                  22
+                ]
+              ],
+              "proyeccion": true
+            }
           ]
         }
       ]
     },
     "referencias": [
-      ["[1] 3HO · Creating a Home Practice Session", "https://www.3ho.org/creating-a-home-practice-session/"],
-      ["[2] OpenStax · El proceso de la respiración, § 22.3", "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"],
-      ["[3] OpenStax · Musculatura de la pared abdominal, § 11.4", "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax"]
-    ]
-  },
-  {
-    "titulo": "Cierre",
-    "subtitulo": "Canto de despedida",
-    "practicas": [
-      {
-        "id": "eterno-sol",
-        "titulo": "El Eterno Sol · Canto de cierre",
-        "pose": "oracion-sentada",
-        "texto": [
-          "Vuelve a una postura sentada cómoda y reúne las palmas al pecho. Canta El Eterno Sol, el canto de despedida conocido en inglés como Long Time Sun Shine. Dedícalo si lo deseas.",
-          "Toma aire entre frases y suelta la presión en los hombros. Si la práctica incluye Sat Nam al terminar, cántalo con una exhalación cómoda y deja reposar las manos."
-        ]
-      }
+      [
+        "[1] 3HO · Creating a Home Practice Session",
+        "https://www.3ho.org/creating-a-home-practice-session/"
+      ],
+      [
+        "[2] OpenStax · El proceso de la respiración, § 22.3",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+      ],
+      [
+        "[3] OpenStax · Musculatura de la pared abdominal, § 11.4",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax"
+      ]
     ]
   }
 ]

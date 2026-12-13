@@ -42,13 +42,12 @@ def main():
                 chapter_spec = next((spec for spec in read_json(manifest)["capitulos"]
                                      if spec["kriya"] == guide_dir.name), None)
                 if chapter_spec:
-                    common = read_json(manifest.with_name("practicas_comunes.json"))
                     style = compact_styles(args.library, args.fonts)
                     with TemporaryDirectory(prefix="kriya-edicion-") as temp:
                         chapter = load_chapter(chapter_spec, args.library, style, temp,
                                                directory=args.guide, fonts=args.fonts)
                         action = write_guide if args.command == "render" else validate_guide
-                        pages = action(chapter, common, args.library, style, args.pdf)
+                        pages = action(chapter, style, args.pdf)
                     print(f"{args.pdf or chapter.output}: {pages} páginas A4 validadas")
                     return 0
         guide, references, illustrations = load_guide(args.guide, args.library)

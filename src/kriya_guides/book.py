@@ -1,6 +1,7 @@
 """Compone el libro y las guías compactas a partir de las ediciones revisadas."""
 
 import argparse
+import re
 from dataclasses import dataclass
 from io import BytesIO
 from pathlib import Path
@@ -18,6 +19,7 @@ from .anatomy_edition import panel as imported_panel
 from .compact import CARD_HEIGHT, CARDS_PER_PAGE, GAP, Card, render_sheets
 from .model import TILES_PER_PAGE, blocks, load_guide, read_json
 from .muscle_map import MuscleMap
+from .plates import load_plates, render_plates
 from .rendering import A4, CONTENT_WIDTH, HEIGHT, INK, MARGIN, RULE, SAGE, WIDTH, figure_reader, image_in_box, para, render, styles
 
 BOOK_OUTPUT = Path("libro/output/Libro_de_Kriyas_A4.pdf")
@@ -30,12 +32,18 @@ class Chapter:
     title: str
     source: PdfReader
     front: int
-    plates: int
     original_preparation: bool
     cards: list
     sheets: PdfReader
     references: int
     output: Path
+    plates_pdf: PdfReader
+    areas: dict
+    plate_numbers: dict
+
+    @property
+    def plate_pages(self):
+        return len(self.plates_pdf.pages)
 
 
 def compact_styles(library, fonts=None):
@@ -71,7 +79,6 @@ def _native_text(card, edits):
     detail.update({key: edits[key] for key in ("articulaciones", "respiracion") if key in edits})
     allowed = edits.get("fases")
     return [
-        *text_blocks(edits.get("practica", card["practica"])),
         *([("Variantes", card["variantes"])] if card.get("variantes") else []),
         ("Enfoque energético", edits.get("energia", card["energia"])),
         ("Articulaciones", detail["articulaciones"]),
@@ -79,7 +86,7 @@ def _native_text(card, edits):
           for f in detail["fases"] if not allowed or f["nombre"] in allowed),
         *((label, detail[key]) for label, key in [
             ("Estabilizadores", "estabilizadores"), ("Elongación", "elongacion"),
-            ("Respiración", "respiracion"), ("Ajuste", "ajustes"), ("En clase", "consigna"),
+            ("Respiración", "respiracion"), ("Ajuste biomecánico", "ajustes"),
             ("Evidencia", "evidencia"),
         ] if key in detail),
     ]
@@ -91,11 +98,11 @@ def _imported_text(card, edits):
     if fields := edits.get("bloques_anatomia"):
         anatomy = [row for row in anatomy if row[0] in fields]
     return [
-        *text_blocks(edits.get("practica", card["practica"])),
         ("Enfoque energético", edits.get("energia", card["energia"])),
         *([("Enfoque anatómico", introduction)] if introduction else []),
         *((label or "Trabajo muscular", text) for label, text in text_blocks(anatomy)),
-        *text_blocks(edits.get("notas", card.get("notas", []))),
+        *((label, text) for label, text in text_blocks(edits.get("notas", card.get("notas", [])))
+          if label != "En clase"),
     ]
 
 
@@ -117,11 +124,15 @@ def _cards(entries, spec, library, catalog, *, native=False):
                 if not phases or p["fase"] in phases
             ]
             if panels:
-                maps.append({"paneles": panels})
+                maps.append({"paneles": [
+                    {**panel, "fase": re.sub(r"^\d{2}\s*·\s*", "", panel["fase"])}
+                    for panel in panels
+                ]})
         if not maps:
             raise ValueError(f"Falta mapa muscular en «{entry['titulo']}»")
         time = entry.get("tiempo", entry.get("subtitulo", "").partition(" · ")[2])
-        text = _native_text(entry, changes) if native else _imported_text(entry, changes)
+        build_text = _native_text if native else _imported_text
+        text = build_text(entry, changes)
         cards.append(Card(changes.get("titulo", entry["titulo"]), numbers,
                           changes.get("tiempo", time), text, maps))
     return cards
@@ -135,7 +146,8 @@ def load_chapter(spec, library, style, temp, *, directory=None, fonts=None):
     raw = read_json(directory / "kriya.json")
     catalog = read_json(library / "catalog.json")
     has_preparation = False
-    if "ejercicios" in raw:
+    native = "ejercicios" in raw
+    if native:
         raw, references, tiles = load_guide(directory, library)
         title = raw["titulo"]
         legacy = Path(temp) / raw["archivo_pdf"]
@@ -148,7 +160,6 @@ def load_chapter(spec, library, style, temp, *, directory=None, fonts=None):
         plates = (len(tiles) + TILES_PER_PAGE - 1) // TILES_PER_PAGE
         ref_pages = 1
         output = directory / "output" / f"{Path(raw['archivo_pdf']).stem}_Compacta.pdf"
-        cards = _cards(entries, spec, library, catalog, native=True)
     else:
         source = PdfReader(directory / spec["fuente_pdf"])
         if isinstance(raw, list):
@@ -164,15 +175,22 @@ def load_chapter(spec, library, style, temp, *, directory=None, fonts=None):
             ref_pages = 2
         filename = Path(spec["fuente_pdf"]).name.replace("_Anatomia.pdf", "_Compacta.pdf")
         output = directory / "output" / filename
-        cards = _cards(entries, spec, library, catalog)
     stored = {n for _, numbers in entries for n in numbers}
+    cards = _cards(entries, spec, library, catalog, native=native)
     mapped = {int(key) for key in spec.get("comunes", {})} | {n for card in cards for n in card.numbers}
     if not cards or mapped != stored or stored != set(range(1, max(stored) + 1)):
         raise ValueError(f"Falta una ficha o un enlace a prácticas comunes en «{title}»")
+    layouts = load_plates(directory / "laminas.json", stored, catalog)
+    edges = read_json(directory.parent.parent / "libro" / "apertura_cierre.json")
+    plates_pdf, areas = render_plates(title, layouts, edges, catalog, library, style)
+    plate_numbers = {original: number for number, layout in enumerate(layouts, 1)
+                     for original in layout["origen"]}
+    for card in cards:
+        card.numbers = sorted({plate_numbers[number] for number in card.numbers})
     sheets = PdfReader(BytesIO(render_sheets(title, cards, style, library)))
     _check_sheet_counts(sheets.pages, cards, title)
-    return Chapter(spec, title, source, plates + 1, plates, has_preparation,
-                   cards, sheets, ref_pages, output)
+    return Chapter(spec, title, source, plates + 1, has_preparation,
+                   cards, sheets, ref_pages, output, plates_pdf, areas, plate_numbers)
 
 
 def _check_sheet_counts(pages, cards, title):
@@ -195,16 +213,13 @@ def _front_heading(canvas, style, category, title, subtitle):
     return y
 
 
-def _common_pages(common, chapters, library, style, *, book=False):
+def _common_pages(common, library, style):
     out = BytesIO()
     canvas = Canvas(out, pagesize=A4, invariant=1, pageCompression=1)
     catalog = read_json(library / "catalog.json")
     common_positions = {}
     section_positions = {}
-    notes = [(chapter.title, " ".join(chapter.spec.get("notas", []))) for chapter in chapters]
-    remaining_notes = []
-    sections = [section for section in common if book or not section.get("solo_libro")]
-    for page_index, section in enumerate(sections):
+    for page_index, section in enumerate(common):
         section_positions[section["titulo"]] = page_index
         y = _front_heading(canvas, style, "KUNDALINI YOGA / PRÁCTICAS COMUNES",
                            section["titulo"], section["subtitulo"])
@@ -220,17 +235,6 @@ def _common_pages(common, chapters, library, style, *, book=False):
             art = figure_reader(library / catalog[entry["pose"]]["archivo"])
             image_in_box(canvas, art, WIDTH - MARGIN - 141, min(top - 100, y + 1), 141, 100)
             y = min(y, top - 109) - 16
-        if page_index == 0:
-            y = _paragraph(canvas, style["section"], "Indicaciones de cada práctica", MARGIN, y, CONTENT_WIDTH) - 7
-            for name, note in notes:
-                if not note:
-                    continue
-                text = f"{name}. {note}"
-                _, height = para(text, style["small"]).wrap(CONTENT_WIDTH, HEIGHT)
-                if remaining_notes or y - height < 73:
-                    remaining_notes.append(text)
-                else:
-                    y = _paragraph(canvas, style["small"], text, MARGIN, y, CONTENT_WIDTH) - 7
         if anatomy := section.get("mapa"):
             panels = [{**panel, "archivo_pose": catalog[panel["pose"]]["archivo"]}
                       for panel in anatomy["paneles"]]
@@ -252,19 +256,11 @@ def _common_pages(common, chapters, library, style, *, book=False):
         if y < 56:
             raise ValueError(f"Desborda la sección común «{section['titulo']}»")
         canvas.showPage()
-    for group in blocks(remaining_notes, 12):
-        y = _front_heading(canvas, style, "KUNDALINI YOGA / PRÁCTICAS COMUNES",
-                           "Indicaciones de cada práctica", "Apertura, reposo y cierre por kriya")
-        for text in group:
-            y = _paragraph(canvas, style["small"], text, MARGIN, y, CONTENT_WIDTH) - 9
-        if y < 42:
-            raise ValueError("Las indicaciones de práctica necesitan textos más breves")
-        canvas.showPage()
     canvas.save()
     return PdfReader(out), common_positions, section_positions
 
 
-def _page_number(page, title, index, style, *, imported):
+def _page_number(page, title, index, style, *, imported, grayscale):
     out = BytesIO()
     canvas = Canvas(out, pagesize=A4, invariant=1, pageCompression=1)
     if imported:
@@ -272,10 +268,10 @@ def _page_number(page, title, index, style, *, imported):
         canvas.setFillColor(HexColor("#ffffff"))
         canvas.rect(WIDTH - 58, 12, 58, 27, fill=1, stroke=0)
     else:
-        canvas.setStrokeColor(RULE)
+        canvas.setStrokeColor(HexColor("#bbbbbb") if grayscale else RULE)
         canvas.setLineWidth(0.48)
         canvas.line(MARGIN, 29, WIDTH - MARGIN, 29)
-    canvas.setFillColor(INK)
+    canvas.setFillColor(HexColor("#222222") if grayscale else INK)
     canvas.setFont(style["small"].fontName, 7.4)
     if not imported:
         canvas.drawString(MARGIN, 17, title)
@@ -286,10 +282,10 @@ def _page_number(page, title, index, style, *, imported):
     return page
 
 
-def _copy_page(writer, page, title, style, *, imported=False):
+def _copy_page(writer, page, title, style, *, imported=False, grayscale=False):
     target = len(writer.pages)
     clone = writer.add_page(page, excluded_keys=["/Annots"])
-    _page_number(clone, title, target, style, imported=imported)
+    _page_number(clone, title, target, style, imported=imported, grayscale=grayscale)
     for ref in page.get("/Annots", []):
         obj = ref.get_object()
         if url := obj.get("/A", {}).get("/URI"):
@@ -302,24 +298,14 @@ def _link(writer, page, rect, target, y=None):
                                      fit=Fit.fit() if y is None else Fit.fit_horizontally(y)))
 
 
-def _episode(writer, chapter, label, style, common_targets, *, common=None):
+def _episode(writer, chapter, label, style, common_targets):
     start = len(writer.pages)
     _copy_page(writer, chapter.source.pages[0], label, style, imported=True)
     parent = writer.add_outline_item(chapter.title, start)
-    if common:
-        pages, positions, sections = common
-        front_start = len(writer.pages)
-        for page in pages.pages:
-            _copy_page(writer, page, label, style)
-        common_targets = {key: (front_start + index, y) for key, (index, y) in positions.items()}
-        for name, pos in sections.items():
-            writer.add_outline_item(name, front_start + pos, parent=parent)
     first_plate = len(writer.pages)
-    for i, page in enumerate(chapter.source.pages[1:chapter.front], 1):
-        index = _copy_page(writer, page, label, style, imported=True)
+    for i, page in enumerate(chapter.plates_pdf.pages, 1):
+        index = _copy_page(writer, page, label, style, grayscale=True)
         writer.add_outline_item(f"Lámina {i:02d}", index, parent=parent)
-    if chapter.original_preparation:
-        _copy_page(writer, chapter.source.pages[chapter.front], label, style, imported=True)
     first_card = len(writer.pages)
     for page in chapter.sheets.pages:
         _copy_page(writer, page, label, style)
@@ -333,12 +319,14 @@ def _episode(writer, chapter, label, style, common_targets, *, common=None):
             destinations.setdefault(number, position)
     for number, key in chapter.spec.get("comunes", {}).items():
         if key in common_targets:
-            destinations[int(number)] = common_targets[key]
-    for i, page in enumerate(chapter.source.pages[1:chapter.front]):
-        original = [a.get_object() for a in page.get("/Annots", []) if "/Dest" in a.get_object()]
-        for n, link in enumerate(original, i * TILES_PER_PAGE + 1):
-            if n in destinations:
-                _link(writer, first_plate + i, tuple(link["/Rect"]), *destinations[n])
+            mapped_number = chapter.plate_numbers[int(number)]
+            destinations.setdefault(mapped_number, common_targets[key])
+    for number, (i, rect) in chapter.areas.items():
+        if number in destinations:
+            _link(writer, first_plate + i, rect, *destinations[number])
+    if chapter.original_preparation:
+        index = _copy_page(writer, chapter.source.pages[chapter.front], label, style, imported=True)
+        writer.add_outline_item("Antes de comenzar", index, parent=parent)
     writer.add_outline_item("Referencias", len(writer.pages), parent=parent)
     for page in chapter.source.pages[-chapter.references:]:
         _copy_page(writer, page, label, style, imported=True)
@@ -389,19 +377,17 @@ def _write(writer, target, title):
     return len(checked.pages)
 
 
-def write_guide(chapter, common, library, style, target=None):
+def write_guide(chapter, style, target=None):
     edition = PdfWriter()
-    pages = _common_pages(common, [chapter], library, style)
-    _episode(edition, chapter, chapter.title, style, {}, common=pages)
+    _episode(edition, chapter, chapter.title, style, {})
     return _write(edition, target or chapter.output, chapter.title)
 
 
-def validate_guide(chapter, common, library, style, target=None):
+def validate_guide(chapter, style, target=None):
     pages = PdfReader(target or chapter.output).pages
-    front, _, _ = _common_pages(common, [chapter], library, style)
-    first_sheet = chapter.front + len(front.pages) + chapter.original_preparation
+    first_sheet = 1 + chapter.plate_pages
     last_sheet = first_sheet + len(chapter.sheets.pages)
-    if len(pages) != last_sheet + chapter.references:
+    if len(pages) != last_sheet + chapter.references + chapter.original_preparation:
         raise ValueError(f"Número de páginas inesperado en «{chapter.title}»")
     _check_folios(pages)
     _check_sheet_counts(pages[first_sheet:last_sheet], chapter.cards, chapter.title)
@@ -417,13 +403,13 @@ def publish(manifest, library, output, *, individual=True):
         if not chapters:
             raise ValueError("El libro debe contener al menos un capítulo")
         title = data["titulo"]
-        public, positions, sections = _common_pages(common, chapters, library, style, book=True)
+        public, positions, sections = _common_pages(common, library, style)
         index_count = (len(chapters) + len(sections) + INDEX_ENTRIES_PER_PAGE - 1) // INDEX_ENTRIES_PER_PAGE
         entries = [(name, index_count + position) for name, position in sections.items()]
         start = index_count + len(public.pages)
         for chapter in chapters:
             entries.append((chapter.title, start))
-            start += chapter.front + chapter.original_preparation + len(chapter.sheets.pages) + chapter.references
+            start += 1 + chapter.plate_pages + chapter.original_preparation + len(chapter.sheets.pages) + chapter.references
         index, links = _index(title, data["subtitulo"], entries, style)
         writer = PdfWriter()
         for page in index.pages:
@@ -437,7 +423,8 @@ def publish(manifest, library, output, *, individual=True):
         for chapter, (_, expected) in zip(chapters, entries[len(sections):]):
             if len(writer.pages) != expected:
                 raise ValueError("Las páginas del índice no coinciden con los capítulos")
-            unknown = set(chapter.spec.get("comunes", {}).values()) - targets.keys()
+            edges = {"postura-facil", "adi-mantra", "eterno-sol"}
+            unknown = set(chapter.spec.get("comunes", {}).values()) - targets.keys() - edges
             if unknown:
                 raise ValueError(f"Prácticas comunes sin definición en «{chapter.title}»: {', '.join(sorted(unknown))}")
             _episode(writer, chapter, title, style, targets)
@@ -446,7 +433,7 @@ def publish(manifest, library, output, *, individual=True):
         print(f"{output}: {_write(writer, output, title)} páginas")
         if individual:
             for chapter in chapters:
-                print(f"{chapter.output}: {write_guide(chapter, common, library, style)} páginas")
+                print(f"{chapter.output}: {write_guide(chapter, style)} páginas")
 
 
 def main():
