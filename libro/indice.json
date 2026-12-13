@@ -1,0 +1,95 @@
+{
+  "titulo": "Libro de kriyas de Kundalini Yoga",
+  "subtitulo": "Guías ilustradas para preparar e impartir la práctica",
+  "capitulos": [
+    {
+      "kriya": "relajar-espalda-baja",
+      "comunes": {"1": "postura-facil", "2": "adi-mantra", "28": "savasana", "29": "torsion-rodilla-cruzada", "32": "eterno-sol"},
+      "notas": ["Tras el Adi Mantra, añade el Mangala Charan Mantra. El cierre incluye una dedicatoria y una reverencia."],
+      "ajustes": {
+        "Oración e inclinación de cierre": {
+          "titulo": "Inclinación de cierre",
+          "tiempo": "≈ 1 min 30 s con el canto",
+          "practica": "Tras el canto y la dedicatoria, inclínate sobre las piernas cruzadas, con las manos en oración. Vuelve despacio.",
+          "energia": "La inclinación cierra la práctica con gratitud [2].",
+          "fases": ["Inclinarse y volver"],
+          "articulaciones": "Flexión de caderas y columna al inclinarse, con codos flexionados.",
+          "respiracion": "Deja que el diafragma sostenga una respiración libre al permanecer inclinada.",
+          "paneles": ["Reverencia · descenso"]
+        }
+      }
+    },
+    {
+      "kriya": "equilibrio-de-la-pelvis",
+      "fuente_pdf": "fuentes/Equilibrio_de_la_pelvis_Guia_A4_Anatomia.pdf",
+      "comunes": {"1": "postura-facil", "2": "adi-mantra", "15": "savasana", "31": "savasana", "32": "torsion-rodilla-cruzada"},
+      "notas": ["Tras el Adi Mantra, canta tres veces el Mangala Charan. Al cerrar, canta El Eterno Sol dos veces y tres Sat Nam prolongados."],
+      "ajustes": {
+        "Pistón y reposo breve": {
+          "titulo": "Pistón",
+          "tiempo": "≈ 1 min",
+          "practica": ["Reclínate sobre los antebrazos con el pecho abierto. Inhala al acercar la rodilla izquierda al tronco y alargar la otra pierna sin apoyarla. Exhala al recoger la derecha y extender la izquierda. Alterna de forma continua. Al terminar, estira ambas piernas y bájalas al exhalar. Pasa al reposo del recuadro 15."],
+          "anatomia": [
+            ["Pistón", "El iliopsoas atrae el muslo y colaboran el recto femoral y el sartorio. En la otra pierna el cuádriceps extiende la rodilla y los flexores de cadera pueden frenar el descenso. Oblicuos y transverso limitan el arqueo lumbar. El serrato anterior sostiene el apoyo sobre los antebrazos."],
+            ["Ajuste", "Eleva más la pierna larga o apoya un pie entre cambios si la zona lumbar pierde comodidad. [5–7]"]
+          ],
+          "paneles": ["13 · A / Recoge izquierda", "14 · B / Recoge derecha"]
+        },
+        "Balasana y Savasana": {
+          "titulo": "Balasana",
+          "tiempo": "≈ 45 s",
+          "practica": ["Acerca la pelvis hacia los talones y apoya la frente. Deja los brazos a los lados o en una posición cómoda. Separa las rodillas si necesitas espacio. Puedes poner una manta entre pelvis y talones o un soporte bajo el pecho. Respira sin dirigir el ritmo."],
+          "energia": "Balasana permite pasar del esfuerzo a la quietud.",
+          "bloques_anatomia": ["Balasana"],
+          "notas": [["En clase", "«Apoya la frente y afloja»."]],
+          "paneles": ["30 · Balasana"]
+        },
+        "Quietud y oración": {
+          "titulo": "Quietud y terminación",
+          "practica": ["Realiza cuatro ciclos de terminación. Inhala profundamente, suspende el aire un instante cómodo mientras recoges el ombligo y continúa moviendo los dedos. Suelta el aire de una vez por la boca. Omite la retención si genera tensión. Relaja las manos y reposa ≈ 45 s con respiración natural."],
+          "bloques_anatomia": ["Espiración y quietud"],
+          "paneles": ["36 · Quietud con respiración libre"]
+        }
+      }
+    },
+    {
+      "kriya": "autoajuste-de-la-columna",
+      "fuente_pdf": "fuentes/Autoajuste_de_la_columna_Guia_A4_Anatomia.pdf",
+      "comunes": {"1": "postura-facil", "2": "adi-mantra", "35": "savasana", "40": "eterno-sol"},
+      "notas": ["Al abrir, visualiza el eje desde la tierra hasta la coronilla. Canta el Adi Mantra y el Mangala Charan tres veces cada uno y termina con un mulbandh suave si lo practicas. Tras el reposo, balancéate suavemente con las rodillas recogidas."],
+      "ajustes": {
+        "Adi Shakti · Mantras y cierre": {
+          "titulo": "Adi Shakti · Mantras de la meditación",
+          "tiempo": "≈ 3 min + ≈ 4 min",
+          "practica": ["Con las manos en copa, recita Sa Ta Na Ma manteniendo la imagen del haz de luz. Después canta el Kundalini Bhakti Mantra, que comienza con Adi Shakti Namo Namo. Al terminar, inhala, aplica suavemente mulbandh y exhala al soltar. [2,3]"],
+          "anatomia": "El deltoides anterior y los flexores del codo sostienen las manos en copa. La pared abdominal dosifica la espiración del canto y el diafragma permite la siguiente inspiración.",
+          "paneles": ["38 · Sa Ta Na Ma", "39 · Kundalini Bhakti"]
+        }
+      }
+    },
+    {
+      "kriya": "nabhi-kriya-para-la-digestion",
+      "fuente_pdf": "fuentes/Nabhi_Kriya_para_la_digestion_Guia_A4_Anatomia.pdf",
+      "comunes": {"1": "postura-facil", "2": "adi-mantra", "32": "savasana", "33": "torsion-rodilla-cruzada", "35": "eterno-sol"},
+      "notas": ["Tras el Adi Mantra, canta el Mangala Charan. Al terminar, inhala y aplica suavemente el cierre raíz si lo conoces. Suéltalo al exhalar."]
+    },
+    {
+      "kriya": "the-brain-doctor",
+      "fuente_pdf": "fuentes/The_Brain_Doctor_Guia_A4_Anatomia.pdf",
+      "comunes": {"1": "postura-facil", "2": "adi-mantra", "19": "savasana", "30": "savasana", "45": "savasana", "46": "torsion-rodilla-cruzada", "48": "eterno-sol"},
+      "notas": ["Tras el Adi Mantra, dirige la atención a la coronilla y aplica mulbandh suave si lo practicas."],
+      "ajustes": {
+        "Volver desde el suelo": {
+          "titulo": "Rodar para sentarse",
+          "tiempo": "Breve",
+          "practica": ["Tras la torsión, recoge las rodillas y rueda suavemente sobre la espalda hasta incorporarte. También puedes girar de lado y ayudarte con las manos."],
+          "energia": "Recupera el movimiento de forma gradual. [5]",
+          "original_anatomia": "Al recoger las piernas, se flexionan las caderas, las rodillas y el tronco. [6, 7, 10]",
+          "anatomia": "El recto abdominal y los oblicuos mantienen el tronco recogido durante el balanceo. El iliopsoas colabora al sostener la flexión de cadera. Los erectores espinales se sitúan en elongación durante el recogimiento.",
+          "notas": [["En clase", "«Rueda solo lo necesario para sentarte»."]],
+          "paneles": ["47 · Rodar para sentarse"]
+        }
+      }
+    }
+  ]
+}

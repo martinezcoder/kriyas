@@ -1,0 +1,25 @@
+{
+  "url": "https://www.youtube.com/watch?v=meA4GmjpS1A",
+  "video_id": "meA4GmjpS1A",
+  "titulo_fuente": "Kundalini Yoga. Kriya para relajar la espalda baja. Con Silvia",
+  "publicacion": "2021-07-24",
+  "duracion_segundos": 4600,
+  "captura": {
+    "fecha": "2026-12-04",
+    "metodo": "YouTube, exportación de transcripción desde el navegador integrado de Codex",
+    "chrome_local": "La integración de Chrome no estaba expuesta y el control nativo indicó que faltaban permisos.",
+    "idioma": "es",
+    "tipo": "automática",
+    "segmentos": 775,
+    "primera_marca": "0:12",
+    "ultima_marca": "1:15:52",
+    "sha256": "dd8d90db514fea13f2e5062f00bb764d634a4d1923775fcd13345ca2674ff9d8"
+  },
+  "tradicion": "Working on the Lower Spine (24 de abril de 1985), Library of Teachings",
+  "notas": [
+    "Se preserva exactamente la exportación del canal de subtítulos disponible. Las marcas extensas sin texto son intervalos de subtítulos y no demuestran por sí solas pérdida de segmentos.",
+    "La secuencia y las duraciones aproximadas se contrastaron entre el panel de transcripción, fotogramas de las variantes clave y el archivo de la tradición.",
+    "El reconocimiento automático deteriora los mantras. Se usa la grafía de las fuentes de tradición. Durante el cierre hay música y se ve una reverencia final posterior a la última marca.",
+    "Los tiempos del PDF reflejan la práctica observada, con transiciones y pausas, en vez de los tiempos del manual tradicional."
+  ]
+}

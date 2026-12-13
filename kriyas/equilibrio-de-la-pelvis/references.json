@@ -1,0 +1,134 @@
+[
+  {
+    "grupo": "Bibliografía",
+    "titulo": "Referencias",
+    "subtitulo": "Tradición, anatomía y práctica",
+    "practica": [
+      "Las referencias de tradición orientan la secuencia y el lenguaje energético. Las fuentes de anatomía fundamentan la interpretación del movimiento y de sus apoyos."
+    ],
+    "fuentes": [
+      {
+        "numero": 1,
+        "autor": "Kundalini Research Institute",
+        "titulo": "Kriya for Pelvic Balance. Keeping Up with Kundalini Yoga",
+        "nota": "Ficha de la serie de seis ejercicios y relajación.",
+        "url": "https://www.pinklotus.org/KY%20KRI/KRI%20KY%20kriyas/Kriya%20for%20Pelvic%20Balance.pdf"
+      },
+      {
+        "numero": 2,
+        "autor": "Kundalini Research Institute",
+        "titulo": "Meditation Open to Newness in You",
+        "nota": "Meditación del 5 de abril de 2000, mudra de tijera y respiración.",
+        "url": "https://kundaliniresearchinstitute.org/en/blog/meditation-open-to-newness-in-you/"
+      },
+      {
+        "numero": 3,
+        "autor": "3HO International",
+        "titulo": "Breath of Fire",
+        "nota": "Técnica respiratoria y adaptaciones.",
+        "url": "https://www.3ho.org/kundalini-yoga/breath-of-fire/"
+      },
+      {
+        "numero": 4,
+        "autor": "3HO International",
+        "titulo": "The Bandhas (Body Locks)",
+        "nota": "Descripción tradicional de Mulbandh.",
+        "url": "https://www.3ho.org/library/article/bandhas/"
+      },
+      {
+        "numero": 5,
+        "autor": "OpenStax",
+        "titulo": "Anatomy and Physiology 2e, §11.6",
+        "nota": "Musculatura de pelvis, cadera y extremidades inferiores.",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+      },
+      {
+        "numero": 6,
+        "autor": "OpenStax",
+        "titulo": "Anatomy and Physiology 2e, §11.4",
+        "nota": "Pared abdominal, caja torácica y músculos de la respiración.",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax"
+      },
+      {
+        "numero": 7,
+        "autor": "OpenStax",
+        "titulo": "Anatomy and Physiology 2e, cap. 11, §11.5",
+        "nota": "Cintura escapular, brazo, antebrazo y mano.",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+      },
+      {
+        "numero": 8,
+        "autor": "NCCIH, National Institutes of Health",
+        "titulo": "Yoga: Effectiveness and Safety",
+        "nota": "Evidencia general sobre yoga y adaptaciones de la práctica.",
+        "url": "https://www.nccih.nih.gov/health/yoga-effectiveness-and-safety"
+      },
+      {
+        "numero": 9,
+        "autor": "3HO International",
+        "titulo": "Chakras in Kundalini Yoga",
+        "nota": "Marco tradicional de los chakras y el triángulo inferior.",
+        "url": "https://www.3ho.org/yogic-anatomy/chakras-in-kundalini-yoga/"
+      },
+      {
+        "numero": 10,
+        "autor": "OpenStax",
+        "titulo": "Anatomy and Physiology 2e, §11.3",
+        "nota": "Cuello, columna y musculatura de la espalda.",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back"
+      },
+      {
+        "numero": 11,
+        "autor": "Sivananda Yoga Canada",
+        "titulo": "The Sun Salutation",
+        "nota": "Secuencia de doce posiciones y vuelta con ambas piernas de inicio.",
+        "url": "https://sivanandacanada.org/teachings/the-sun-salutation/"
+      }
+    ]
+  },
+  {
+    "grupo": "Bibliografía",
+    "titulo": "Electromiografía",
+    "subtitulo": "Estudios de la postura o de variantes relacionadas",
+    "practica": [
+      "La electromiografía (EMG) registra actividad eléctrica en los músculos estudiados. En las fichas, cada referencia indica la variante y la fase que se midió. Los mapas muestran funciones biomecánicas interpretadas para la práctica de esta guía."
+    ],
+    "fuentes": [
+      {
+        "numero": 12,
+        "autor": "Mullerpatan RP, Agarwal BM, Shetty TV",
+        "titulo": "Exploration of Muscle Activity Using Surface Electromyography While Performing Surya Namaskar",
+        "nota": "Int J Yoga. 2020;13(2):137–143. Estudio de la secuencia tradicional en ocho personas entrenadas, con análisis de sostén y transiciones.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32669768/"
+      },
+      {
+        "numero": 13,
+        "autor": "Ni M, Mooney K, Balachandran A, et al.",
+        "titulo": "Core muscle function during specific yoga poses",
+        "nota": "Complement Ther Med. 2014;22(2):235–243. EMG de cinco músculos en once posturas individuales, incluidas plancha alta y perro boca abajo.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24731894/"
+      },
+      {
+        "numero": 14,
+        "autor": "Kim J, Park M",
+        "titulo": "Changes in the activity of trunk and hip extensor muscles during bridge exercises with variations in unilateral knee joint angle",
+        "nota": "J Phys Ther Sci. 2016;28(9):2532–2535. Registros bilaterales de oblicuos, glúteo mayor y semitendinoso en puentes con variaciones de rodilla.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27799688/"
+      },
+      {
+        "numero": 15,
+        "autor": "Lehecka BJ, Stoffregen S, May A, et al.",
+        "titulo": "Gluteal Muscle Activation During Common Yoga Poses",
+        "nota": "Int J Sports Phys Ther. 2021;16(3):662–670. EMG de glúteo mayor y medio durante el sostén de cinco posturas, entre ellas bird dog.",
+        "url": "https://ijspt.scholasticahq.com/article/22499-gluteal-muscle-activation-during-common-yoga-poses"
+      },
+      {
+        "numero": 16,
+        "autor": "Sakamoto ACL, Teixeira-Salmela LF, de Paula-Goulart FR, et al.",
+        "titulo": "Muscular activation patterns during active prone hip extension exercises",
+        "nota": "J Electromyogr Kinesiol. 2009;19(1):105–112. Secuencia de activación en cuatro variantes de extensión de cadera en prono.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17764974/"
+      }
+    ]
+  }
+]

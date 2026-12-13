@@ -1,0 +1,4176 @@
+{
+  "titulo": "The Brain Doctor",
+  "paginas_originales": 11,
+  "paginas_iniciales": 4,
+  "recuadros": 48,
+  "fichas": [
+    {
+      "titulo": "Acomodación en postura fácil",
+      "laminas": [
+        1
+      ],
+      "tiempo": "≈ 2 min",
+      "practica": [
+        "01 · Siéntate sobre los isquiones. Alarga la espalda, baja hombros y observa la respiración."
+      ],
+      "energia": "Asienta el peso sobre los isquiones y lleva la atención al aliento. En Kundalini Yoga, la respiración consciente ayuda a percibir el prana, la energía vital. Deja que el ritmo se asiente por sí solo. [3]",
+      "original_anatomia": "Las caderas están flexionadas y rotadas hacia fuera y las rodillas, flexionadas. Los extensores del tronco sostienen la vertical y el diafragma participa en la inhalación. La tarea es de estabilidad sentada y percepción del ciclo respiratorio. [6, 7, 8, 10]",
+      "anatomia": "El diafragma y los intercostales externos expanden la caja torácica al inhalar. Erectores y oblicuos regulan el eje sobre los isquiones. Eleva el asiento si la pelvis cae hacia atrás.",
+      "notas": [
+        [
+          "En clase",
+          "«Encuentra el apoyo de ambos isquiones y deja que el aliento se asiente.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 270,
+          "leyenda_debajo": false,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-01",
+              "fase": "01 · Postura fácil",
+              "musculos": [
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      47.0,
+                      70.0,
+                      47.0,
+                      37.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    58,
+                    36
+                  ]
+                },
+                {
+                  "musculo": "Diafragma",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      35.0,
+                      54.0,
+                      57.0,
+                      53.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    32,
+                    68
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      56.0,
+                      61.0,
+                      61.0,
+                      71.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    72,
+                    82
+                  ]
+                }
+              ],
+              "laminas": [
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Oración y apertura",
+      "laminas": [
+        2
+      ],
+      "tiempo": "≈ 2 min 30 s",
+      "practica": [
+        "02 · Palmas juntas al pecho. Inhala y exhala antes del canto. Cierra con mulbandh y suelta."
+      ],
+      "energia": "Une las palmas a la altura del corazón y entona el Adi Mantra, Ong Namo Guru Dev Namo. Al terminar, inhala, aplica mulbandh y dirige la atención hacia la coronilla. Exhala y suelta. [2, 4]",
+      "original_anatomia": "Los hombros aproximan los brazos y los codos se flexionan. El contacto ligero de las palmas requiere poca fuerza. El canto dosifica la salida de aire. El cierre descrito añade una contracción voluntaria de suelo pélvico y abdomen bajo. [8, 9]",
+      "anatomia": "Pectoral mayor y flexores del codo sostienen los brazos; flexores de dedos y muñeca regulan la presión del mudra. El diafragma participa al tomar aire y la pared abdominal puede dosificar su salida al cantar.",
+      "notas": [
+        [
+          "En clase",
+          "«Une las palmas con poca fuerza y canta con la mandíbula suelta.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 270,
+          "leyenda_debajo": false,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-02",
+              "fase": "02 · Palmas al pecho",
+              "musculos": [
+                {
+                  "musculo": "Pectoral mayor",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      51.0,
+                      42.0,
+                      66.0,
+                      41.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    70,
+                    24
+                  ]
+                },
+                {
+                  "musculo": "Bíceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      72.0,
+                      46.0,
+                      77.0,
+                      59.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    86,
+                    36
+                  ]
+                },
+                {
+                  "musculo": "Flexores de la muñeca y los dedos",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      70.0,
+                      60.0,
+                      56.0,
+                      54.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    76,
+                    73
+                  ]
+                }
+              ],
+              "laminas": [
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Círculos sufíes",
+      "laminas": [
+        3,
+        4
+      ],
+      "tiempo": "≈ 2 min en total",
+      "practica": [
+        "03 · Manos en rodillas o tobillos. Inhala al llevar el torso hacia delante.",
+        "04 · Exhala al pasar hacia atrás y recoge el abdomen. Cambia el sentido a mitad."
+      ],
+      "energia": "Deja que la inhalación acompañe el avance del torso. Al exhalar y volver atrás, recoge el punto del ombligo. Cambia el sentido de los círculos y termina en el centro con mulbandh. [4]",
+      "original_anatomia": "El círculo combina basculaciones pélvicas, flexión, extensión e inclinaciones del tronco. Oblicuos, abdominales y extensores vertebrales alternan acción y control. Cambiar de sentido practica movilidad en varios planos y coordinación con el aire. [6, 7, 8]",
+      "anatomia": "La pelvis rueda hacia delante al inhalar y los erectores acompañan la apertura. Al retroceder, recto y oblicuos redondean y la espalda se alarga. En las transiciones laterales, los costados alternan acción y freno.",
+      "notas": [
+        [
+          "En clase",
+          "«Haz el círculo desde el asiento y cambia de sentido sin perder el ritmo.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 197,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-03",
+              "fase": "03 · A · Hacia delante",
+              "musculos": [
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      26.0,
+                      68.0,
+                      53.0,
+                      29.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    50,
+                    32
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      47.0,
+                      58.0,
+                      36.0,
+                      72.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    54,
+                    81
+                  ]
+                },
+                {
+                  "musculo": "Diafragma",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      59.0,
+                      45.0,
+                      57.0,
+                      58.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    69,
+                    34
+                  ]
+                }
+              ],
+              "laminas": [
+                3
+              ]
+            },
+            {
+              "pose": "the-brain-doctor-04",
+              "fase": "04 · B · Hacia atrás",
+              "musculos": [
+                {
+                  "musculo": "Recto abdominal",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      25.0,
+                      53.0,
+                      19.0,
+                      74.0,
+                      8.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    33,
+                    46
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      14.0,
+                      48.0,
+                      16.0,
+                      70.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    28,
+                    75
+                  ]
+                },
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      9.0,
+                      47.0,
+                      19.0,
+                      71.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    14,
+                    36
+                  ]
+                }
+              ],
+              "laminas": [
+                4
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Mariposa dinámica",
+      "laminas": [
+        5,
+        6
+      ],
+      "tiempo": "≈ 45 s en total",
+      "practica": [
+        "05 · Junta las plantas y acerca los pies. Deja subir las rodillas, con la espalda larga.",
+        "06 · Deja bajar las rodillas sin empujar. Alterna con respiración fluida."
+      ],
+      "energia": "Mantén el aliento fluido al abrir y cerrar las rodillas. Siente el apoyo de la pelvis y deja que el movimiento se haga más ligero. Termina con una inhalación y mulbandh. [4]",
+      "original_anatomia": "Con las plantas juntas y las rodillas flexionadas, los fémures se abren en abducción y rotación externa. Los aductores pueden ponerse en tensión al bajar las rodillas. El vaivén explora la movilidad de cadera con el tronco estable. [6, 7, 10]",
+      "anatomia": "Al subir las rodillas, los aductores ayudan a aproximar los muslos contra gravedad. Al bajar, esa musculatura se alarga y puede frenar la apertura. Mantén el contacto de las plantas y un sostén bajo de erectores y oblicuos.",
+      "notas": [
+        [
+          "En clase",
+          "«Deja que las rodillas vayan y vuelvan desde la cadera.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 197,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-05",
+              "fase": "05 · A · Suben las rodillas",
+              "musculos": [
+                {
+                  "musculo": "Aductores de cadera",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      43.0,
+                      79.0,
+                      29.0,
+                      69.0,
+                      8.0
+                    ],
+                    [
+                      55.0,
+                      79.0,
+                      71.0,
+                      71.0,
+                      8.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    49,
+                    90
+                  ]
+                },
+                {
+                  "musculo": "Aductor mayor",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      57.0,
+                      80.0,
+                      68.0,
+                      79.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    74,
+                    62
+                  ]
+                },
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      49.0,
+                      37.0,
+                      49.0,
+                      68.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    60,
+                    36
+                  ]
+                }
+              ],
+              "laminas": [
+                5
+              ]
+            },
+            {
+              "pose": "the-brain-doctor-06",
+              "fase": "06 · B · Bajan las rodillas",
+              "musculos": [
+                {
+                  "musculo": "Aductores de cadera",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      43.0,
+                      80.0,
+                      18.0,
+                      79.0,
+                      8.0
+                    ],
+                    [
+                      56.0,
+                      80.0,
+                      80.0,
+                      79.0,
+                      8.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    44,
+                    96
+                  ]
+                },
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      49.0,
+                      37.0,
+                      49.0,
+                      70.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    60,
+                    36
+                  ]
+                },
+                {
+                  "musculo": "Flexores de la muñeca y los dedos",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      41.0,
+                      75.0,
+                      44.0,
+                      88.0,
+                      5.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    28,
+                    66
+                  ]
+                }
+              ],
+              "laminas": [
+                6
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Media pinza dinámica",
+      "laminas": [
+        7,
+        8
+      ],
+      "tiempo": "≈ 1 min por lado",
+      "practica": [
+        "07 · Pierna izquierda extendida y planta derecha al muslo interno. Inhala y alarga.",
+        "08 · Exhala e inclínate. Sujeta pie, tobillo o cinta. Haz 09 antes de cambiar de lado."
+      ],
+      "energia": "Inhala al alargar el eje de la columna y exhala al inclinarte. Deja que el ritmo del aliento marque la amplitud. Vuelve a esa coordinación cada vez que se disperse la atención.",
+      "original_anatomia": "La flexión de cadera con la rodilla extendida pone en tensión los isquiotibiales. La otra cadera rota hacia fuera y su rodilla se flexiona. Los extensores de la espalda regulan el descenso y sostienen el retorno a la vertical. Haz la media pinza y la variante en medio loto antes de cambiar de lado. [6, 7, 10]",
+      "anatomia": "Los erectores sostienen la vertical y ayudan al retorno. En la bajada, la gravedad facilita la flexión de cadera, y los extensores pueden frenarla. Los isquiotibiales de la pierna larga ganan longitud. Eleva el asiento o suaviza la rodilla si se redondea demasiado la espalda.",
+      "notas": [
+        [
+          "En clase",
+          "«Crece al inhalar e inclínate desde la cadera al exhalar.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 197,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-07",
+              "fase": "07 · A · Alarga el eje",
+              "musculos": [
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      23.0,
+                      65.0,
+                      24.0,
+                      33.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    34,
+                    32
+                  ]
+                },
+                {
+                  "musculo": "Glúteo mayor",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      24.0,
+                      71.0,
+                      27.0,
+                      84.0,
+                      9.0
+                    ]
+                  ],
+                  "marca": [
+                    36,
+                    60
+                  ]
+                },
+                {
+                  "musculo": "Cuádriceps",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      54.0,
+                      84.0,
+                      75.0,
+                      88.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    76,
+                    69
+                  ]
+                }
+              ],
+              "laminas": [
+                7
+              ]
+            },
+            {
+              "pose": "the-brain-doctor-08",
+              "fase": "08 · B · Inclínate al exhalar",
+              "musculos": [
+                {
+                  "musculo": "Isquiotibiales",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      50.0,
+                      87.0,
+                      73.0,
+                      89.0,
+                      9.0
+                    ]
+                  ],
+                  "marca": [
+                    72,
+                    71
+                  ]
+                },
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      15.0,
+                      65.0,
+                      34.0,
+                      35.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    36,
+                    33
+                  ]
+                },
+                {
+                  "musculo": "Glúteo mayor",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      9.0,
+                      73.0,
+                      15.0,
+                      88.0,
+                      9.0
+                    ]
+                  ],
+                  "marca": [
+                    23,
+                    64
+                  ]
+                }
+              ],
+              "laminas": [
+                8
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Pinza en medio loto",
+      "laminas": [
+        9
+      ],
+      "tiempo": "≈ 30 s por lado",
+      "practica": [
+        "09 · Pie de la pierna doblada sobre el muslo contrario. Inclínate y respira profundo."
+      ],
+      "energia": "Sostén la inclinación con respiraciones largas. Percibe cómo cambia el tono del cuerpo entre la inhalación y la exhalación. Deshaz la postura despacio y cambia de lado.",
+      "original_anatomia": "Apoyar el pie sobre el muslo contrario pide más rotación externa de la cadera flexionada. La flexión hacia la pierna larga mantiene demanda sobre los isquiotibiales. La amplitud depende de la cadera y conviene evitar forzar la rodilla al colocar el pie. [6, 10]",
+      "anatomia": "La cadera de la pierna cruzada está en flexión y rotación externa. En la pierna larga se alargan isquiotibiales y glúteo mayor. Los erectores dosifican la flexión y la vuelta a la vertical. La altura del pie depende de la cadera.",
+      "notas": [
+        [
+          "En clase",
+          "«Inclínate con respiración larga y deja libre la rodilla doblada.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 270,
+          "leyenda_debajo": false,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-09",
+              "fase": "09 · Medio loto · Inclinación",
+              "musculos": [
+                {
+                  "musculo": "Isquiotibiales",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      50.0,
+                      87.0,
+                      73.0,
+                      89.0,
+                      9.0
+                    ]
+                  ],
+                  "marca": [
+                    72,
+                    71
+                  ]
+                },
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      14.0,
+                      66.0,
+                      34.0,
+                      35.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    35,
+                    34
+                  ]
+                },
+                {
+                  "musculo": "Aductores de cadera",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      31.0,
+                      66.0,
+                      20.0,
+                      81.0,
+                      8.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    36,
+                    56
+                  ]
+                }
+              ],
+              "laminas": [
+                9
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Pinza completa dinámica",
+      "laminas": [
+        10,
+        11
+      ],
+      "tiempo": "≈ 1 min 30 s en total",
+      "practica": [
+        "10 · Ambas piernas extendidas. Inhala y eleva los brazos, palmas enfrentadas.",
+        "11 · Exhala e inclínate hacia las piernas. Inhala al volver y alargar los costados."
+      ],
+      "energia": "Inhala al crecer hacia arriba y exhala al inclinarte. Mantén la atención en el paso entre ambos gestos. Al terminar, vuelve a la vertical y aplica mulbandh. [4]",
+      "original_anatomia": "En la subida hay flexión de hombros y rotación ascendente escapular. Al bajar aumenta la flexión de caderas con ambas rodillas extendidas. Los isquiotibiales reciben tensión y la musculatura dorsal controla el tronco. [6, 7, 9, 10]",
+      "anatomia": "Al elevar los brazos, deltoides anterior, serrato y trapecio ayudan a la flexión de hombros y rotación superior de escápulas. Al exhalar, la flexión de caderas alarga glúteos e isquiotibiales; la espalda y la cadera controlan el descenso y el retorno.",
+      "notas": [
+        [
+          "En clase",
+          "«Sube los brazos al inhalar y desplaza la pelvis al inclinarte.»"
+        ],
+        [
+          "EMG relacionada",
+          "Ludewig y Cook registraron por fases serrato anterior y trapecio superior e inferior durante la elevación en el plano escapular, con distintas cargas. El gesto sentado de esta ficha se interpreta por biomecánica. [13]"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 197,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-10",
+              "fase": "10 · A · Crece con brazos arriba",
+              "musculos": [
+                {
+                  "musculo": "Deltoides anterior",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      17.0,
+                      33.0,
+                      13.0,
+                      22.0,
+                      6.0
+                    ]
+                  ],
+                  "marca": [
+                    26,
+                    10
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      24.0,
+                      49.0,
+                      21.0,
+                      59.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    34,
+                    37
+                  ]
+                },
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      13.0,
+                      74.0,
+                      15.0,
+                      52.0,
+                      6.0
+                    ]
+                  ],
+                  "marca": [
+                    27,
+                    79
+                  ]
+                },
+                {
+                  "musculo": "Cuádriceps",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      36.0,
+                      88.0,
+                      63.0,
+                      89.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    60,
+                    72
+                  ]
+                }
+              ],
+              "laminas": [
+                10
+              ]
+            },
+            {
+              "pose": "the-brain-doctor-11",
+              "fase": "11 · B · Pinza sentada",
+              "musculos": [
+                {
+                  "musculo": "Isquiotibiales",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      19.0,
+                      89.0,
+                      59.0,
+                      90.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    50,
+                    72
+                  ]
+                },
+                {
+                  "musculo": "Glúteo mayor",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      12.0,
+                      74.0,
+                      17.0,
+                      86.0,
+                      10.0
+                    ]
+                  ],
+                  "marca": [
+                    26,
+                    63
+                  ]
+                },
+                {
+                  "musculo": "Gastrocnemio",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      62.0,
+                      91.0,
+                      82.0,
+                      92.0,
+                      6.0
+                    ]
+                  ],
+                  "marca": [
+                    83,
+                    74
+                  ]
+                },
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      11.0,
+                      64.0,
+                      33.0,
+                      34.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    33,
+                    32
+                  ]
+                }
+              ],
+              "laminas": [
+                11
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Gato-vaca",
+      "laminas": [
+        12,
+        13
+      ],
+      "tiempo": "≈ 1 min 30 s en total",
+      "practica": [
+        "12 · Manos bajo hombros y rodillas bajo caderas. Inhala en vaca y abre el pecho.",
+        "13 · Exhala en gato. Redondea la espalda y recoge suavemente el abdomen."
+      ],
+      "energia": "Sigue con la atención el movimiento de la columna. Al exhalar, recoge el punto del ombligo. En el marco del Kundalini Yoga, este trabajo prepara la movilización de la energía kundalini. Cierra con mulbandh. [4]",
+      "original_anatomia": "La pelvis bascula y la columna alterna flexión y extensión. Los abdominales ayudan a redondear y los extensores a abrir. Hombros, escápulas y muñecas estabilizan el apoyo. Se practica movilidad vertebral con brazos y piernas apoyados. [6, 7, 8, 9]",
+      "anatomia": "En vaca, erectores y multífidos contribuyen a la extensión y el tríceps sostiene codos largos. En gato, recto y oblicuos recogen la pelvis, el serrato separa las escápulas y los erectores ganan longitud. Reparte el gesto por la espalda.",
+      "notas": [
+        [
+          "En clase",
+          "«Inhala para abrir y exhala para redondear desde la pelvis.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 197,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-12",
+              "fase": "12 · A · Vaca",
+              "musculos": [
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      49.0,
+                      43.0,
+                      71.0,
+                      42.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    71,
+                    26
+                  ]
+                },
+                {
+                  "musculo": "Multífidos",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      46.0,
+                      48.0,
+                      58.0,
+                      48.0,
+                      5.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    65,
+                    64
+                  ]
+                },
+                {
+                  "musculo": "Tríceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      77.0,
+                      38.0,
+                      78.0,
+                      60.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    88,
+                    32
+                  ]
+                }
+              ],
+              "laminas": [
+                12
+              ]
+            },
+            {
+              "pose": "the-brain-doctor-13",
+              "fase": "13 · B · Gato",
+              "musculos": [
+                {
+                  "musculo": "Recto abdominal",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      49.0,
+                      38.0,
+                      58.0,
+                      31.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    66,
+                    50
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      43.0,
+                      27.0,
+                      52.0,
+                      30.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    34,
+                    42
+                  ]
+                },
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      47.0,
+                      15.0,
+                      63.0,
+                      10.0,
+                      6.0
+                    ],
+                    [
+                      63.0,
+                      10.0,
+                      77.0,
+                      17.0,
+                      5.0
+                    ]
+                  ],
+                  "marca": [
+                    77,
+                    14
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      66.0,
+                      23.0,
+                      68.0,
+                      34.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    89,
+                    30
+                  ]
+                }
+              ],
+              "laminas": [
+                13
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "De vaca a perro boca abajo",
+      "laminas": [
+        14,
+        15
+      ],
+      "tiempo": "≈ 1 min en total",
+      "practica": [
+        "14 · Inhala en vaca. En esta serie, apoya los dedos de los pies para el cambio.",
+        "15 · Exhala y eleva la pelvis hacia perro boca abajo. Suelta cabeza y empuja el suelo."
+      ],
+      "energia": "Inhala al abrir el pecho en vaca y exhala al elevar la pelvis. Conserva la continuidad del aliento al cambiar de apoyo y deja que se relajen el rostro y la mandíbula.",
+      "original_anatomia": "Desde cuadrupedia, la pelvis sube, las rodillas se extienden y aumenta la flexión de cadera y hombros. El serrato anterior y el manguito rotador ayudan a sostener los brazos. Gemelos e isquiotibiales pueden quedar en tensión según la altura de los talones y la flexión de rodillas. [6, 9, 10]",
+      "anatomia": "La vaca abre el pecho mientras las manos y rodillas reciben el peso. Al entrar en perro, el cuádriceps extiende las rodillas, serrato y tríceps transmiten carga al suelo y los extensores de cadera ganan longitud. Acercar talones con rodillas largas aumenta la tensión del gastrocnemio.",
+      "notas": [
+        [
+          "En clase",
+          "«Empuja el suelo y dirige la pelvis arriba y atrás.»"
+        ],
+        [
+          "EMG relacionada",
+          "Ni et al. midieron recto abdominal superior e inferior, oblicuo externo, longísimo torácico y glúteo mayor en posturas individuales, incluido perro boca abajo sostenido. Aquí también se interpreta la transición desde vaca. [14]"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 197,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-14",
+              "fase": "14 · A · Vaca, dedos preparados",
+              "musculos": [
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      48.0,
+                      45.0,
+                      67.0,
+                      41.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    68,
+                    26
+                  ]
+                },
+                {
+                  "musculo": "Tríceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      77.0,
+                      39.0,
+                      78.0,
+                      62.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    88,
+                    34
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      68.0,
+                      42.0,
+                      67.0,
+                      53.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    80,
+                    64
+                  ]
+                }
+              ],
+              "laminas": [
+                14
+              ]
+            },
+            {
+              "pose": "the-brain-doctor-15",
+              "fase": "15 · B · Perro boca abajo",
+              "musculos": [
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      46.0,
+                      34.0,
+                      53.0,
+                      46.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    60,
+                    23
+                  ]
+                },
+                {
+                  "musculo": "Tríceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      55.0,
+                      47.0,
+                      67.0,
+                      64.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    72,
+                    38
+                  ]
+                },
+                {
+                  "musculo": "Isquiotibiales",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      28.0,
+                      17.0,
+                      19.0,
+                      43.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    34,
+                    13
+                  ]
+                },
+                {
+                  "musculo": "Gastrocnemio",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      17.0,
+                      51.0,
+                      12.0,
+                      71.0,
+                      6.0
+                    ]
+                  ],
+                  "marca": [
+                    26,
+                    44
+                  ]
+                }
+              ],
+              "laminas": [
+                15
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Balasana",
+      "laminas": [
+        16
+      ],
+      "tiempo": "≈ 30 s",
+      "practica": [
+        "16 · Acerca la pelvis a los talones. Frente al suelo y brazos hacia atrás."
+      ],
+      "energia": "Descansa sobre los talones y deja que la respiración recupere su ritmo. Permanece unos instantes con la atención en el peso del cuerpo y el contacto con el suelo.",
+      "original_anatomia": "Caderas y rodillas se mantienen flexionadas y el tronco descansa sobre los muslos. La frente apoyada y los brazos junto al cuerpo reducen el trabajo de cuello y hombros. Los extensores vertebrales pueden quedar en una posición de elongación cómoda. [6, 7]",
+      "anatomia": "La flexión de cadera y rodilla alarga glúteo mayor y vastos del cuádriceps. Los erectores pueden alargarse en el redondeo suave. El apoyo de la frente y de los brazos permite reducir el esfuerzo de la cintura escapular.",
+      "notas": [
+        [
+          "En clase",
+          "«Deja que la frente y los brazos descansen.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 270,
+          "leyenda_debajo": false,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-16",
+              "fase": "16 · Balasana · Brazos atrás",
+              "musculos": [
+                {
+                  "musculo": "Glúteo mayor",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      14.0,
+                      34.0,
+                      28.0,
+                      46.0,
+                      11.0
+                    ]
+                  ],
+                  "marca": [
+                    34,
+                    56
+                  ]
+                },
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      25.0,
+                      19.0,
+                      42.0,
+                      20.0,
+                      8.0
+                    ],
+                    [
+                      42.0,
+                      20.0,
+                      58.0,
+                      35.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    46,
+                    36
+                  ]
+                },
+                {
+                  "musculo": "Vastos del cuádriceps",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      25.0,
+                      72.0,
+                      41.0,
+                      73.0,
+                      8.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    46,
+                    88
+                  ]
+                },
+                {
+                  "musculo": "Diafragma",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      46.0,
+                      48.0,
+                      58.0,
+                      55.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    65,
+                    68
+                  ]
+                }
+              ],
+              "laminas": [
+                16
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Pistón en antebrazos",
+      "laminas": [
+        17,
+        18
+      ],
+      "tiempo": "≈ 1 min 30 s en total",
+      "practica": [
+        "17 · Apóyate en antebrazos. Inhala al acercar la rodilla izquierda al pecho.",
+        "18 · Exhala al acercar la derecha mientras se extiende la izquierda. Alterna."
+      ],
+      "energia": "Lleva la atención al punto del ombligo mientras alternas las piernas. Inhala al recoger la izquierda y exhala al recoger la derecha. Termina con ambas piernas estiradas y aplica mulbandh. [4]",
+      "original_anatomia": "Con el tronco reclinado, una cadera y una rodilla se flexionan mientras la otra pierna se alarga. Los flexores de cadera acercan el muslo y el abdomen limita el movimiento de la pelvis. Los antebrazos descargan parte del peso del tronco. La alternancia exige coordinación. [6, 8, 9, 10]",
+      "anatomia": "El iliopsoas recoge el muslo y el cuádriceps sostiene la extensión de la otra rodilla. Oblicuos y transverso controlan la pelvis, mientras serrato y musculatura escapular organizan el apoyo en antebrazos. Alterna con un recorrido que no aumente el arco lumbar.",
+      "notas": [
+        [
+          "En clase",
+          "«Una rodilla se acerca mientras la otra pierna se alarga.»"
+        ],
+        [
+          "EMG relacionada",
+          "Juker et al. registraron psoas lumbar y pared abdominal, incluidos recto, oblicuos y transverso, en tareas de flexión y estabilización. La variante de esta ficha se interpreta a partir de sus apoyos y palancas. [15]"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 197,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-17",
+              "fase": "17 · A · Izquierda al pecho",
+              "musculos": [
+                {
+                  "musculo": "Iliopsoas",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      34.0,
+                      66.0,
+                      37.0,
+                      52.0,
+                      8.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    46,
+                    42
+                  ]
+                },
+                {
+                  "musculo": "Cuádriceps",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      49.0,
+                      74.0,
+                      70.0,
+                      77.0,
+                      9.0
+                    ]
+                  ],
+                  "marca": [
+                    70,
+                    58
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      24.0,
+                      48.0,
+                      31.0,
+                      66.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    40,
+                    73
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      16.0,
+                      47.0,
+                      20.0,
+                      55.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    29,
+                    34
+                  ]
+                }
+              ],
+              "laminas": [
+                17
+              ]
+            },
+            {
+              "pose": "the-brain-doctor-18",
+              "fase": "18 · B · Derecha al pecho",
+              "musculos": [
+                {
+                  "musculo": "Iliopsoas",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      66.0,
+                      67.0,
+                      63.0,
+                      52.0,
+                      8.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    78,
+                    76
+                  ]
+                },
+                {
+                  "musculo": "Cuádriceps",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      51.0,
+                      75.0,
+                      30.0,
+                      77.0,
+                      9.0
+                    ]
+                  ],
+                  "marca": [
+                    52,
+                    59
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      77.0,
+                      48.0,
+                      69.0,
+                      66.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    59,
+                    42
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      84.0,
+                      47.0,
+                      80.0,
+                      55.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    93,
+                    34
+                  ]
+                }
+              ],
+              "laminas": [
+                18
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Savasana antes de la kriya",
+      "laminas": [
+        19
+      ],
+      "tiempo": "≈ 40 s",
+      "practica": [
+        "19 · Túmbate boca arriba, palmas al cielo. Respira y suelta el peso antes de la serie."
+      ],
+      "energia": "Permanece unos instantes en quietud. Siente el contacto de la espalda con el suelo y observa cómo se asienta la respiración antes de iniciar la kriya.",
+      "original_anatomia": "El suelo sostiene cabeza, tronco y extremidades. La posición tiene poca demanda de estabilización y permite recuperar la respiración después del pistón. [6, 8]",
+      "anatomia": "El suelo sostiene el peso del cuerpo. En la inspiración, diafragma e intercostales externos expanden las costillas con poca demanda de la musculatura postural.",
+      "notas": [
+        [
+          "En clase",
+          "«Deja las palmas abiertas y que la respiración encuentre su ritmo.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 270,
+          "leyenda_debajo": false,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-19",
+              "fase": "19 · Savasana · Pausa inicial",
+              "musculos": [
+                {
+                  "musculo": "Diafragma",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      31.0,
+                      34.0,
+                      36.0,
+                      47.0,
+                      8.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    44,
+                    24
+                  ]
+                },
+                {
+                  "musculo": "Intercostales externos",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      23.0,
+                      34.0,
+                      27.0,
+                      40.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    38,
+                    53
+                  ]
+                }
+              ],
+              "laminas": [
+                19
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Impulsos en loto con respiración de fuego",
+      "laminas": [
+        20,
+        21
+      ],
+      "tiempo": "≈ 1 min 30 s en total",
+      "practica": [
+        "20 · Loto o postura fácil. Apoya las manos al lado de las caderas. Sigue en 21.",
+        "21 · Empuja con las manos. Eleva y baja el asiento con respiración de fuego."
+      ],
+      "energia": "Coordina el impulso de las manos con la respiración de fuego, un pranayama ligado al punto del ombligo. Mantén un ritmo continuo al elevar y bajar la pelvis. Si el loto resulta incómodo, adopta la postura fácil. [1, 3]",
+      "original_anatomia": "Al presionar el suelo trabajan tríceps y estabilizadores de hombro y escápula. El tronco transmite la fuerza hacia la pelvis. En loto las caderas requieren flexión y rotación externa, con las rodillas flexionadas. La respiración rápida añade trabajo coordinado del diafragma y la pared abdominal. [6, 8, 9, 10]",
+      "anatomia": "En A, flexores de muñeca y tríceps preparan el contacto. En B, el tríceps extiende o mantiene largo el codo y dorsal ancho y serrato estabilizan la cintura escapular contra la carga. La pared abdominal sostiene el tronco y participa en la salida de aire rápida; el diafragma interviene al tomar aire.",
+      "notas": [
+        [
+          "En clase",
+          "«Empuja el suelo cerca de las caderas y mantén el impulso pequeño.»"
+        ],
+        [
+          "EMG relacionada",
+          "Abe et al. registraron recto, oblicuos y transverso durante respiración tranquila y ventilación estimulada. La coordinación del pranayama de esta ficha se interpreta por biomecánica. [16]"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 197,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-20",
+              "fase": "20 · A · Manos preparadas",
+              "musculos": [
+                {
+                  "musculo": "Tríceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      27.0,
+                      60.0,
+                      19.0,
+                      72.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    34,
+                    49
+                  ]
+                },
+                {
+                  "musculo": "Flexores de la muñeca y los dedos",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      17.0,
+                      74.0,
+                      13.0,
+                      87.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    37,
+                    82
+                  ]
+                },
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      49.0,
+                      71.0,
+                      49.0,
+                      41.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    60,
+                    39
+                  ]
+                }
+              ],
+              "laminas": [
+                20
+              ]
+            },
+            {
+              "pose": "the-brain-doctor-21",
+              "fase": "21 · B · Asiento elevado",
+              "musculos": [
+                {
+                  "musculo": "Tríceps braquial",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      27.0,
+                      58.0,
+                      20.0,
+                      72.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    36,
+                    81
+                  ]
+                },
+                {
+                  "musculo": "Dorsal ancho",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      32.0,
+                      51.0,
+                      38.0,
+                      61.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    46,
+                    39
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      34.0,
+                      43.0,
+                      38.0,
+                      53.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    22,
+                    33
+                  ]
+                },
+                {
+                  "musculo": "Transverso abdominal",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      40.0,
+                      57.0,
+                      60.0,
+                      57.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    63,
+                    73
+                  ]
+                }
+              ],
+              "laminas": [
+                21
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Extensión del torso boca abajo",
+      "laminas": [
+        22,
+        23
+      ],
+      "tiempo": "26 repeticiones",
+      "practica": [
+        "22 · Boca abajo, manos entrelazadas en la zona lumbar. Exhala al bajar.",
+        "23 · Inhala y eleva el pecho. Mantén las piernas apoyadas y baja al exhalar."
+      ],
+      "energia": "Deja que la inhalación acompañe la expansión de la caja torácica y que la exhalación devuelva el pecho al suelo. En la última elevación, aplica mulbandh y suelta al bajar. [1, 4]",
+      "original_anatomia": "Los extensores vertebrales elevan el pecho contra la gravedad. Los brazos quedan en extensión detrás del tronco y la cintura escapular estabiliza el agarre, sin empuje de las manos en el suelo. El movimiento practica extensión activa de la columna. [6, 7, 9]",
+      "anatomia": "Al inhalar, erectores y multífidos extienden la columna contra gravedad. Deltoides posterior y romboides regulan el candado y las escápulas con los brazos atrás. Al bajar, los extensores frenan la flexión y las piernas siguen apoyadas.",
+      "notas": [
+        [
+          "En clase",
+          "«Eleva el pecho sin empujar con las manos ni echar la nuca atrás.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 197,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-22",
+              "fase": "22 · A · Pecho apoyado y candado",
+              "musculos": [
+                {
+                  "musculo": "Deltoides posterior",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      79.0,
+                      53.0,
+                      72.0,
+                      42.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    86,
+                    30
+                  ]
+                },
+                {
+                  "musculo": "Romboides",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      72.0,
+                      46.0,
+                      78.0,
+                      55.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    88,
+                    66
+                  ]
+                },
+                {
+                  "musculo": "Diafragma",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      69.0,
+                      60.0,
+                      68.0,
+                      72.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    54,
+                    80
+                  ]
+                }
+              ],
+              "laminas": [
+                22
+              ]
+            },
+            {
+              "pose": "the-brain-doctor-23",
+              "fase": "23 · B · Eleva el pecho",
+              "musculos": [
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      51.0,
+                      72.0,
+                      73.0,
+                      56.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    75,
+                    80
+                  ]
+                },
+                {
+                  "musculo": "Multífidos",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      62.0,
+                      75.0,
+                      74.0,
+                      63.0,
+                      5.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    54,
+                    83
+                  ]
+                },
+                {
+                  "musculo": "Deltoides posterior",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      80.0,
+                      43.0,
+                      75.0,
+                      54.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    88,
+                    32
+                  ]
+                },
+                {
+                  "musculo": "Recto abdominal",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      81.0,
+                      77.0,
+                      88.0,
+                      57.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    96,
+                    50
+                  ]
+                }
+              ],
+              "laminas": [
+                23
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Pausa tras la extensión del torso",
+      "laminas": [
+        24
+      ],
+      "tiempo": "Tras KRIYA 02",
+      "practica": [
+        "24 · Apoya una mejilla en la esterilla. Suelta el cuerpo y respira."
+      ],
+      "energia": "Apoya la mejilla y suelta el esfuerzo de la extensión. Deja que el aliento se asiente antes de retomar el movimiento.",
+      "original_anatomia": "Al volver al suelo baja la exigencia de los extensores de la espalda. La cabeza se gira un poco para apoyar la mejilla y los brazos dejan de sostener el agarre. [6, 7, 9]",
+      "anatomia": "Al bajar el pecho, deja que el suelo asuma el sostén. El diafragma y los intercostales externos mantienen la inspiración tranquila. Cambia el apoyo de la mejilla si el giro del cuello se hace incómodo.",
+      "notas": [
+        [
+          "En clase",
+          "«Apoya la mejilla y suelta el candado de las manos.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 270,
+          "leyenda_debajo": false,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-24",
+              "fase": "24 · Pausa de la extensión",
+              "musculos": [
+                {
+                  "musculo": "Diafragma",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      65.0,
+                      43.0,
+                      64.0,
+                      57.0,
+                      8.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    76,
+                    33
+                  ]
+                },
+                {
+                  "musculo": "Intercostales externos",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      77.0,
+                      43.0,
+                      68.0,
+                      53.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    86,
+                    64
+                  ]
+                }
+              ],
+              "laminas": [
+                24
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Extensión de torso con piernas",
+      "laminas": [
+        25,
+        26
+      ],
+      "tiempo": "26 repeticiones",
+      "practica": [
+        "25 · Vuelve al apoyo boca abajo con manos entrelazadas. Exhala en la bajada.",
+        "26 · Inhala al elevar el pecho y acercar los talones a los glúteos. Exhala al bajar."
+      ],
+      "energia": "Inhala al levantar el pecho y llevar los talones hacia los glúteos. Exhala al volver al suelo. En la última subida, aplica mulbandh y después relaja el cuerpo. [1, 4]",
+      "original_anatomia": "A la extensión del tronco se suma flexión de rodillas, con participación de los isquiotibiales. Si los muslos se levantan, también hay extensión de cadera con participación del glúteo mayor. Es una demanda de control de la cadena posterior y de coordinación con la respiración. [6, 7, 10]",
+      "anatomia": "Erectores y multífidos levantan el pecho y dosifican el descenso. Isquiotibiales y gastrocnemio flexionan las rodillas para acercar los talones. Si los muslos también se separan del suelo, el glúteo mayor ayuda a extender las caderas. Deltoides posteriores y escápulas sostienen el candado.",
+      "notas": [
+        [
+          "En clase",
+          "«Inhala al levantar pecho y talones; exhala y vuelve con control.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 197,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-25",
+              "fase": "25 · A · Torso y piernas apoyados",
+              "musculos": [
+                {
+                  "musculo": "Deltoides posterior",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      79.0,
+                      48.0,
+                      72.0,
+                      42.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    86,
+                    28
+                  ]
+                },
+                {
+                  "musculo": "Romboides",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      72.0,
+                      46.0,
+                      79.0,
+                      56.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    88,
+                    67
+                  ]
+                },
+                {
+                  "musculo": "Diafragma",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      68.0,
+                      60.0,
+                      68.0,
+                      72.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    54,
+                    80
+                  ]
+                }
+              ],
+              "laminas": [
+                25
+              ]
+            },
+            {
+              "pose": "the-brain-doctor-26",
+              "fase": "26 · B · Pecho arriba y talones se acercan",
+              "musculos": [
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      51.0,
+                      74.0,
+                      75.0,
+                      55.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    76,
+                    80
+                  ]
+                },
+                {
+                  "musculo": "Isquiotibiales",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      22.0,
+                      84.0,
+                      43.0,
+                      84.0,
+                      10.0
+                    ]
+                  ],
+                  "marca": [
+                    44,
+                    67
+                  ]
+                },
+                {
+                  "musculo": "Gastrocnemio",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      16.0,
+                      46.0,
+                      23.0,
+                      35.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    30,
+                    24
+                  ]
+                },
+                {
+                  "musculo": "Deltoides posterior",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      71.0,
+                      40.0,
+                      61.0,
+                      53.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    77,
+                    30
+                  ]
+                }
+              ],
+              "laminas": [
+                26
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Descanso boca abajo",
+      "laminas": [
+        27
+      ],
+      "tiempo": "Tras KRIYA 03",
+      "practica": [
+        "27 · Apoya una mejilla y deja descansar brazos y piernas. Observa las sensaciones."
+      ],
+      "energia": "Descansa con la mejilla apoyada y las piernas extendidas. Observa las sensaciones de la espalda y deja que el aliento vuelva a su ritmo espontáneo.",
+      "original_anatomia": "El suelo soporta el peso y disminuye el esfuerzo de los extensores vertebrales. Girar la cabeza para apoyar la mejilla introduce rotación cervical de baja carga. El resto del cuerpo descansa con las piernas extendidas. [6, 7]",
+      "anatomia": "La pelvis, el tronco y las extremidades reciben apoyo. Queda principalmente la actividad respiratoria y el ajuste cervical necesario para apoyar la mejilla sin tensión.",
+      "notas": [
+        [
+          "En clase",
+          "«Suelta las piernas y deja que se calme la respiración.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 270,
+          "leyenda_debajo": false,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-27",
+              "fase": "27 · Reposo boca abajo",
+              "musculos": [
+                {
+                  "musculo": "Diafragma",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      65.0,
+                      43.0,
+                      64.0,
+                      57.0,
+                      8.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    76,
+                    33
+                  ]
+                },
+                {
+                  "musculo": "Intercostales externos",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      77.0,
+                      43.0,
+                      68.0,
+                      53.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    86,
+                    64
+                  ]
+                }
+              ],
+              "laminas": [
+                27
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Impulso de piernas y pelvis",
+      "laminas": [
+        28,
+        29
+      ],
+      "tiempo": "26 repeticiones",
+      "practica": [
+        "28 · Boca arriba, entrelaza los dedos sobre el ombligo. También puedes apoyar las manos bajo la pelvis.",
+        "29 · Impulsa las piernas juntas y eleva la pelvis como al iniciar Sarvangasana. Baja con control."
+      ],
+      "energia": "En esta kriya, el impulso de piernas y pelvis concentra la atención en el punto del ombligo. Se practica con la intención de liberar la tensión y la frustración acumuladas. Respira profundo al completar la serie. [1]",
+      "original_anatomia": "Desde el suelo, las piernas juntas se elevan y la pelvis se enrolla hacia el pecho, como en el arranque de Sarvangasana. Los abdominales basculan la pelvis y los flexores de cadera guían las piernas. Los hombros y la parte alta de la espalda permanecen apoyados mientras el abdomen controla el regreso al suelo. [6, 8, 10]",
+      "anatomia": "El iliopsoas contribuye a elevar los muslos y el cuádriceps mantiene la extensión de rodillas. Recto y oblicuos basculan la pelvis y pueden frenar el descenso. La carga permanece en la parte alta de la espalda y los hombros; limita el recorrido si el cuello recibe peso.",
+      "notas": [
+        [
+          "En clase",
+          "«Enrosca la pelvis manteniendo el apoyo alto en la espalda y baja con control.»"
+        ],
+        [
+          "EMG relacionada",
+          "Juker et al. registraron psoas lumbar y pared abdominal, incluidos recto, oblicuos y transverso, en tareas de flexión y estabilización. La variante de esta ficha se interpreta a partir de sus apoyos y palancas. [15]"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 197,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-28",
+              "fase": "28 · A · Boca arriba, manos al ombligo",
+              "musculos": [
+                {
+                  "musculo": "Diafragma",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      29.0,
+                      42.0,
+                      32.0,
+                      54.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    42,
+                    31
+                  ]
+                },
+                {
+                  "musculo": "Transverso abdominal",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      36.0,
+                      65.0,
+                      46.0,
+                      67.0,
+                      8.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    52,
+                    49
+                  ]
+                },
+                {
+                  "musculo": "Suelo pélvico",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      47.0,
+                      80.0,
+                      52.0,
+                      87.0,
+                      5.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    60,
+                    66
+                  ]
+                }
+              ],
+              "laminas": [
+                28
+              ]
+            },
+            {
+              "pose": "the-brain-doctor-29",
+              "fase": "29 · B · Piernas y pelvis se elevan",
+              "musculos": [
+                {
+                  "musculo": "Recto abdominal",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      60.0,
+                      79.0,
+                      78.0,
+                      72.0,
+                      9.0
+                    ]
+                  ],
+                  "marca": [
+                    82,
+                    92
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      63.0,
+                      83.0,
+                      78.0,
+                      76.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    56,
+                    94
+                  ]
+                },
+                {
+                  "musculo": "Iliopsoas",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      77.0,
+                      69.0,
+                      72.0,
+                      53.0,
+                      9.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    86,
+                    44
+                  ]
+                },
+                {
+                  "musculo": "Cuádriceps",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      74.0,
+                      52.0,
+                      68.0,
+                      32.0,
+                      9.0
+                    ]
+                  ],
+                  "marca": [
+                    82,
+                    25
+                  ]
+                }
+              ],
+              "laminas": [
+                29
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Pausa boca arriba tras el impulso",
+      "laminas": [
+        30
+      ],
+      "tiempo": "≈ 1 min",
+      "practica": [
+        "30 · Tras el último impulso, respira profundo. Piernas relajadas y palmas al cielo."
+      ],
+      "energia": "Deja reposar el abdomen después de los impulsos. Respira profundamente y espera a recuperar la quietud antes de incorporarte.",
+      "original_anatomia": "La espalda y la pelvis recuperan apoyo. Al quedar las piernas en reposo, disminuye el esfuerzo de flexores de cadera y abdominales que se necesitaba durante los impulsos. [8, 10]",
+      "anatomia": "Al apoyar pelvis y piernas baja la demanda de flexores y abdominales. El diafragma y los intercostales externos participan en la siguiente inspiración tranquila.",
+      "notas": [
+        [
+          "En clase",
+          "«Espera a recuperar un aliento cómodo antes de incorporarte.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 270,
+          "leyenda_debajo": false,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-30",
+              "fase": "30 · Savasana tras el impulso",
+              "musculos": [
+                {
+                  "musculo": "Diafragma",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      31.0,
+                      34.0,
+                      36.0,
+                      47.0,
+                      8.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    44,
+                    24
+                  ]
+                },
+                {
+                  "musculo": "Intercostales externos",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      23.0,
+                      34.0,
+                      27.0,
+                      40.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    38,
+                    53
+                  ]
+                }
+              ],
+              "laminas": [
+                30
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Cuervo con palmadas",
+      "laminas": [
+        31,
+        32
+      ],
+      "tiempo": "26 repeticiones",
+      "practica": [
+        "31 · Pies abiertos y hacia fuera. Exhala en sentadilla con palmada al frente.",
+        "32 · Inhala al ponerte de pie y da una palmada arriba. Puedes hacer medio cuervo."
+      ],
+      "energia": "Acompaña la subida con la inhalación y la bajada con la exhalación. Cada palmada marca el cambio de fase. Mantén la atención en el ritmo que une el gesto de las piernas y el de los brazos. [1]",
+      "original_anatomia": "Al bajar se flexionan las caderas y las rodillas y las tibias avanzan sobre los pies. Cuádriceps y glúteos controlan el descenso y la subida. Las palmadas añaden coordinación de hombros y brazos. Una sentadilla menos profunda o un apoyo bajo los talones cambian la exigencia de la postura. [6, 9, 10, 11]",
+      "anatomia": "Al bajar, cuádriceps y glúteo mayor moderan la flexión de rodilla y cadera contra gravedad; al subir se acortan para extenderlas. En la palmada frontal colabora el pectoral mayor y arriba actúan deltoides, serrato y trapecio. Mantén las rodillas siguiendo los pies.",
+      "notas": [
+        [
+          "En clase",
+          "«Exhala en la palmada frontal. Inhala al subir y aplaudir arriba.»"
+        ],
+        [
+          "EMG relacionada",
+          "El estudio de variantes de sentadilla registró vastos, recto femoral, bíceps femoral y gastrocnemio en el descenso y la subida. Las posiciones de manos y pies de esta ficha se interpretan por biomecánica. [17]"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 197,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-31",
+              "fase": "31 · A · Baja y aplaude al frente",
+              "musculos": [
+                {
+                  "musculo": "Cuádriceps",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      64.0,
+                      69.0,
+                      81.0,
+                      66.0,
+                      10.0
+                    ]
+                  ],
+                  "marca": [
+                    84,
+                    50
+                  ]
+                },
+                {
+                  "musculo": "Glúteo mayor",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      43.0,
+                      68.0,
+                      50.0,
+                      74.0,
+                      9.0
+                    ]
+                  ],
+                  "marca": [
+                    60,
+                    87
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      52.0,
+                      49.0,
+                      53.0,
+                      62.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    38,
+                    40
+                  ]
+                },
+                {
+                  "musculo": "Pectoral mayor",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      50.0,
+                      34.0,
+                      68.0,
+                      33.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    70,
+                    16
+                  ]
+                }
+              ],
+              "laminas": [
+                31
+              ]
+            },
+            {
+              "pose": "the-brain-doctor-32",
+              "fase": "32 · B · Sube y aplaude arriba",
+              "musculos": [
+                {
+                  "musculo": "Cuádriceps",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      65.0,
+                      61.0,
+                      77.0,
+                      79.0,
+                      9.0
+                    ]
+                  ],
+                  "marca": [
+                    82,
+                    53
+                  ]
+                },
+                {
+                  "musculo": "Glúteo mayor",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      57.0,
+                      57.0,
+                      63.0,
+                      67.0,
+                      8.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    46,
+                    76
+                  ]
+                },
+                {
+                  "musculo": "Deltoides anterior",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      64.0,
+                      34.0,
+                      68.0,
+                      27.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    77,
+                    14
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      62.0,
+                      45.0,
+                      65.0,
+                      37.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    50,
+                    55
+                  ]
+                }
+              ],
+              "laminas": [
+                32
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Tadasana",
+      "laminas": [
+        33
+      ],
+      "tiempo": "≈ 25 s",
+      "practica": [
+        "33 · De pie, brazos sueltos. Respira profundo y recupera el aliento."
+      ],
+      "energia": "Siente el peso repartido entre ambos pies. Afloja los hombros y deja que la respiración se asiente después de las sentadillas.",
+      "original_anatomia": "El apoyo es bilateral. Los músculos de tobillos, caderas y tronco hacen pequeños ajustes para sostener el centro de masa sobre los pies, con los brazos relajados y poca excursión articular. [6, 7, 10]",
+      "anatomia": "Sóleo y músculos del pie ajustan la posición sobre ambos apoyos. Los extensores del tronco y los músculos de cadera sostienen la vertical con poca excursión articular.",
+      "notas": [
+        [
+          "En clase",
+          "«Reparte el peso entre ambos pies y deja caer los brazos.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 270,
+          "leyenda_debajo": false,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-33",
+              "fase": "33 · Tadasana",
+              "musculos": [
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      51.0,
+                      50.0,
+                      51.0,
+                      26.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    62,
+                    21
+                  ]
+                },
+                {
+                  "musculo": "Sóleo",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      60.0,
+                      73.0,
+                      57.0,
+                      88.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    70,
+                    64
+                  ]
+                },
+                {
+                  "musculo": "Glúteo medio",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      62.0,
+                      48.0,
+                      68.0,
+                      56.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    76,
+                    35
+                  ]
+                }
+              ],
+              "laminas": [
+                33
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Estiramiento de cuádriceps",
+      "laminas": [
+        34
+      ],
+      "tiempo": "Breve · ambos lados",
+      "practica": [
+        "34 · Flexiona una rodilla, sujeta el pie detrás y mantén el equilibrio. Cambia de lado."
+      ],
+      "energia": "Mantén una respiración tranquila mientras cambias el peso a una pierna. Suelta el pie con suavidad y repite al otro lado.",
+      "original_anatomia": "Flexionar la rodilla coloca el cuádriceps en tensión. Con el muslo cerca de la vertical, el recto femoral también recibe tensión desde la cadera. El glúteo medio y la musculatura del tobillo de la pierna de apoyo ayudan al equilibrio. [6, 10]",
+      "anatomia": "La flexión de rodilla alarga los vastos. Mantener el muslo cerca de la vertical facilita elongar también el recto femoral. Glúteo medio, sóleo y musculatura del pie controlan el apoyo. Reduce la flexión o usa una pared si hace falta.",
+      "notas": [
+        [
+          "En clase",
+          "«Mantén ambas rodillas cerca y usa una pared si pierdes estabilidad.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 270,
+          "leyenda_debajo": false,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-34",
+              "fase": "34 · Estira el cuádriceps",
+              "musculos": [
+                {
+                  "musculo": "Recto femoral",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      46.0,
+                      54.0,
+                      38.0,
+                      65.0,
+                      10.0
+                    ]
+                  ],
+                  "marca": [
+                    53,
+                    42
+                  ]
+                },
+                {
+                  "musculo": "Vastos del cuádriceps",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      37.0,
+                      59.0,
+                      29.0,
+                      68.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    46,
+                    80
+                  ]
+                },
+                {
+                  "musculo": "Glúteo medio",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      60.0,
+                      57.0,
+                      65.0,
+                      66.0,
+                      9.0
+                    ]
+                  ],
+                  "marca": [
+                    74,
+                    44
+                  ]
+                },
+                {
+                  "musculo": "Sóleo",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      57.0,
+                      79.0,
+                      61.0,
+                      91.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    81,
+                    87
+                  ]
+                }
+              ],
+              "laminas": [
+                34
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Har Har Har Hari · suelo y arriba",
+      "laminas": [
+        35,
+        36,
+        37
+      ],
+      "tiempo": "≈ 2 min · ciclo 35-39",
+      "practica": [
+        "En postura fácil, estira los brazos a los lados con las palmas abajo. Haz tres bombeos con «Har Har Har» y lleva las palmas al suelo al decir «Hari». Vuelve a bombear tres veces y da una palmada por encima de la cabeza en el siguiente «Hari»."
+      ],
+      "energia": "En la tradición, esta ronda cultiva la capacidad de percibir y proyectar. Cada Har acompaña un bombeo y Hari marca un contacto. Vuelve a bombear entre los contactos en el suelo, arriba, delante y detrás. [1, 2]",
+      "original_anatomia": "El bombeo con brazos extendidos mantiene activos deltoides y estabilizadores escapulares. Cambiar de dirección combina aducción, flexión de hombros y ajustes de codos y escápulas. La tarea practica resistencia local y coordinación bilateral con un patrón verbal. [6, 9]",
+      "anatomia": "En el bombeo, el deltoides medio mantiene y modula la abducción. Al llevar las manos al suelo colaboran dorsal ancho y pectoral mayor. Al subir los brazos, el deltoides anterior eleva los húmeros mientras serrato y trapecio giran las escápulas hacia arriba.",
+      "notas": [
+        [
+          "En clase",
+          "«Haz tres bombeos antes de cada contacto: suelo, arriba, frente y detrás.»"
+        ],
+        [
+          "EMG relacionada",
+          "Ludewig y Cook registraron por fases serrato anterior y trapecio superior e inferior durante la elevación en el plano escapular, con distintas cargas. El gesto sentado de esta ficha se interpreta por biomecánica. [13]"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Cada contacto va precedido de tres bombeos.",
+          "alto": 171,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-35",
+              "fase": "35 · Bombeo lateral",
+              "musculos": [
+                {
+                  "musculo": "Deltoides medio",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      62.0,
+                      37.0,
+                      72.0,
+                      40.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    78,
+                    22
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      60.0,
+                      42.0,
+                      58.0,
+                      52.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    72,
+                    63
+                  ]
+                },
+                {
+                  "musculo": "Tríceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      73.0,
+                      43.0,
+                      82.0,
+                      43.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    90,
+                    59
+                  ]
+                },
+                {
+                  "musculo": "Manguito rotador",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      64.0,
+                      40.0,
+                      71.0,
+                      40.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    54,
+                    25
+                  ]
+                }
+              ],
+              "laminas": [
+                35
+              ]
+            },
+            {
+              "pose": "the-brain-doctor-36",
+              "fase": "36 · A · Palmas al suelo",
+              "musculos": [
+                {
+                  "musculo": "Dorsal ancho",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      67.0,
+                      50.0,
+                      64.0,
+                      63.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    76,
+                    40
+                  ]
+                },
+                {
+                  "musculo": "Pectoral mayor",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      58.0,
+                      40.0,
+                      65.0,
+                      44.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    48,
+                    56
+                  ]
+                },
+                {
+                  "musculo": "Tríceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      72.0,
+                      54.0,
+                      79.0,
+                      70.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    88,
+                    78
+                  ]
+                }
+              ],
+              "laminas": [
+                36
+              ]
+            },
+            {
+              "pose": "the-brain-doctor-37",
+              "fase": "37 · B · Palmada arriba",
+              "musculos": [
+                {
+                  "musculo": "Deltoides anterior",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      66.0,
+                      39.0,
+                      66.0,
+                      29.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    79,
+                    50
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      62.0,
+                      48.0,
+                      64.0,
+                      38.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    49,
+                    57
+                  ]
+                },
+                {
+                  "musculo": "Trapecio inferior",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      55.0,
+                      49.0,
+                      60.0,
+                      40.0,
+                      5.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    44,
+                    30
+                  ]
+                },
+                {
+                  "musculo": "Tríceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      70.0,
+                      30.0,
+                      67.0,
+                      20.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    80,
+                    8
+                  ]
+                }
+              ],
+              "laminas": [
+                37
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Har Har Har Hari · frente y detrás",
+      "laminas": [
+        38,
+        39
+      ],
+      "tiempo": "Continuación del ciclo 35–39",
+      "practica": [
+        "Vuelve a bombear tres veces y da una palmada delante, a la altura de los hombros. Regresa al bombeo y, en el «Hari» siguiente, da la palmada detrás de la cabeza. Recupera la posición inicial con los brazos a los lados."
+      ],
+      "energia": "En la tradición, esta ronda cultiva la capacidad de percibir y proyectar. Cada Har acompaña un bombeo y Hari marca un contacto. Vuelve a bombear entre los contactos en el suelo, arriba, delante y detrás. [1, 2]",
+      "original_anatomia": "El bombeo con brazos extendidos mantiene activos deltoides y estabilizadores escapulares. Cambiar de dirección combina aducción, flexión de hombros y ajustes de codos y escápulas. La tarea practica resistencia local y coordinación bilateral con un patrón verbal. [6, 9]",
+      "anatomia": "Al frente, el pectoral mayor y el deltoides anterior aproximan los brazos. El serrato acompaña el avance de las escápulas y el tríceps sostiene la extensión de los codos. En el contacto detrás, los hombros se elevan y rotan y los flexores del codo acercan las manos al occipucio.",
+      "notas": [
+        [
+          "En clase",
+          "«Vuelve a los tres bombeos antes de cambiar el lugar de la palmada»."
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "La palmada al frente y la palmada detrás concluyen el ciclo.",
+          "alto": 197,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-38",
+              "fase": "38 · C · Palmada al frente",
+              "musculos": [
+                {
+                  "musculo": "Pectoral mayor",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      36.0,
+                      39.0,
+                      46.0,
+                      37.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    52,
+                    21
+                  ]
+                },
+                {
+                  "musculo": "Deltoides anterior",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      24.0,
+                      35.0,
+                      36.0,
+                      37.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    16,
+                    50
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      35.0,
+                      51.0,
+                      43.0,
+                      47.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    52,
+                    65
+                  ]
+                },
+                {
+                  "musculo": "Tríceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      53.0,
+                      33.0,
+                      69.0,
+                      33.0,
+                      6.0
+                    ]
+                  ],
+                  "marca": [
+                    72,
+                    16
+                  ]
+                }
+              ],
+              "laminas": [
+                38
+              ]
+            },
+            {
+              "pose": "the-brain-doctor-39",
+              "fase": "39 · D · Palmada detrás de la cabeza",
+              "musculos": [
+                {
+                  "musculo": "Deltoides anterior",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      26.0,
+                      39.0,
+                      21.0,
+                      28.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    34,
+                    16
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      36.0,
+                      47.0,
+                      29.0,
+                      43.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    46,
+                    61
+                  ]
+                },
+                {
+                  "musculo": "Bíceps braquial",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      18.0,
+                      27.0,
+                      20.0,
+                      17.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    5,
+                    36
+                  ]
+                },
+                {
+                  "musculo": "Manguito rotador",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      26.0,
+                      35.0,
+                      29.0,
+                      42.0,
+                      5.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    14,
+                    52
+                  ]
+                }
+              ],
+              "laminas": [
+                39
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "La misma secuencia con Guru Gaitri",
+      "laminas": [
+        40
+      ],
+      "tiempo": "≈ 2 min 30 s",
+      "practica": [
+        "40 · Repite 35-39 con el nuevo mantra. Las palmadas caen en Apaaray y Akaamay."
+      ],
+      "energia": "El Guru Gaitri Mantra se asocia con la creatividad y la expresión. Bombea en Gobinday, Mukanday, Udaaray y haz el contacto en Apaaray. Sigue con Hareeung, Kareeung, Nirnaamay y contacto en Akaamay. Conserva el orden de las posiciones 36 a 39. [1]",
+      "original_anatomia": "Se repiten las demandas de hombros y escápulas de 35-39. Cambiar de palabras conservando el recorrido de las manos exige secuenciar movimiento, voz y respiración al mismo tiempo. Es una inferencia sobre la tarea motora. [6, 9]",
+      "anatomia": "Se conserva el trabajo de 35–39. Los deltoides sostienen los brazos contra gravedad, las escápulas acompañan los cambios de dirección y la pared abdominal puede modular la salida de aire durante el recitado.",
+      "notas": [
+        [
+          "En clase",
+          "«Mantén el recorrido y deja que Apaaray y Akaamay marquen el contacto.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 270,
+          "leyenda_debajo": false,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-40",
+              "fase": "40 · Guru Gaitri · Bombeos",
+              "musculos": [
+                {
+                  "musculo": "Deltoides medio",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      62.0,
+                      37.0,
+                      72.0,
+                      40.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    78,
+                    22
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      60.0,
+                      42.0,
+                      58.0,
+                      52.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    72,
+                    63
+                  ]
+                },
+                {
+                  "musculo": "Tríceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      73.0,
+                      43.0,
+                      82.0,
+                      43.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    90,
+                    59
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      55.0,
+                      59.0,
+                      58.0,
+                      69.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    42,
+                    78
+                  ]
+                }
+              ],
+              "laminas": [
+                40
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Repetición de Har Har Har Hari",
+      "laminas": [
+        41
+      ],
+      "tiempo": "≈ 3 min",
+      "practica": [
+        "41 · Tras soltar hombros, repite 35-39. Cierra con inhalación y mulbandh."
+      ],
+      "energia": "Retoma el ritmo de Har Har Har Hari. Después del último contacto, inhala y aplica mulbandh. Lleva la atención por el eje de la columna hacia la coronilla y suelta al exhalar. [1, 4]",
+      "original_anatomia": "La repetición sostiene el trabajo de los deltoides y de los estabilizadores de las escápulas. Las rotaciones suaves de hombros entre rondas permiten soltar los brazos antes de retomar la posición. [6, 9]",
+      "anatomia": "Deltoides, serrato y tríceps recuperan la posición de bombeo; pectoral y músculos escapulares se reparten los contactos de 35–39. Afloja las manos al acabar y toma aire antes del cierre.",
+      "notas": [
+        [
+          "En clase",
+          "«Suelta los hombros entre rondas y retoma el mismo orden.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 270,
+          "leyenda_debajo": false,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-41",
+              "fase": "41 · Repite Har Har Har Hari",
+              "musculos": [
+                {
+                  "musculo": "Deltoides medio",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      62.0,
+                      37.0,
+                      72.0,
+                      40.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    78,
+                    22
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      60.0,
+                      42.0,
+                      58.0,
+                      52.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    72,
+                    63
+                  ]
+                },
+                {
+                  "musculo": "Tríceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      73.0,
+                      43.0,
+                      82.0,
+                      43.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    90,
+                    59
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      55.0,
+                      59.0,
+                      58.0,
+                      69.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    42,
+                    78
+                  ]
+                }
+              ],
+              "laminas": [
+                41
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Meditación musical y silencio",
+      "laminas": [
+        42,
+        43,
+        44
+      ],
+      "tiempo": "≈ 1 min 30 s de escucha · ≈ 6 min 30 s de canto · ≈ 1 min de silencio",
+      "practica": [
+        "42 · En postura fácil, junta índice y pulgar. Manos sobre rodillas. Escucha el canto.",
+        "43 · Canta y deja que el torso, hombros y manos se muevan libremente con la música.",
+        "44 · Detén el movimiento. Siente la respiración y el apoyo de la pelvis."
+      ],
+      "energia": "Comienza en Gyan mudra, con las yemas de índice y pulgar en contacto. Escucha la música en quietud. Incorpora poco a poco el canto y deja que los brazos y el torso se muevan. Al terminar, permanece en silencio y siente de nuevo el apoyo de la pelvis. [1]",
+      "original_anatomia": "Sentarse en postura fácil da una base estable. En Gyan mudra, pulgar e índice se aproximan con poca fuerza. Al balancearse, columna, hombros y escápulas cambian de posición de forma libre, con ajustes del tronco para mantener el equilibrio y acompasar el gesto al sonido. [6, 7, 9, 10]",
+      "anatomia": "El pulgar se opone al índice con poca fuerza, ayudado por la musculatura tenar. Al mover el torso, oblicuos y extensores alternan acción y freno, y deltoides y serrato acompañan la elevación de los brazos. En silencio, el apoyo pélvico y la inspiración espontánea vuelven al primer plano.",
+      "notas": [
+        [
+          "En clase",
+          "«Deja que el movimiento empiece pequeño y vuelva a la quietud.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 164,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-42",
+              "fase": "42 · Escucha · Gyan mudra",
+              "musculos": [
+                {
+                  "musculo": "Oponente y flexor corto del pulgar",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      9.0,
+                      72.0,
+                      14.0,
+                      72.0,
+                      5.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    22,
+                    55
+                  ]
+                },
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      51.0,
+                      68.0,
+                      51.0,
+                      36.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    62,
+                    35
+                  ]
+                },
+                {
+                  "musculo": "Diafragma",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      38.0,
+                      53.0,
+                      61.0,
+                      53.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    62,
+                    69
+                  ]
+                }
+              ],
+              "laminas": [
+                42
+              ]
+            },
+            {
+              "pose": "the-brain-doctor-43",
+              "fase": "43 · Canto y balanceo libre",
+              "musculos": [
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      61.0,
+                      57.0,
+                      69.0,
+                      72.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    78,
+                    80
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      80.0,
+                      52.0,
+                      76.0,
+                      69.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    89,
+                    44
+                  ]
+                },
+                {
+                  "musculo": "Deltoides anterior",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      75.0,
+                      35.0,
+                      75.0,
+                      22.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    86,
+                    12
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      74.0,
+                      58.0,
+                      78.0,
+                      45.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    62,
+                    36
+                  ]
+                }
+              ],
+              "laminas": [
+                43
+              ]
+            },
+            {
+              "pose": "the-brain-doctor-44",
+              "fase": "44 · Silencio · Postura fácil",
+              "musculos": [
+                {
+                  "musculo": "Diafragma",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      35.0,
+                      54.0,
+                      58.0,
+                      53.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    58,
+                    36
+                  ]
+                },
+                {
+                  "musculo": "Intercostales externos",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      59.0,
+                      45.0,
+                      64.0,
+                      54.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    74,
+                    66
+                  ]
+                },
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      50.0,
+                      69.0,
+                      50.0,
+                      36.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    36,
+                    66
+                  ]
+                }
+              ],
+              "laminas": [
+                44
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Savasana final",
+      "laminas": [
+        45
+      ],
+      "tiempo": "≈ 6 min 30 s",
+      "practica": [
+        "45 · Boca arriba, palmas al cielo. Al volver, mueve dedos, tobillos y muñecas."
+      ],
+      "energia": "Deja caer el peso del cuerpo sobre la esterilla. Suelta el ritmo del mantra y permite que la respiración vuelva a fluir por sí sola. [5]",
+      "original_anatomia": "El suelo sostiene el cuerpo con poca demanda muscular. Para incorporarte, recupera la movilidad de dedos, muñecas y tobillos con movimientos pequeños y estírate con suavidad. [6, 8]",
+      "anatomia": "El suelo descarga el trabajo postural. El diafragma y los intercostales externos sostienen la inspiración tranquila. Al volver, mueve dedos y tobillos antes de levantarte.",
+      "notas": [
+        [
+          "En clase",
+          "«Deja que el aliento vuelva a su propio ritmo.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 270,
+          "leyenda_debajo": false,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-45",
+              "fase": "45 · Savasana final",
+              "musculos": [
+                {
+                  "musculo": "Diafragma",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      31.0,
+                      34.0,
+                      36.0,
+                      47.0,
+                      8.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    44,
+                    24
+                  ]
+                },
+                {
+                  "musculo": "Intercostales externos",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      23.0,
+                      34.0,
+                      27.0,
+                      40.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    38,
+                    53
+                  ]
+                }
+              ],
+              "laminas": [
+                45
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Volver desde el suelo",
+      "laminas": [
+        46,
+        47
+      ],
+      "tiempo": "Breve · a ambos lados",
+      "practica": [
+        "46 · Desde el suelo, lleva una rodilla flexionada al lado opuesto. Cambia de lado.",
+        "47 · Recoge las rodillas y rueda suavemente sobre la espalda hasta incorporarte."
+      ],
+      "energia": "Recupera el movimiento de forma gradual. Haz el estiramiento del gato hacia cada lado y rueda suavemente para volver a sentarte. [5]",
+      "original_anatomia": "En la torsión supina la rodilla flexionada cruza la línea media y la pelvis gira respecto al tórax. Se movilizan cadera y columna. Al recoger las piernas para rodar, el tronco se flexiona y el peso se desplaza para llegar a la posición sentada. [6, 7, 10]",
+      "anatomia": "En la torsión, la gravedad ayuda a cruzar la pierna y los oblicuos regulan el recorrido, mientras se alargan los glúteos del lado que cruza. En el balanceo, abdominales e iliopsoas mantienen la forma recogida para desplazar el peso hacia el asiento.",
+      "notas": [
+        [
+          "En clase",
+          "«Gira con suavidad y rueda solo lo necesario para sentarte.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 197,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-46",
+              "fase": "46 · Torsión suave boca arriba",
+              "musculos": [
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      32.0,
+                      32.0,
+                      40.0,
+                      36.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    47,
+                    17
+                  ]
+                },
+                {
+                  "musculo": "Glúteo mayor",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      48.0,
+                      52.0,
+                      55.0,
+                      61.0,
+                      10.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    62,
+                    40
+                  ]
+                },
+                {
+                  "musculo": "Glúteo medio",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      48.0,
+                      44.0,
+                      55.0,
+                      50.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    64,
+                    63
+                  ]
+                }
+              ],
+              "laminas": [
+                46
+              ]
+            },
+            {
+              "pose": "the-brain-doctor-47",
+              "fase": "47 · Rodar para sentarse",
+              "musculos": [
+                {
+                  "musculo": "Recto abdominal",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      31.0,
+                      60.0,
+                      36.0,
+                      80.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    44,
+                    53
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      29.0,
+                      50.0,
+                      26.0,
+                      70.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    14,
+                    74
+                  ]
+                },
+                {
+                  "musculo": "Iliopsoas",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      39.0,
+                      70.0,
+                      44.0,
+                      60.0,
+                      8.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    54,
+                    81
+                  ]
+                },
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      12.0,
+                      48.0,
+                      18.0,
+                      72.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    26,
+                    43
+                  ]
+                }
+              ],
+              "laminas": [
+                47
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Cierre con El Eterno Sol",
+      "laminas": [
+        48
+      ],
+      "tiempo": "≈ 1 min",
+      "practica": [
+        "48 · Frota las manos y junta las palmas al pecho. Canta el cierre y haz tu dedicatoria."
+      ],
+      "energia": "Junta las palmas a la altura del corazón y canta El Eterno Sol. Dedica el cierre a alguien que lo necesite o a ti mismo. [3, 5]",
+      "original_anatomia": "En postura fácil se frotan y juntan las manos, con movimiento pequeño de muñecas, codos y hombros. La voz se sostiene con la salida de aire y la espalda permanece erguida. [6, 8, 9]",
+      "anatomia": "El pectoral mayor aproxima los brazos y bíceps y flexores de mano sostienen la oración. La pared abdominal puede acompañar el final de cada frase; el diafragma y los intercostales ayudan a tomar aire.",
+      "notas": [
+        [
+          "En clase",
+          "«Recibe el aire entre frases y suelta las manos al acabar.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 270,
+          "leyenda_debajo": false,
+          "paneles": [
+            {
+              "pose": "the-brain-doctor-48",
+              "fase": "48 · Palmas al pecho y canto",
+              "musculos": [
+                {
+                  "musculo": "Pectoral mayor",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      51.0,
+                      42.0,
+                      66.0,
+                      41.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    70,
+                    24
+                  ]
+                },
+                {
+                  "musculo": "Bíceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      72.0,
+                      46.0,
+                      77.0,
+                      59.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    86,
+                    36
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      56.0,
+                      66.0,
+                      59.0,
+                      75.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    70,
+                    86
+                  ]
+                }
+              ],
+              "laminas": [
+                48
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "salida": "The_Brain_Doctor_Guia_A4_Anatomia.pdf"
+}

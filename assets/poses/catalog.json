@@ -1,0 +1,985 @@
+{
+  "flexion-sentada-abrir": {
+    "archivo": "flexion-sentada-abrir.png",
+    "variante": "Tobillo delantero sujeto, pelvis hacia delante y pecho abierto",
+    "procedencia": "Ilustración editorial generada para este proyecto"
+  },
+  "flexion-sentada-recoger": {
+    "archivo": "flexion-sentada-recoger.png",
+    "variante": "Tobillo delantero sujeto, retroversión y flexión vertebral",
+    "procedencia": "Ilustración editorial generada para este proyecto"
+  },
+  "giro-hombros-izq": {
+    "archivo": "giro-hombros-izq.png",
+    "variante": "Postura fácil, manos en hombros, giro a la izquierda",
+    "procedencia": "Ilustración editorial generada para este proyecto"
+  },
+  "cuello-circulo": {
+    "archivo": "cuello-circulo.png",
+    "variante": "Postura fácil, manos sobre rodillas, inclinación cervical suave",
+    "procedencia": "Ilustración editorial generada para este proyecto"
+  },
+  "vaca-manos-adelante": {
+    "archivo": "vaca-manos-adelante.png",
+    "variante": "Cuadrupedia, dedos de las manos al frente, extensión vertebral",
+    "procedencia": "Ilustración editorial generada para este proyecto"
+  },
+  "gato-manos-adelante": {
+    "archivo": "gato-manos-adelante.png",
+    "variante": "Cuadrupedia, dedos de las manos al frente, flexión vertebral",
+    "procedencia": "Ilustración editorial generada para este proyecto"
+  },
+  "straddle-brazos-atras": {
+    "archivo": "straddle-brazos-atras.png",
+    "variante": "Piernas largas en V, silla de manta y candado atrás, tronco erguido",
+    "procedencia": "Ilustración editorial generada para este proyecto"
+  },
+  "straddle-har-izq": {
+    "archivo": "straddle-har-izq.png",
+    "variante": "Piernas largas en V, inclinación diagonal hacia pierna izquierda, manos entrelazadas atrás",
+    "procedencia": "Ilustración editorial generada para este proyecto"
+  },
+  "straddle-giro-pecho-izq": {
+    "archivo": "straddle-giro-pecho-izq.png",
+    "variante": "Piernas largas en V, torso a la izquierda, manos entrelazadas frente al esternón",
+    "procedencia": "Ilustración editorial generada para este proyecto"
+  },
+  "sitali-abdominal-supino": {
+    "archivo": "sitali-abdominal-supino.png",
+    "variante": "Boca arriba, piernas rectas ligeramente separadas y manos en abdomen bajo",
+    "procedencia": "Ilustración editorial generada para este proyecto"
+  },
+  "sitali-abdominal-sentado": {
+    "archivo": "sitali-abdominal-sentado.png",
+    "variante": "Tronco a 90°, piernas largas separadas y manos en abdomen bajo",
+    "procedencia": "Ilustración editorial generada para este proyecto"
+  },
+  "silla-profunda-oracion": {
+    "archivo": "silla-profunda-oracion.png",
+    "variante": "Sentadilla profunda, talones abajo, codos dentro de rodillas y palmas al esternón",
+    "procedencia": "Ilustración editorial generada para este proyecto"
+  },
+  "rana-kundalini-baja": {
+    "archivo": "rana-kundalini-baja.png",
+    "variante": "Rana baja, talones juntos y elevados, antepiés abiertos y dedos al suelo",
+    "procedencia": "Ilustración editorial generada para este proyecto"
+  },
+  "rana-kundalini-alta": {
+    "archivo": "rana-kundalini-alta.png",
+    "variante": "Rana alta, rodillas largas, pelvis alta, talones arriba, dedos al suelo",
+    "procedencia": "Ilustración editorial generada para este proyecto"
+  },
+  "straddle-har-centro": {
+    "archivo": "straddle-har-centro.png",
+    "variante": "Piernas largas en V, flexión simétrica al centro con candado atrás",
+    "procedencia": "Ilustración editorial generada para este proyecto"
+  },
+  "straddle-giro-alto-izq": {
+    "archivo": "straddle-giro-alto-izq.png",
+    "variante": "Piernas largas en V, torso a izquierda, candado de Venus alto",
+    "procedencia": "Ilustración editorial generada para este proyecto"
+  },
+  "meditacion-brazos-asimetricos": {
+    "archivo": "meditacion-brazos-asimetricos.png",
+    "variante": "Postura fácil, brazo derecho vertical, izquierdo a ~60° del suelo y palmas al frente",
+    "procedencia": "Ilustración editorial generada para este proyecto"
+  },
+  "perro-pedaleo": {
+    "archivo": "perro-pedaleo.png",
+    "variante": "Perro boca abajo, una rodilla doblada y su talón elevado",
+    "procedencia": "Ilustración editorial generada para este proyecto"
+  },
+  "supino-abrazo-rodillas": {
+    "archivo": "supino-abrazo-rodillas.png",
+    "variante": "Boca arriba, ambas rodillas abrazadas, cabeza apoyada",
+    "procedencia": "Ilustración editorial generada para este proyecto"
+  },
+  "sukhasana-reverencia": {
+    "archivo": "sukhasana-reverencia.png",
+    "variante": "Reverencia desde postura fácil, brazos hacia el suelo con manos unidas",
+    "procedencia": "Ilustración editorial generada para este proyecto"
+  },
+  "giro-hombros-der": {
+    "archivo": "giro-hombros-izq.png",
+    "variante": "Postura fácil, manos en hombros, giro a la derecha",
+    "procedencia": "Ilustración editorial generada para este proyecto",
+    "espejo": true,
+    "reflejo_de": "giro-hombros-izq"
+  },
+  "straddle-har-der": {
+    "archivo": "straddle-har-izq.png",
+    "variante": "Piernas largas en V, inclinación diagonal hacia pierna derecha, manos entrelazadas atrás",
+    "procedencia": "Ilustración editorial generada para este proyecto",
+    "espejo": true,
+    "reflejo_de": "straddle-har-izq"
+  },
+  "straddle-giro-alto-der": {
+    "archivo": "straddle-giro-alto-izq.png",
+    "variante": "Piernas largas en V, torso a derecha, candado de Venus alto",
+    "procedencia": "Ilustración editorial generada para este proyecto",
+    "espejo": true,
+    "reflejo_de": "straddle-giro-alto-izq"
+  },
+  "straddle-giro-pecho-der": {
+    "archivo": "straddle-giro-pecho-izq.png",
+    "variante": "Piernas largas en V, torso a la derecha, manos entrelazadas frente al esternón",
+    "procedencia": "Ilustración editorial generada para este proyecto",
+    "espejo": true,
+    "reflejo_de": "straddle-giro-pecho-izq"
+  },
+  "sukhasana-base": {
+    "archivo": "sukhasana-base.png",
+    "variante": "Postura fácil, manos descansan sobre las rodillas",
+    "procedencia": "Equilibrio de la pelvis · guía de referencia"
+  },
+  "oracion-sentada": {
+    "archivo": "oracion-sentada.png",
+    "variante": "Postura fácil, palmas al centro del pecho",
+    "procedencia": "Equilibrio de la pelvis · guía de referencia"
+  },
+  "savasana-palmas-arriba": {
+    "archivo": "savasana-palmas-arriba.png",
+    "variante": "Boca arriba, miembros sueltos y palmas arriba",
+    "procedencia": "Equilibrio de la pelvis · guía de referencia"
+  },
+  "torsion-supina-una-rodilla": {
+    "archivo": "torsion-supina-una-rodilla.png",
+    "variante": "Boca arriba, una rodilla cruza y la otra pierna queda larga",
+    "procedencia": "Equilibrio de la pelvis · guía de referencia"
+  },
+  "pinza-dinamica-cinta-erguida": {
+    "archivo": "equilibrio-pelvis/pinza-dinamica-cinta-erguida.png",
+    "variante": "Paschimottanasana dinámica, tronco erguido y cinta en ambos pies",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 03"
+  },
+  "pinza-dinamica-inclinada": {
+    "archivo": "equilibrio-pelvis/pinza-dinamica-inclinada.png",
+    "variante": "Paschimottanasana dinámica, tronco inclinado y sujeción en los pies",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 04"
+  },
+  "piernas-abiertas-manos-piernas": {
+    "archivo": "equilibrio-pelvis/piernas-abiertas-manos-piernas.png",
+    "variante": "Piernas extendidas en V, una mano sobre cada pierna y tronco erguido",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 05"
+  },
+  "piernas-abiertas-inclinacion-izquierda": {
+    "archivo": "equilibrio-pelvis/piernas-abiertas-inclinacion-izquierda.png",
+    "variante": "Inclinación a la izquierda, una mano sobre cada pierna",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 06"
+  },
+  "piernas-abiertas-inclinacion-derecha": {
+    "archivo": "equilibrio-pelvis/piernas-abiertas-inclinacion-derecha.png",
+    "variante": "Inclinación a la derecha, una mano sobre cada pierna",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 07"
+  },
+  "piernas-abiertas-inclinacion-centro": {
+    "archivo": "equilibrio-pelvis/piernas-abiertas-inclinacion-centro.png",
+    "variante": "Flexión frontal entre las piernas, una mano en cada pierna",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 08"
+  },
+  "vaca-dedos-hacia-rodillas": {
+    "archivo": "equilibrio-pelvis/vaca-dedos-hacia-rodillas.png",
+    "variante": "Cuadrupedia en extensión vertebral, dedos girados hacia las rodillas",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 09"
+  },
+  "gato-dedos-hacia-rodillas": {
+    "archivo": "equilibrio-pelvis/gato-dedos-hacia-rodillas.png",
+    "variante": "Cuadrupedia en flexión vertebral, dedos girados hacia las rodillas",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 10"
+  },
+  "talones-candado-apertura": {
+    "archivo": "equilibrio-pelvis/talones-candado-apertura.png",
+    "variante": "Sentada sobre talones, pecho abierto y candado de Venus detrás",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 11"
+  },
+  "talones-candado-flexion": {
+    "archivo": "equilibrio-pelvis/talones-candado-flexion.png",
+    "variante": "Flexión desde talones, frente baja y candado de Venus elevado",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 12"
+  },
+  "piston-antebrazos-izquierda": {
+    "archivo": "equilibrio-pelvis/piston-antebrazos-izquierda.png",
+    "variante": "Apoyo de antebrazos, rodilla izquierda recogida y pierna derecha larga en el aire",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 13"
+  },
+  "piston-antebrazos-derecha": {
+    "archivo": "equilibrio-pelvis/piston-antebrazos-derecha.png",
+    "variante": "Apoyo de antebrazos, rodilla derecha recogida y pierna izquierda larga en el aire",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 14"
+  },
+  "mesa-invertida-cabeza-atras": {
+    "archivo": "equilibrio-pelvis/mesa-invertida-cabeza-atras.png",
+    "variante": "Mesa invertida sobre manos y pies, rodillas flexionadas, cabeza atrás",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 16"
+  },
+  "rueda-manos-pies": {
+    "archivo": "equilibrio-pelvis/rueda-manos-pies.png",
+    "variante": "Rueda con apoyo exclusivo en palmas y plantas de los pies",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 17"
+  },
+  "puente-hombros-arco-candado": {
+    "archivo": "equilibrio-pelvis/puente-hombros-arco-candado.png",
+    "variante": "Puente alto, hombros y cabeza apoyados, dedos entrelazados bajo el cuerpo",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 18"
+  },
+  "langosta-frente-apoyada-candado": {
+    "archivo": "equilibrio-pelvis/langosta-frente-apoyada-candado.png",
+    "variante": "Frente apoyada, piernas largas juntas y candado de manos elevado detrás",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 19"
+  },
+  "reposo-prono-mejilla": {
+    "archivo": "equilibrio-pelvis/reposo-prono-mejilla.png",
+    "variante": "Boca abajo, una mejilla apoyada y brazos descansando junto al cuerpo",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 20"
+  },
+  "perro-boca-abajo-simetrico": {
+    "archivo": "equilibrio-pelvis/perro-boca-abajo-simetrico.png",
+    "variante": "Perro boca abajo con ambas rodillas extendidas y talones cerca del suelo",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 22"
+  },
+  "mariposa-rodillas-altas": {
+    "archivo": "equilibrio-pelvis/mariposa-rodillas-altas.png",
+    "variante": "Mariposa sentada con plantas juntas, sujeción en pies y rodillas altas",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 23"
+  },
+  "loto-kundalini-piernas-extendidas": {
+    "archivo": "equilibrio-pelvis/loto-kundalini-piernas-extendidas.png",
+    "variante": "Equilibrio sentado en V con rodillas extendidas y agarre de los dedos gordos",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 24"
+  },
+  "loto-kundalini-rodillas-flexionadas": {
+    "archivo": "equilibrio-pelvis/loto-kundalini-rodillas-flexionadas.png",
+    "variante": "Variante de equilibrio en V con rodillas flexionadas y manta",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 25"
+  },
+  "cuadrupedia-extension-derecha": {
+    "archivo": "equilibrio-pelvis/cuadrupedia-extension-derecha.png",
+    "variante": "Dos manos y rodilla izquierda apoyadas; pierna derecha extendida atrás",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 26"
+  },
+  "cuadrupedia-recoger-derecha": {
+    "archivo": "equilibrio-pelvis/cuadrupedia-recoger-derecha.png",
+    "variante": "Dos manos y rodilla izquierda apoyadas; rodilla derecha hacia la frente",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 27"
+  },
+  "cuadrupedia-extension-izquierda": {
+    "archivo": "equilibrio-pelvis/cuadrupedia-extension-izquierda.png",
+    "variante": "Dos manos y rodilla derecha apoyadas; pierna izquierda extendida atrás",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 28"
+  },
+  "cuadrupedia-recoger-izquierda": {
+    "archivo": "equilibrio-pelvis/cuadrupedia-recoger-izquierda.png",
+    "variante": "Dos manos y rodilla derecha apoyadas; rodilla izquierda hacia la frente",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 29"
+  },
+  "balasana-brazos-a-los-lados": {
+    "archivo": "equilibrio-pelvis/balasana-brazos-a-los-lados.png",
+    "variante": "Postura del niño, frente y brazos a los lados apoyados",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 30"
+  },
+  "tijera-mudra-abierto": {
+    "archivo": "equilibrio-pelvis/tijera-mudra-abierto.png",
+    "variante": "Meditación sentada, antebrazos verticales, palmas al frente e índice y medio separados",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 33"
+  },
+  "tijera-mudra-cerrado": {
+    "archivo": "equilibrio-pelvis/tijera-mudra-cerrado.png",
+    "variante": "Meditación sentada con índice y medio juntos; otros dedos recogidos",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 34"
+  },
+  "saludo-sol-oracion-de-pie": {
+    "archivo": "equilibrio-pelvis/saludo-sol-oracion-de-pie.png",
+    "variante": "De pie con ambos pies juntos y las palmas al esternón",
+    "procedencia": "Ilustración editorial generada para la edición anatómica de Equilibrio de la pelvis"
+  },
+  "saludo-sol-brazos-arriba": {
+    "archivo": "equilibrio-pelvis/saludo-sol-brazos-arriba.png",
+    "variante": "Elevación de ambos brazos y extensión torácica suave de pie",
+    "procedencia": "Ilustración editorial generada para la edición anatómica de Equilibrio de la pelvis"
+  },
+  "saludo-sol-flexion-de-pie": {
+    "archivo": "equilibrio-pelvis/saludo-sol-flexion-de-pie.png",
+    "variante": "Flexión anterior de pie, dedos al suelo y rodillas blandas",
+    "procedencia": "Ilustración editorial generada para la edición anatómica de Equilibrio de la pelvis"
+  },
+  "saludo-sol-zancada-baja": {
+    "archivo": "equilibrio-pelvis/saludo-sol-zancada-baja.png",
+    "variante": "Zancada con el pie delantero entre manos y rodilla posterior apoyada",
+    "procedencia": "Ilustración editorial generada para la edición anatómica de Equilibrio de la pelvis"
+  },
+  "saludo-sol-plancha-alta": {
+    "archivo": "equilibrio-pelvis/saludo-sol-plancha-alta.png",
+    "variante": "Plancha recta sobre palmas y puntas de los pies",
+    "procedencia": "Ilustración editorial generada para la edición anatómica de Equilibrio de la pelvis"
+  },
+  "saludo-sol-ocho-apoyos": {
+    "archivo": "equilibrio-pelvis/saludo-sol-ocho-apoyos.png",
+    "variante": "Palmas, rodillas, pecho, mentón y dedos de los pies apoyados, caderas altas",
+    "procedencia": "Ilustración editorial generada para la edición anatómica de Equilibrio de la pelvis"
+  },
+  "saludo-sol-cobra-baja": {
+    "archivo": "equilibrio-pelvis/saludo-sol-cobra-baja.png",
+    "variante": "Cobra suave, pelvis y piernas apoyadas, codos flexionados",
+    "procedencia": "Ilustración editorial generada para la edición anatómica de Equilibrio de la pelvis"
+  },
+  "mariposa-rodillas-bajas": {
+    "archivo": "equilibrio-pelvis/mariposa-rodillas-bajas.png",
+    "variante": "Mariposa sentada con rodillas descendidas y plantas juntas",
+    "procedencia": "Ilustración editorial generada para la edición anatómica de Equilibrio de la pelvis"
+  },
+  "detalle-palmar-tijera": {
+    "archivo": "equilibrio-pelvis/detalle-palmar-tijera.png",
+    "variante": "Vista palmar de mano derecha con índice y medio en V y anular y meñique plegados",
+    "procedencia": "Ilustración editorial generada para la edición anatómica de Equilibrio de la pelvis"
+  },
+  "tijera-respiracion-boca-o": {
+    "archivo": "equilibrio-pelvis/tijera-respiracion-boca-o.png",
+    "variante": "Detalle de tronco y rostro, labios en O y manos en tijera",
+    "procedencia": "Ilustración editorial generada para la edición anatómica de Equilibrio de la pelvis"
+  },
+  "detalle-palmar-tijera-cerrada": {
+    "archivo": "equilibrio-pelvis/detalle-palmar-tijera-cerrada.png",
+    "variante": "Vista palmar, índice y medio juntos y anular y meñique plegados bajo el pulgar",
+    "procedencia": "Ilustración editorial generada para la edición anatómica de Equilibrio de la pelvis"
+  },
+  "tadasana-brazos-relajados": {
+    "archivo": "equilibrio-pelvis/tadasana-brazos-relajados.png",
+    "variante": "De pie con brazos a los lados, pies juntos y peso repartido",
+    "procedencia": "Equilibrio de la pelvis · lámina original, recuadro 21"
+  },
+  "autoajuste-de-la-columna-01": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-01.png",
+    "variante": "01 · Postura fácil",
+    "procedencia": "Autoajuste de la columna · ilustración original 01"
+  },
+  "autoajuste-de-la-columna-02": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-02.png",
+    "variante": "02 · Palmas al pecho",
+    "procedencia": "Autoajuste de la columna · ilustración original 02"
+  },
+  "autoajuste-de-la-columna-03": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-03.png",
+    "variante": "03 · A · Brazos arriba",
+    "procedencia": "Autoajuste de la columna · ilustración original 03"
+  },
+  "autoajuste-de-la-columna-04": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-04.png",
+    "variante": "04 · B · Brazos en cruz",
+    "procedencia": "Autoajuste de la columna · ilustración original 04"
+  },
+  "autoajuste-de-la-columna-05": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-05.png",
+    "variante": "05 · A · Torsión izquierda",
+    "procedencia": "Autoajuste de la columna · ilustración original 05"
+  },
+  "autoajuste-de-la-columna-06": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-06.png",
+    "variante": "06 · B · Torsión derecha",
+    "procedencia": "Autoajuste de la columna · ilustración original 06"
+  },
+  "autoajuste-de-la-columna-07": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-07.png",
+    "variante": "07 · A · Vaca alargada",
+    "procedencia": "Autoajuste de la columna · ilustración original 07"
+  },
+  "autoajuste-de-la-columna-08": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-08.png",
+    "variante": "08 · B · Gato alargado",
+    "procedencia": "Autoajuste de la columna · ilustración original 08"
+  },
+  "autoajuste-de-la-columna-09": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-09.png",
+    "variante": "09 · Balasana · Pausa",
+    "procedencia": "Autoajuste de la columna · ilustración original 09"
+  },
+  "autoajuste-de-la-columna-10": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-10.png",
+    "variante": "10 · Vaca con pies elevados",
+    "procedencia": "Autoajuste de la columna · ilustración original 10"
+  },
+  "autoajuste-de-la-columna-11": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-11.png",
+    "variante": "11 · A · Vaca",
+    "procedencia": "Autoajuste de la columna · ilustración original 11"
+  },
+  "autoajuste-de-la-columna-12": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-12.png",
+    "variante": "12 · B · Perro boca abajo",
+    "procedencia": "Autoajuste de la columna · ilustración original 12"
+  },
+  "autoajuste-de-la-columna-13": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-13.png",
+    "variante": "13 · Media pinza izquierda",
+    "procedencia": "Autoajuste de la columna · ilustración original 13"
+  },
+  "autoajuste-de-la-columna-14": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-14.png",
+    "variante": "14 · Cruce de cadera derecha",
+    "procedencia": "Autoajuste de la columna · ilustración original 14"
+  },
+  "autoajuste-de-la-columna-15": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-15.png",
+    "variante": "15 · Media pinza derecha",
+    "procedencia": "Autoajuste de la columna · ilustración original 15"
+  },
+  "autoajuste-de-la-columna-16": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-16.png",
+    "variante": "16 · Cruce de cadera izquierda",
+    "procedencia": "Autoajuste de la columna · ilustración original 16"
+  },
+  "autoajuste-de-la-columna-17": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-17.png",
+    "variante": "17 · A · Crecer al inhalar",
+    "procedencia": "Autoajuste de la columna · ilustración original 17"
+  },
+  "autoajuste-de-la-columna-18": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-18.png",
+    "variante": "18 · B · Inclinarse al exhalar",
+    "procedencia": "Autoajuste de la columna · ilustración original 18"
+  },
+  "autoajuste-de-la-columna-19": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-19.png",
+    "variante": "19 · A · Piernas largas arriba",
+    "procedencia": "Autoajuste de la columna · ilustración original 19"
+  },
+  "autoajuste-de-la-columna-20": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-20.png",
+    "variante": "20 · B · Rodillas recogidas",
+    "procedencia": "Autoajuste de la columna · ilustración original 20"
+  },
+  "autoajuste-de-la-columna-21": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-21.png",
+    "variante": "21 · Pausa · Rodillas al pecho",
+    "procedencia": "Autoajuste de la columna · ilustración original 21"
+  },
+  "autoajuste-de-la-columna-22": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-22.png",
+    "variante": "22 · A · Preparación con pies en el suelo",
+    "procedencia": "Autoajuste de la columna · ilustración original 22"
+  },
+  "autoajuste-de-la-columna-23": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-23.png",
+    "variante": "23 · B · Pelvis elevada y brazos atrás",
+    "procedencia": "Autoajuste de la columna · ilustración original 23"
+  },
+  "autoajuste-de-la-columna-24": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-24.png",
+    "variante": "24 · Pausa · Balanceo boca arriba",
+    "procedencia": "Autoajuste de la columna · ilustración original 24"
+  },
+  "autoajuste-de-la-columna-25": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-25.png",
+    "variante": "25 · A · Pie derecho de apoyo",
+    "procedencia": "Autoajuste de la columna · ilustración original 25"
+  },
+  "autoajuste-de-la-columna-26": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-26.png",
+    "variante": "26 · B · Pie derecho, brazos arriba",
+    "procedencia": "Autoajuste de la columna · ilustración original 26"
+  },
+  "autoajuste-de-la-columna-27": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-27.png",
+    "variante": "27 · A · Pie izquierdo de apoyo",
+    "procedencia": "Autoajuste de la columna · ilustración original 27"
+  },
+  "autoajuste-de-la-columna-28": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-28.png",
+    "variante": "28 · B · Pie izquierdo, brazos arriba",
+    "procedencia": "Autoajuste de la columna · ilustración original 28"
+  },
+  "autoajuste-de-la-columna-29": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-29.png",
+    "variante": "29 · A · De pie, manos en coronilla",
+    "procedencia": "Autoajuste de la columna · ilustración original 29"
+  },
+  "autoajuste-de-la-columna-30": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-30.png",
+    "variante": "30 · B · Sentadilla",
+    "procedencia": "Autoajuste de la columna · ilustración original 30"
+  },
+  "autoajuste-de-la-columna-31a": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-31a.png",
+    "variante": "31 · A · Eleva ligeramente la pelvis",
+    "procedencia": "Autoajuste de la columna · ilustración original 31"
+  },
+  "autoajuste-de-la-columna-31b": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-31b.png",
+    "variante": "31 · B · Baja la pelvis",
+    "procedencia": "Autoajuste de la columna · ilustración original 31"
+  },
+  "autoajuste-de-la-columna-32": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-32.png",
+    "variante": "32 · A · Inclinación a la izquierda",
+    "procedencia": "Autoajuste de la columna · ilustración original 32"
+  },
+  "autoajuste-de-la-columna-33": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-33.png",
+    "variante": "33 · B · Inclinación a la derecha",
+    "procedencia": "Autoajuste de la columna · ilustración original 33"
+  },
+  "autoajuste-de-la-columna-34": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-34.png",
+    "variante": "34 · Quietud sentada",
+    "procedencia": "Autoajuste de la columna · ilustración original 34"
+  },
+  "autoajuste-de-la-columna-35": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-35.png",
+    "variante": "35 · Savasana · Respiración libre",
+    "procedencia": "Autoajuste de la columna · ilustración original 35"
+  },
+  "autoajuste-de-la-columna-36": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-36.png",
+    "variante": "36 · Gyan mudra · Espiral",
+    "procedencia": "Autoajuste de la columna · ilustración original 36"
+  },
+  "autoajuste-de-la-columna-37": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-37.png",
+    "variante": "37 · Manos en copa · Luz",
+    "procedencia": "Autoajuste de la columna · ilustración original 37"
+  },
+  "autoajuste-de-la-columna-38": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-38.png",
+    "variante": "38 · Manos en copa · Sa Ta Na Ma",
+    "procedencia": "Autoajuste de la columna · ilustración original 38"
+  },
+  "autoajuste-de-la-columna-39": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-39.png",
+    "variante": "39 · Manos en copa · Kundalini Bhakti",
+    "procedencia": "Autoajuste de la columna · ilustración original 39"
+  },
+  "autoajuste-de-la-columna-40": {
+    "archivo": "autoajuste-de-la-columna/autoajuste-de-la-columna-40.png",
+    "variante": "40 · Oración y canto",
+    "procedencia": "Autoajuste de la columna · ilustración original 40"
+  },
+  "nabhi-kriya-para-la-digestion-01": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-01.png",
+    "variante": "01 · Postura fácil",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 01"
+  },
+  "nabhi-kriya-para-la-digestion-02": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-02.png",
+    "variante": "02 · Palmas al esternón",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 02"
+  },
+  "nabhi-kriya-para-la-digestion-03": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-03.png",
+    "variante": "03 · A · El torso avanza",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 03"
+  },
+  "nabhi-kriya-para-la-digestion-04": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-04.png",
+    "variante": "04 · B · El torso retrocede",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 04"
+  },
+  "nabhi-kriya-para-la-digestion-05": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-05.png",
+    "variante": "05 · A · Abre los codos",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 05"
+  },
+  "nabhi-kriya-para-la-digestion-06": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-06.png",
+    "variante": "06 · B · Reúne los codos",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 06"
+  },
+  "nabhi-kriya-para-la-digestion-07": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-07.png",
+    "variante": "07 · Mesa · Cuatro apoyos",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 07"
+  },
+  "nabhi-kriya-para-la-digestion-08": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-08.png",
+    "variante": "08 · A · Brazo y pierna contrarios",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 08"
+  },
+  "nabhi-kriya-para-la-digestion-09": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-09.png",
+    "variante": "09 · B · Codo y rodilla se aproximan",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 09"
+  },
+  "nabhi-kriya-para-la-digestion-10": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-10.png",
+    "variante": "10 · A · Apertura torácica",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 10"
+  },
+  "nabhi-kriya-para-la-digestion-11": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-11.png",
+    "variante": "11 · B · Pasa el brazo izquierdo",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 11"
+  },
+  "nabhi-kriya-para-la-digestion-12": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-12.png",
+    "variante": "12 · B · Pasa el brazo derecho",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 12"
+  },
+  "nabhi-kriya-para-la-digestion-13": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-13.png",
+    "variante": "13 y 17 · Bebé",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 13"
+  },
+  "nabhi-kriya-para-la-digestion-14": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-14.png",
+    "variante": "14 y 16 · Vaca",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 14"
+  },
+  "nabhi-kriya-para-la-digestion-15": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-15.png",
+    "variante": "15 y 18 · Perro boca abajo",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 15"
+  },
+  "nabhi-kriya-para-la-digestion-19": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-19.png",
+    "variante": "19 · A · Derecha al tobillo izquierdo",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 19"
+  },
+  "nabhi-kriya-para-la-digestion-20": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-20.png",
+    "variante": "20 · B · Izquierda al tobillo derecho",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 20"
+  },
+  "nabhi-kriya-para-la-digestion-21": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-21.png",
+    "variante": "21 · Cierre · Vuelve a dos manos",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 21"
+  },
+  "nabhi-kriya-para-la-digestion-22": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-22.png",
+    "variante": "22 · A · Crece al inhalar",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 22"
+  },
+  "nabhi-kriya-para-la-digestion-23": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-23.png",
+    "variante": "23 · B · Inclínate al exhalar",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 23"
+  },
+  "nabhi-kriya-para-la-digestion-24": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-24.png",
+    "variante": "24 · A · Preparación boca abajo",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 24"
+  },
+  "nabhi-kriya-para-la-digestion-25": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-25.png",
+    "variante": "25 · B · Eleva las dos piernas",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 25"
+  },
+  "nabhi-kriya-para-la-digestion-25v": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-25v.png",
+    "variante": "25 · B · Variante con puños bajo la pelvis",
+    "procedencia": "Ilustración editorial generada para la edición anatómica de Nabhi Kriya"
+  },
+  "nabhi-kriya-para-la-digestion-26": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-26.png",
+    "variante": "26 · Reposo con mejilla apoyada",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 26"
+  },
+  "nabhi-kriya-para-la-digestion-27": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-27.png",
+    "variante": "27 · A · Roca y yemas al ombligo",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 27"
+  },
+  "nabhi-kriya-para-la-digestion-28": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-28.png",
+    "variante": "28 · B · Exhalación de fuego",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 28"
+  },
+  "nabhi-kriya-para-la-digestion-28i": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-28i.png",
+    "variante": "28 · B · Entrada de aire",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 28"
+  },
+  "nabhi-kriya-para-la-digestion-29": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-29.png",
+    "variante": "29 · Aliento de serpiente · Siseo",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 29"
+  },
+  "nabhi-kriya-para-la-digestion-30": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-30.png",
+    "variante": "30 · Respiración nasal · Inspiración",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 30"
+  },
+  "nabhi-kriya-para-la-digestion-31": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-31.png",
+    "variante": "31 · Sat Kriya · Roca y brazos arriba",
+    "procedencia": "Ilustración editorial generada para la edición anatómica de Nabhi Kriya"
+  },
+  "nabhi-kriya-para-la-digestion-32": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-32.png",
+    "variante": "32 · Savasana",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 32"
+  },
+  "nabhi-kriya-para-la-digestion-33": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-33.png",
+    "variante": "33 · Torsión tumbada",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 33"
+  },
+  "nabhi-kriya-para-la-digestion-34": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-34.png",
+    "variante": "34 · Ravi elevado y Buddhi en el regazo",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 34"
+  },
+  "nabhi-kriya-para-la-digestion-34r": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-34r.png",
+    "variante": "Detalle · Ravi",
+    "procedencia": "Nabhi Kriya para la digestión · detalles originales de la meditación, página 08"
+  },
+  "nabhi-kriya-para-la-digestion-34b": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-34b.png",
+    "variante": "Detalle · Buddhi",
+    "procedencia": "Nabhi Kriya para la digestión · detalles originales de la meditación, página 08"
+  },
+  "nabhi-kriya-para-la-digestion-35": {
+    "archivo": "nabhi-kriya-para-la-digestion/nabhi-kriya-para-la-digestion-35.png",
+    "variante": "35 · Oración y canto",
+    "procedencia": "Nabhi Kriya para la digestión · ilustración original 35"
+  },
+  "the-brain-doctor-01": {
+    "archivo": "the-brain-doctor/the-brain-doctor-01.png",
+    "variante": "01 · Postura fácil",
+    "procedencia": "The Brain Doctor · ilustración original 01"
+  },
+  "the-brain-doctor-02": {
+    "archivo": "the-brain-doctor/the-brain-doctor-02.png",
+    "variante": "02 · Palmas al pecho",
+    "procedencia": "The Brain Doctor · ilustración original 02"
+  },
+  "the-brain-doctor-03": {
+    "archivo": "the-brain-doctor/the-brain-doctor-03.png",
+    "variante": "03 · A · Hacia delante",
+    "procedencia": "The Brain Doctor · ilustración original 03"
+  },
+  "the-brain-doctor-04": {
+    "archivo": "the-brain-doctor/the-brain-doctor-04.png",
+    "variante": "04 · B · Hacia atrás",
+    "procedencia": "The Brain Doctor · ilustración original 04"
+  },
+  "the-brain-doctor-05": {
+    "archivo": "the-brain-doctor/the-brain-doctor-05.png",
+    "variante": "05 · A · Suben las rodillas",
+    "procedencia": "The Brain Doctor · ilustración original 05"
+  },
+  "the-brain-doctor-06": {
+    "archivo": "the-brain-doctor/the-brain-doctor-06.png",
+    "variante": "06 · B · Bajan las rodillas",
+    "procedencia": "The Brain Doctor · ilustración original 06"
+  },
+  "the-brain-doctor-07": {
+    "archivo": "the-brain-doctor/the-brain-doctor-07.png",
+    "variante": "07 · A · Alarga el eje",
+    "procedencia": "The Brain Doctor · ilustración original 07"
+  },
+  "the-brain-doctor-08": {
+    "archivo": "the-brain-doctor/the-brain-doctor-08.png",
+    "variante": "08 · B · Inclínate al exhalar",
+    "procedencia": "The Brain Doctor · ilustración original 08"
+  },
+  "the-brain-doctor-09": {
+    "archivo": "the-brain-doctor/the-brain-doctor-09.png",
+    "variante": "09 · Medio loto · Inclinación",
+    "procedencia": "The Brain Doctor · ilustración original 09"
+  },
+  "the-brain-doctor-10": {
+    "archivo": "the-brain-doctor/the-brain-doctor-10.png",
+    "variante": "10 · A · Crece con brazos arriba",
+    "procedencia": "The Brain Doctor · ilustración original 10"
+  },
+  "the-brain-doctor-11": {
+    "archivo": "the-brain-doctor/the-brain-doctor-11.png",
+    "variante": "11 · B · Pinza sentada",
+    "procedencia": "The Brain Doctor · ilustración original 11"
+  },
+  "the-brain-doctor-12": {
+    "archivo": "the-brain-doctor/the-brain-doctor-12.png",
+    "variante": "12 · A · Vaca",
+    "procedencia": "The Brain Doctor · ilustración original 12"
+  },
+  "the-brain-doctor-13": {
+    "archivo": "the-brain-doctor/the-brain-doctor-13.png",
+    "variante": "13 · B · Gato",
+    "procedencia": "The Brain Doctor · ilustración original 13"
+  },
+  "the-brain-doctor-14": {
+    "archivo": "the-brain-doctor/the-brain-doctor-14.png",
+    "variante": "14 · A · Vaca, dedos preparados",
+    "procedencia": "The Brain Doctor · ilustración original 14"
+  },
+  "the-brain-doctor-15": {
+    "archivo": "the-brain-doctor/the-brain-doctor-15.png",
+    "variante": "15 · B · Perro boca abajo",
+    "procedencia": "The Brain Doctor · ilustración original 15"
+  },
+  "the-brain-doctor-16": {
+    "archivo": "the-brain-doctor/the-brain-doctor-16.png",
+    "variante": "16 · Balasana · Brazos atrás",
+    "procedencia": "The Brain Doctor · ilustración original 16"
+  },
+  "the-brain-doctor-17": {
+    "archivo": "the-brain-doctor/the-brain-doctor-17.png",
+    "variante": "17 · A · Izquierda al pecho",
+    "procedencia": "The Brain Doctor · ilustración original 17"
+  },
+  "the-brain-doctor-18": {
+    "archivo": "the-brain-doctor/the-brain-doctor-18.png",
+    "variante": "18 · B · Derecha al pecho",
+    "procedencia": "The Brain Doctor · ilustración original 18"
+  },
+  "the-brain-doctor-19": {
+    "archivo": "the-brain-doctor/the-brain-doctor-19.png",
+    "variante": "19 · Savasana · Pausa inicial",
+    "procedencia": "The Brain Doctor · ilustración original 19"
+  },
+  "the-brain-doctor-20": {
+    "archivo": "the-brain-doctor/the-brain-doctor-20.png",
+    "variante": "20 · A · Manos preparadas",
+    "procedencia": "The Brain Doctor · ilustración original 20"
+  },
+  "the-brain-doctor-21": {
+    "archivo": "the-brain-doctor/the-brain-doctor-21.png",
+    "variante": "21 · B · Asiento elevado",
+    "procedencia": "The Brain Doctor · ilustración original 21"
+  },
+  "the-brain-doctor-22": {
+    "archivo": "the-brain-doctor/the-brain-doctor-22.png",
+    "variante": "22 · A · Pecho apoyado y candado",
+    "procedencia": "The Brain Doctor · ilustración original 22"
+  },
+  "the-brain-doctor-23": {
+    "archivo": "the-brain-doctor/the-brain-doctor-23.png",
+    "variante": "23 · B · Eleva el pecho",
+    "procedencia": "The Brain Doctor · ilustración original 23"
+  },
+  "the-brain-doctor-24": {
+    "archivo": "the-brain-doctor/the-brain-doctor-24.png",
+    "variante": "24 · Pausa de la extensión",
+    "procedencia": "The Brain Doctor · ilustración original 24"
+  },
+  "the-brain-doctor-25": {
+    "archivo": "the-brain-doctor/the-brain-doctor-25.png",
+    "variante": "25 · A · Torso y piernas apoyados",
+    "procedencia": "The Brain Doctor · ilustración original 25"
+  },
+  "the-brain-doctor-26": {
+    "archivo": "the-brain-doctor/the-brain-doctor-26.png",
+    "variante": "26 · B · Pecho arriba y talones se acercan",
+    "procedencia": "The Brain Doctor · ilustración original 26"
+  },
+  "the-brain-doctor-27": {
+    "archivo": "the-brain-doctor/the-brain-doctor-27.png",
+    "variante": "27 · Reposo boca abajo",
+    "procedencia": "The Brain Doctor · ilustración original 27"
+  },
+  "the-brain-doctor-28": {
+    "archivo": "the-brain-doctor/the-brain-doctor-28.png",
+    "variante": "28 · A · Boca arriba, manos al ombligo",
+    "procedencia": "The Brain Doctor · ilustración original 28"
+  },
+  "the-brain-doctor-29": {
+    "archivo": "the-brain-doctor/the-brain-doctor-29.png",
+    "variante": "29 · B · Piernas y pelvis se elevan",
+    "procedencia": "The Brain Doctor · ilustración original 29"
+  },
+  "the-brain-doctor-30": {
+    "archivo": "the-brain-doctor/the-brain-doctor-30.png",
+    "variante": "30 · Savasana tras el impulso",
+    "procedencia": "The Brain Doctor · ilustración original 30"
+  },
+  "the-brain-doctor-31": {
+    "archivo": "the-brain-doctor/the-brain-doctor-31.png",
+    "variante": "31 · A · Baja y aplaude al frente",
+    "procedencia": "The Brain Doctor · ilustración original 31"
+  },
+  "the-brain-doctor-32": {
+    "archivo": "the-brain-doctor/the-brain-doctor-32.png",
+    "variante": "32 · B · Sube y aplaude arriba",
+    "procedencia": "The Brain Doctor · ilustración original 32"
+  },
+  "the-brain-doctor-33": {
+    "archivo": "the-brain-doctor/the-brain-doctor-33.png",
+    "variante": "33 · Tadasana",
+    "procedencia": "The Brain Doctor · ilustración original 33"
+  },
+  "the-brain-doctor-34": {
+    "archivo": "the-brain-doctor/the-brain-doctor-34.png",
+    "variante": "34 · Estira el cuádriceps",
+    "procedencia": "The Brain Doctor · ilustración original 34"
+  },
+  "the-brain-doctor-35": {
+    "archivo": "the-brain-doctor/the-brain-doctor-35.png",
+    "variante": "35 · Bombeo lateral · Tres «Har»",
+    "procedencia": "The Brain Doctor · ilustración original 35"
+  },
+  "the-brain-doctor-36": {
+    "archivo": "the-brain-doctor/the-brain-doctor-36.png",
+    "variante": "36 · A · Palmas al suelo",
+    "procedencia": "The Brain Doctor · ilustración original 36"
+  },
+  "the-brain-doctor-37": {
+    "archivo": "the-brain-doctor/the-brain-doctor-37.png",
+    "variante": "37 · B · Palmada arriba",
+    "procedencia": "The Brain Doctor · ilustración original 37"
+  },
+  "the-brain-doctor-38": {
+    "archivo": "the-brain-doctor/the-brain-doctor-38.png",
+    "variante": "38 · C · Palmada al frente",
+    "procedencia": "The Brain Doctor · ilustración original 38"
+  },
+  "the-brain-doctor-39": {
+    "archivo": "the-brain-doctor/the-brain-doctor-39.png",
+    "variante": "39 · D · Palmada detrás de la cabeza",
+    "procedencia": "The Brain Doctor · ilustración original 39"
+  },
+  "the-brain-doctor-40": {
+    "archivo": "the-brain-doctor/the-brain-doctor-40.png",
+    "variante": "40 · Guru Gaitri · Bombeos",
+    "procedencia": "The Brain Doctor · ilustración original 40"
+  },
+  "the-brain-doctor-41": {
+    "archivo": "the-brain-doctor/the-brain-doctor-41.png",
+    "variante": "41 · Repite Har Har Har Hari",
+    "procedencia": "The Brain Doctor · ilustración original 41"
+  },
+  "the-brain-doctor-42": {
+    "archivo": "the-brain-doctor/the-brain-doctor-42.png",
+    "variante": "42 · Escucha · Gyan mudra",
+    "procedencia": "The Brain Doctor · ilustración original 42"
+  },
+  "the-brain-doctor-43": {
+    "archivo": "the-brain-doctor/the-brain-doctor-43.png",
+    "variante": "43 · Canto y balanceo libre",
+    "procedencia": "The Brain Doctor · ilustración original 43"
+  },
+  "the-brain-doctor-44": {
+    "archivo": "the-brain-doctor/the-brain-doctor-44.png",
+    "variante": "44 · Silencio · Postura fácil",
+    "procedencia": "The Brain Doctor · ilustración original 44"
+  },
+  "the-brain-doctor-45": {
+    "archivo": "the-brain-doctor/the-brain-doctor-45.png",
+    "variante": "45 · Savasana final",
+    "procedencia": "The Brain Doctor · ilustración original 45"
+  },
+  "the-brain-doctor-46": {
+    "archivo": "the-brain-doctor/the-brain-doctor-46.png",
+    "variante": "46 · Torsión suave boca arriba",
+    "procedencia": "The Brain Doctor · ilustración original 46"
+  },
+  "the-brain-doctor-47": {
+    "archivo": "the-brain-doctor/the-brain-doctor-47.png",
+    "variante": "47 · Rodar para sentarse",
+    "procedencia": "The Brain Doctor · ilustración original 47"
+  },
+  "the-brain-doctor-48": {
+    "archivo": "the-brain-doctor/the-brain-doctor-48.png",
+    "variante": "48 · Palmas al pecho y canto",
+    "procedencia": "The Brain Doctor · ilustración original 48"
+  },
+  "sitali-fuego-abdominal-supino": {
+    "archivo": "sitali-fuego-abdominal-supino.png",
+    "variante": "Boca arriba, piernas largas algo más abiertas que las caderas, manos entrelazadas sobre el abdomen bajo y lengua en U durante el fuego oral, con detalle de la lengua",
+    "procedencia": "Ilustración editorial generada para la revisión de Relajar la espalda baja"
+  },
+  "sitali-fuego-abdominal-sentado": {
+    "archivo": "sitali-fuego-abdominal-sentado.png",
+    "variante": "Sentada con el tronco erguido, piernas largas algo más abiertas que las caderas, manos entrelazadas sobre el abdomen bajo y lengua en U durante el fuego oral",
+    "procedencia": "Ilustración editorial generada para la revisión de Relajar la espalda baja"
+  }
+}

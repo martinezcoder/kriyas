@@ -1,0 +1,4110 @@
+[
+  {
+    "grupo": "Guía de práctica",
+    "titulo": "Antes de comenzar",
+    "subtitulo": "Preparación, respiración y cierre raíz",
+    "laminas": [],
+    "practica": [
+      [
+        "Apoyos y ritmo",
+        "Prepara una esterilla, una manta para sentarte o cubrirte y una cinta para las flexiones. Utiliza una pared para el equilibrio sentado si te ayuda a mantener la espalda larga. Trabaja con una amplitud que te permita respirar con fluidez. Los tiempos son orientativos y puedes acortarlos cuando pierdas estabilidad o aparezca fatiga."
+      ],
+      [
+        "Respiración de fuego",
+        "Respira por la nariz con un ritmo regular, de volumen moderado y sin pausas deliberadas. La exhalación se acompaña de una recogida del abdomen; al soltarla, deja que el aire entre sin forzar. Conserva rostro, hombros y garganta suaves. Primero aprende el gesto sentada antes de combinarlo con una postura exigente. [3]"
+      ],
+      "Usa respiración lenta en embarazo, ante mareo o malestar y si una condición médica hace desaconsejable la respiración rápida. La tradición también propone sustituirla durante la menstruación, especialmente con flujo intenso. Si hay dolor o una lesión, adapta las posturas con orientación profesional. [3,8]",
+      [
+        "Mulbandh",
+        "El cierre raíz combina una contracción suave de la zona perineal y una recogida del bajo abdomen. En la tradición dirige la atención desde la base hacia arriba. Practícalo si lo conoces y puedes soltarlo con claridad. En las pausas y al terminar, relaja la contracción. [4]"
+      ],
+      "En la mesa invertida se mantiene suave mientras la respiración continúa. Al finalizar los demás ejercicios se propone una inhalación y un cierre breve antes de exhalar y descansar. Mantén una presión suave y evita prolongar la retención."
+    ],
+    "anatomia": [],
+    "mapas": [],
+    "notas": [
+      [
+        "Cómo leer los mapas musculares",
+        "El rojo indica los motores de la fase, el naranja sus sinergistas, el azul la estabilización y el verde la elongación. El contorno discontinuo sitúa músculos profundos u ocultos. En algunas figuras se señala solo un lado para que puedan distinguirse los músculos."
+      ],
+      "Los colores describen la función probable en la posición representada. En un movimiento, un músculo puede cambiar de función o alargarse mientras frena el gesto. Las notas de electromiografía (EMG) identifican qué variante y fase se midieron. Para las demás fases, las funciones se deducen de la anatomía, la gravedad y los apoyos."
+    ]
+  },
+  {
+    "grupo": "Apertura",
+    "titulo": "Postura fácil y oración",
+    "subtitulo": "Ilustraciones 01–02 · ≈ 3 min + ≈ 2 min 40 s",
+    "laminas": [
+      1,
+      2
+    ],
+    "practica": [
+      "Siéntate sobre los isquiones. Alarga la espalda, recoge ligeramente el mentón y deja caer los hombros. Cierra los ojos y siente el peso de la pelvis. Respira profundo. Frota las manos y junta las palmas ante el pecho.",
+      "Canta tres veces Ong Namo Guru Dev Namo y tres veces Aad Guray Nameh, Jugaad Guray Nameh, Sat Guray Nameh, Siri Guru Dayvay Nameh. Inhala, aplica un cierre suave si procede, exhala y suelta las manos."
+    ],
+    "energia": "El canto abre un espacio de escucha. La sensación de contacto con el suelo orienta el arraigo.",
+    "anatomia": [
+      [
+        "Asiento",
+        "La flexión, abducción y rotación externa de cadera permiten cruzar las piernas. Sobre los isquiones, erectores y oblicuos sostienen el eje a baja intensidad. Eleva el asiento si notas que la pelvis cae hacia atrás."
+      ],
+      [
+        "Mudra y canto",
+        "El pectoral mayor ayuda a acercar los brazos. Pectoral y bíceps sostienen suavemente el gesto. El diafragma y los intercostales externos participan al inspirar. Al cantar, la salida de aire se dosifica sin fijar el abdomen. [5–7,10]"
+      ]
+    ],
+    "mapas": [
+      {
+        "pie": "Las piernas descansan sobre el suelo o sobre apoyos. El rojo identifica la inspiración en 01.",
+        "alto": 245,
+        "paneles": [
+          {
+            "pose": "sukhasana-base",
+            "fase": "01 · Postura fácil",
+            "musculos": [
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "estabilizador",
+                "marca": [
+                  35,
+                  47
+                ],
+                "trazos": [
+                  [
+                    45,
+                    64,
+                    45,
+                    38,
+                    5
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Oblicuos abdominales",
+                "funcion": "estabilizador",
+                "marca": [
+                  65,
+                  62
+                ],
+                "trazos": [
+                  [
+                    54,
+                    53,
+                    51,
+                    69,
+                    7
+                  ]
+                ]
+              },
+              {
+                "musculo": "Diafragma costal",
+                "funcion": "motor",
+                "marca": [
+                  62,
+                  47
+                ],
+                "trazos": [
+                  [
+                    46,
+                    57,
+                    51,
+                    55,
+                    4
+                  ],
+                  [
+                    51,
+                    55,
+                    56,
+                    57,
+                    4
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          },
+          {
+            "pose": "oracion-sentada",
+            "fase": "02 · Palmas al pecho",
+            "musculos": [
+              {
+                "musculo": "Pectoral mayor",
+                "funcion": "estabilizador",
+                "marca": [
+                  65,
+                  39
+                ],
+                "trazos": [
+                  [
+                    51,
+                    43,
+                    59,
+                    39,
+                    7
+                  ]
+                ]
+              },
+              {
+                "musculo": "Bíceps braquial",
+                "funcion": "estabilizador",
+                "marca": [
+                  67,
+                  54
+                ],
+                "trazos": [
+                  [
+                    61,
+                    47,
+                    63,
+                    58,
+                    5
+                  ]
+                ]
+              },
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "estabilizador",
+                "marca": [
+                  35,
+                  62
+                ],
+                "trazos": [
+                  [
+                    48,
+                    57,
+                    48,
+                    72,
+                    5
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notas": [
+      [
+        "En clase",
+        "«Deja que el asiento te sostenga y junta las palmas con suavidad»."
+      ]
+    ]
+  },
+  {
+    "grupo": "Calentamiento 01",
+    "titulo": "Pinza dinámica",
+    "subtitulo": "Ilustraciones 03–04 · ≈ 1 min 40 s compartidos",
+    "laminas": [
+      3,
+      4
+    ],
+    "practica": [
+      "Estira ambas piernas hacia delante y separa suavemente los glúteos para apoyar los isquiones. Sujeta los dedos gordos o una cinta alrededor de los pies. Inhala y alarga el tronco; exhala e inclínate desde las caderas. Vuelve a crecer con la siguiente inhalación.",
+      "Flexiona un poco las rodillas si tiran las piernas o se redondea mucho la zona lumbar. Mantén un ritmo sin rebotes. Puedes repetir mentalmente Sat al inhalar y Nam al exhalar. Termina arriba, respira y descansa."
+    ],
+    "energia": "La coordinación entre alargar y recogerse reúne la atención en un solo ciclo.",
+    "anatomia": [
+      [
+        "A · Crecer y volver",
+        "Erectores espinales se acortan si el tronco se extiende. Glúteo mayor, isquiotibiales y porción posterior del aductor mayor ayudan a devolver la pelvis a la vertical. El cuádriceps mantiene las rodillas extendidas."
+      ],
+      [
+        "B · Inclinarse",
+        "La gravedad asiste la flexión de cadera. Glúteo mayor e isquiotibiales se alargan y pueden frenar el descenso. Con rodilla extendida y tobillo en dorsiflexión, también aumenta la tensión del gastrocnemio. Abdominales y oblicuos regulan el tronco durante la exhalación. [5,6,10]"
+      ]
+    ],
+    "mapas": [
+      {
+        "pie": "La cinta facilita el alcance sin tirar del cuello ni forzar la flexión lumbar.",
+        "alto": 218,
+        "paneles": [
+          {
+            "pose": "pinza-dinamica-cinta-erguida",
+            "fase": "03 · A / Crecer",
+            "musculos": [
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "motor",
+                "marca": [
+                  8,
+                  54
+                ],
+                "trazos": [
+                  [
+                    19,
+                    75,
+                    18,
+                    42,
+                    7
+                  ]
+                ]
+              },
+              {
+                "musculo": "Glúteo mayor",
+                "funcion": "sinergista",
+                "marca": [
+                  13,
+                  98
+                ],
+                "trazos": [
+                  [
+                    16,
+                    78,
+                    27,
+                    83,
+                    10
+                  ]
+                ]
+              },
+              {
+                "musculo": "Cuádriceps",
+                "funcion": "estabilizador",
+                "marca": [
+                  56,
+                  72
+                ],
+                "trazos": [
+                  [
+                    36,
+                    80,
+                    61,
+                    83,
+                    8
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "pose": "pinza-dinamica-inclinada",
+            "fase": "04 · B / Inclinarse",
+            "musculos": [
+              {
+                "musculo": "Glúteo mayor",
+                "funcion": "elongación",
+                "marca": [
+                  8,
+                  75
+                ],
+                "trazos": [
+                  [
+                    16,
+                    67,
+                    22,
+                    82,
+                    12
+                  ]
+                ]
+              },
+              {
+                "musculo": "Isquiotibiales",
+                "funcion": "elongación",
+                "marca": [
+                  37,
+                  96
+                ],
+                "trazos": [
+                  [
+                    24,
+                    86,
+                    52,
+                    87,
+                    9
+                  ]
+                ]
+              },
+              {
+                "musculo": "Gastrocnemio",
+                "funcion": "elongación",
+                "marca": [
+                  67,
+                  96
+                ],
+                "trazos": [
+                  [
+                    57,
+                    86,
+                    70,
+                    88,
+                    7
+                  ]
+                ]
+              },
+              {
+                "musculo": "Oblicuos abdominales",
+                "funcion": "estabilizador",
+                "marca": [
+                  31,
+                  59
+                ],
+                "trazos": [
+                  [
+                    26,
+                    48,
+                    23,
+                    64,
+                    7
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notas": [
+      [
+        "En clase",
+        "«Crece al inhalar. Al soltar el aire, gira sobre los isquiones»."
+      ]
+    ]
+  },
+  {
+    "grupo": "Calentamiento 02",
+    "titulo": "Piernas abiertas · de lado a lado",
+    "subtitulo": "Ilustraciones 05–07 · ≈ 1 min 15 s compartidos",
+    "laminas": [
+      5,
+      6,
+      7
+    ],
+    "practica": [
+      "Abre las piernas hasta una separación cómoda y apoya una mano en cada una. Eleva el asiento con una manta firme si la pelvis cae hacia atrás. Inhala en el centro y alarga la columna. Exhala al inclinarte hacia un lado, inhala al centro y exhala hacia el otro. Las manos siguen en sus respectivas piernas. Los dos lados forman un ciclo."
+    ],
+    "energia": "La alternancia explora el equilibrio entre ambos lados sin imponerles la misma amplitud.",
+    "anatomia": [
+      [
+        "Inclinación y regreso",
+        "La inclinación lateral acerca costillas y pelvis en el lado de destino. Sus oblicuos y cuadrado lumbar pueden iniciar el gesto. Los del lado opuesto se alargan y pueden frenar la caída; al volver, contribuyen a elevar el tronco."
+      ],
+      [
+        "Base y respiración",
+        "Los aductores se alargan con la abducción. Mantén ambos isquiones pesados y evita girar el pecho. Exhala al inclinarte e inhala dejando que se expandan las costillas. [5,6,10]"
+      ]
+    ],
+    "mapas": [
+      {
+        "pie": "A. Los apoyos de las manos limitan cuánto peso recibe el tronco.",
+        "alto": 120,
+        "paneles": [
+          {
+            "pose": "piernas-abiertas-manos-piernas",
+            "fase": "05 · A / Centro",
+            "musculos": [
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "estabilizador",
+                "marca": [
+                  59,
+                  55
+                ],
+                "trazos": [
+                  [
+                    50,
+                    66,
+                    50,
+                    37,
+                    5
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Aductores",
+                "funcion": "elongación",
+                "marca": [
+                  29,
+                  93
+                ],
+                "trazos": [
+                  [
+                    43,
+                    76,
+                    23,
+                    82,
+                    8
+                  ],
+                  [
+                    57,
+                    76,
+                    77,
+                    82,
+                    8
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pie": "B y C. Izquierda y derecha corresponden al lado de quien practica.",
+        "alto": 131,
+        "paneles": [
+          {
+            "pose": "piernas-abiertas-inclinacion-izquierda",
+            "fase": "06 · B / Izquierda",
+            "musculos": [
+              {
+                "musculo": "Oblicuos izquierdos",
+                "funcion": "motor",
+                "marca": [
+                  62,
+                  65
+                ],
+                "trazos": [
+                  [
+                    56,
+                    48,
+                    51,
+                    64,
+                    8
+                  ]
+                ]
+              },
+              {
+                "musculo": "Cuadrado lumbar izq.",
+                "funcion": "sinergista",
+                "marca": [
+                  67,
+                  56
+                ],
+                "trazos": [
+                  [
+                    54,
+                    53,
+                    49,
+                    66,
+                    6
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Oblicuos derechos",
+                "funcion": "elongación",
+                "marca": [
+                  33,
+                  56
+                ],
+                "trazos": [
+                  [
+                    46,
+                    46,
+                    43,
+                    63,
+                    7
+                  ]
+                ]
+              },
+              {
+                "musculo": "Aductores",
+                "funcion": "elongación",
+                "marca": [
+                  69,
+                  92
+                ],
+                "trazos": [
+                  [
+                    56,
+                    75,
+                    78,
+                    82,
+                    7
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          },
+          {
+            "pose": "piernas-abiertas-inclinacion-derecha",
+            "fase": "07 · C / Derecha",
+            "musculos": [
+              {
+                "musculo": "Oblicuos derechos",
+                "funcion": "motor",
+                "marca": [
+                  40,
+                  65
+                ],
+                "trazos": [
+                  [
+                    43,
+                    47,
+                    50,
+                    63,
+                    8
+                  ]
+                ]
+              },
+              {
+                "musculo": "Cuadrado lumbar der.",
+                "funcion": "sinergista",
+                "marca": [
+                  32,
+                  56
+                ],
+                "trazos": [
+                  [
+                    45,
+                    53,
+                    52,
+                    65,
+                    6
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Oblicuos izquierdos",
+                "funcion": "elongación",
+                "marca": [
+                  68,
+                  55
+                ],
+                "trazos": [
+                  [
+                    51,
+                    46,
+                    55,
+                    63,
+                    7
+                  ]
+                ]
+              },
+              {
+                "musculo": "Aductores",
+                "funcion": "elongación",
+                "marca": [
+                  33,
+                  93
+                ],
+                "trazos": [
+                  [
+                    45,
+                    74,
+                    24,
+                    80,
+                    7
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notas": [
+      [
+        "En clase",
+        "«Una mano en cada pierna. Inclina las costillas sin llevarte el asiento»."
+      ]
+    ]
+  },
+  {
+    "grupo": "Calentamiento 03",
+    "titulo": "Piernas abiertas · flexión al centro",
+    "subtitulo": "Ilustraciones 05 y 08 · ≈ 1 min 15 s",
+    "laminas": [
+      5,
+      8
+    ],
+    "practica": [
+      "Desde el centro erguido, inhala y crece. Exhala lentamente al llevar el tronco hacia el espacio entre las piernas, manteniendo una mano sobre cada pierna y los brazos abiertos. Las manos siguen apoyadas mientras bajas y al volver con la inhalación. Alarga ambas fases de la respiración. Termina erguida y observa las sensaciones."
+    ],
+    "energia": "La exhalación prolongada acompaña la flexión mientras la atención permanece en la base.",
+    "anatomia": [
+      [
+        "Descenso",
+        "La gravedad asiste la flexión de cadera sobre piernas en abducción. Isquiotibiales y aductores se alargan. La porción posterior del aductor mayor y los isquiotibiales pueden frenar el movimiento."
+      ],
+      [
+        "Regreso",
+        "Glúteo mayor, isquiotibiales y aductor mayor colaboran en la extensión de cadera. Erectores y pared abdominal gradúan la posición vertebral. Si predomina el redondeo lumbar, eleva el asiento o reduce la amplitud. [5,6,10]"
+      ]
+    ],
+    "mapas": [
+      {
+        "pie": "La flexión de cadera y la separación de las piernas combinan tensión posterior y medial.",
+        "alto": 240,
+        "paneles": [
+          {
+            "pose": "piernas-abiertas-manos-piernas",
+            "fase": "05 · A / Centro",
+            "musculos": [
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "estabilizador",
+                "marca": [
+                  59,
+                  55
+                ],
+                "trazos": [
+                  [
+                    50,
+                    66,
+                    50,
+                    37,
+                    5
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Aductores",
+                "funcion": "elongación",
+                "marca": [
+                  29,
+                  93
+                ],
+                "trazos": [
+                  [
+                    43,
+                    76,
+                    23,
+                    82,
+                    8
+                  ],
+                  [
+                    57,
+                    76,
+                    77,
+                    82,
+                    8
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          },
+          {
+            "pose": "piernas-abiertas-inclinacion-centro",
+            "fase": "08 · Flexión al centro",
+            "musculos": [
+              {
+                "musculo": "Aductores",
+                "funcion": "elongación",
+                "marca": [
+                  28,
+                  79
+                ],
+                "trazos": [
+                  [
+                    44,
+                    67,
+                    28,
+                    69,
+                    8
+                  ],
+                  [
+                    56,
+                    67,
+                    74,
+                    69,
+                    8
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Isquiotibiales",
+                "funcion": "elongación",
+                "marca": [
+                  76,
+                  82
+                ],
+                "trazos": [
+                  [
+                    60,
+                    72,
+                    80,
+                    76,
+                    7
+                  ],
+                  [
+                    39,
+                    72,
+                    20,
+                    76,
+                    7
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "estabilizador",
+                "marca": [
+                  62,
+                  31
+                ],
+                "trazos": [
+                  [
+                    49,
+                    47,
+                    48,
+                    37,
+                    5
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notas": [
+      [
+        "En clase",
+        "«Exhala largo y lleva el pecho hacia el espacio entre las piernas»."
+      ]
+    ]
+  },
+  {
+    "grupo": "Calentamiento 04",
+    "titulo": "Gato-vaca",
+    "subtitulo": "Ilustraciones 09–10 · ≈ 1 min 30 s compartidos",
+    "laminas": [
+      9,
+      10
+    ],
+    "practica": [
+      "Coloca las palmas bajo los hombros, con los dedos orientados hacia las rodillas y la cara interna de los codos al frente. Mantén las rodillas bajo las caderas. Inhala al abrir el pecho y extender la espalda en vaca. Exhala al empujar el suelo y redondear la columna en gato. Deja que pelvis y cabeza acompañen el gesto."
+    ],
+    "energia": "Recorre la columna con la atención y percibe la continuidad entre pelvis, tronco y cabeza.",
+    "anatomia": [
+      [
+        "Vaca",
+        "La pelvis bascula hacia delante y la columna se extiende. Los erectores y multífidos contribuyen a la extensión. La gravedad también puede asistir el descenso del abdomen."
+      ],
+      [
+        "Gato",
+        "Recto y oblicuos favorecen la retroversión pélvica y la flexión vertebral. Los erectores se alargan. El serrato anterior separa las escápulas al empujar el suelo."
+      ],
+      [
+        "Apoyos",
+        "El tríceps sostiene la extensión de codo, con una contracción sobre todo isométrica. Distribuye presión en palmas y rodillas. Reduce el giro de las manos si la extensión de muñeca molesta. Reparte el gesto a lo largo de la espalda. [6,7,10]"
+      ]
+    ],
+    "mapas": [
+      {
+        "pie": "Las palmas y las rodillas sostienen el peso en las dos fases.",
+        "alto": 233,
+        "paneles": [
+          {
+            "pose": "vaca-dedos-hacia-rodillas",
+            "fase": "09 · A / Inhala en vaca",
+            "musculos": [
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "motor",
+                "marca": [
+                  48,
+                  30
+                ],
+                "trazos": [
+                  [
+                    48,
+                    40,
+                    59,
+                    40,
+                    6
+                  ],
+                  [
+                    59,
+                    40,
+                    64,
+                    31,
+                    5
+                  ]
+                ]
+              },
+              {
+                "musculo": "Multífidos",
+                "funcion": "sinergista",
+                "marca": [
+                  42,
+                  28
+                ],
+                "trazos": [
+                  [
+                    45,
+                    41,
+                    55,
+                    44,
+                    4
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Tríceps braquial",
+                "funcion": "estabilizador",
+                "marca": [
+                  79,
+                  56
+                ],
+                "trazos": [
+                  [
+                    65,
+                    36,
+                    64,
+                    58,
+                    6
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "pose": "gato-dedos-hacia-rodillas",
+            "fase": "10 · B / Exhala en gato",
+            "musculos": [
+              {
+                "musculo": "Recto abdominal",
+                "funcion": "motor",
+                "marca": [
+                  44,
+                  44
+                ],
+                "trazos": [
+                  [
+                    58,
+                    24,
+                    53,
+                    34,
+                    6
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Oblicuos",
+                "funcion": "sinergista",
+                "marca": [
+                  42,
+                  28
+                ],
+                "trazos": [
+                  [
+                    55,
+                    18,
+                    50,
+                    32,
+                    8
+                  ]
+                ]
+              },
+              {
+                "musculo": "Serrato anterior",
+                "funcion": "estabilizador",
+                "marca": [
+                  70,
+                  13
+                ],
+                "trazos": [
+                  [
+                    61,
+                    14,
+                    61,
+                    28,
+                    5
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "elongación",
+                "marca": [
+                  62,
+                  5
+                ],
+                "trazos": [
+                  [
+                    49,
+                    19,
+                    55,
+                    9,
+                    5
+                  ],
+                  [
+                    55,
+                    9,
+                    63,
+                    7,
+                    5
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notas": [
+      [
+        "En clase",
+        "«Inhala y abre el pecho. Exhala, empuja y deja que la pelvis ruede»."
+      ]
+    ]
+  },
+  {
+    "grupo": "Calentamiento 05",
+    "titulo": "Apertura y flexión de rodillas",
+    "subtitulo": "Ilustraciones 11–12 · ≈ 1 min 15 s compartidos",
+    "laminas": [
+      11,
+      12
+    ],
+    "practica": [
+      "Siéntate sobre los talones con las rodillas separadas. Entrelaza los dedos detrás de la espalda en candado de Venus. Inhala, eleva el pecho y lleva los hombros atrás con una extensión pequeña. Exhala e inclínate entre los muslos. Acerca la frente a un apoyo y eleva las manos unidas hasta donde los hombros lo permitan. Vuelve al inhalar. Usa una cinta o reduce el recorrido si unir las manos tensa el cuello."
+    ],
+    "energia": "La apertura y el recogimiento se enlazan con atención al cambio de la respiración.",
+    "anatomia": [
+      [
+        "A · Abrir",
+        "Deltoides posterior y dorsal ancho extienden el húmero. El trapecio medio y los romboides regulan la retracción escapular. Erectores torácicos acompañan la apertura del pecho."
+      ],
+      [
+        "B · Plegarse",
+        "La gravedad facilita la flexión de caderas. Los extensores de cadera y tronco pueden frenar la bajada y ayudan a regresar. Cuando suben las manos, el deltoides posterior sostiene el brazo en extensión y las fibras anteriores del deltoides y el pectoral mayor se alargan. [5,7,10]"
+      ]
+    ],
+    "mapas": [
+      {
+        "pie": "La posición del candado cambia con el tronco. Los hombros regulan la amplitud del brazo.",
+        "alto": 236,
+        "paneles": [
+          {
+            "pose": "talones-candado-apertura",
+            "fase": "11 · A / Abrir el pecho",
+            "musculos": [
+              {
+                "musculo": "Deltoides posterior",
+                "funcion": "motor",
+                "marca": [
+                  22,
+                  36
+                ],
+                "trazos": [
+                  [
+                    38,
+                    33,
+                    30,
+                    44,
+                    7
+                  ]
+                ]
+              },
+              {
+                "musculo": "Dorsal ancho",
+                "funcion": "sinergista",
+                "marca": [
+                  25,
+                  55
+                ],
+                "trazos": [
+                  [
+                    37,
+                    46,
+                    38,
+                    61,
+                    8
+                  ]
+                ]
+              },
+              {
+                "musculo": "Trapecio medio",
+                "funcion": "estabilizador",
+                "marca": [
+                  30,
+                  22
+                ],
+                "trazos": [
+                  [
+                    40,
+                    35,
+                    42,
+                    45,
+                    6
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Pectoral mayor",
+                "funcion": "elongación",
+                "marca": [
+                  64,
+                  35
+                ],
+                "trazos": [
+                  [
+                    54,
+                    35,
+                    57,
+                    45,
+                    7
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "pose": "talones-candado-flexion",
+            "fase": "12 · B / Flexión y candado",
+            "musculos": [
+              {
+                "musculo": "Deltoides posterior",
+                "funcion": "motor",
+                "marca": [
+                  60,
+                  47
+                ],
+                "trazos": [
+                  [
+                    53,
+                    60,
+                    53,
+                    49,
+                    7
+                  ]
+                ]
+              },
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "estabilizador",
+                "marca": [
+                  36,
+                  47
+                ],
+                "trazos": [
+                  [
+                    24,
+                    58,
+                    43,
+                    56,
+                    8
+                  ]
+                ]
+              },
+              {
+                "musculo": "Deltoides anterior",
+                "funcion": "elongación",
+                "marca": [
+                  63,
+                  72
+                ],
+                "trazos": [
+                  [
+                    54,
+                    66,
+                    56,
+                    72,
+                    7
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notas": [
+      [
+        "En clase",
+        "«Abre el pecho al inhalar y deja que los hombros decidan hasta dónde suben las manos»."
+      ]
+    ]
+  },
+  {
+    "grupo": "Calentamiento 06",
+    "titulo": "Pistón y reposo breve",
+    "subtitulo": "Ilustraciones 13–15 · ≈ 1 min de pistón + ≈ 40 s de reposo",
+    "laminas": [
+      13,
+      14,
+      15
+    ],
+    "practica": [
+      "Reclínate sobre los antebrazos con el pecho abierto. Inhala al acercar la rodilla izquierda al tronco y mantener la otra pierna larga sin apoyarla. Exhala al recoger la derecha y extender la izquierda. Alterna de forma continua. Al terminar, estira ambas piernas, exhala, bájalas y descansa boca arriba con las palmas hacia el techo."
+    ],
+    "energia": "Lleva la atención al punto del ombligo y después deja que el esfuerzo se disuelva en el descanso.",
+    "anatomia": [
+      [
+        "Pistón",
+        "Iliopsoas atrae el muslo; recto femoral y sartorio colaboran. Al alargar la otra pierna, el cuádriceps extiende la rodilla, mientras los flexores de cadera pueden frenar el descenso contra la gravedad. Oblicuos y transverso limitan el arqueo lumbar; serrato y cintura escapular sostienen el apoyo."
+      ],
+      [
+        "Ajuste",
+        "Eleva más la pierna larga o apoya un pie entre cambios si la zona lumbar pierde comodidad. En la pausa, cede el sostén al suelo y permite que la respiración se normalice. [5–7]"
+      ]
+    ],
+    "mapas": [
+      {
+        "pie": "Los músculos funcionan de modo alterno. El color sigue a la pierna que recoge o se alarga.",
+        "alto": 130,
+        "paneles": [
+          {
+            "pose": "piston-antebrazos-izquierda",
+            "fase": "13 · A / Recoge izquierda",
+            "musculos": [
+              {
+                "musculo": "Iliopsoas izquierdo",
+                "funcion": "motor",
+                "marca": [
+                  30,
+                  77
+                ],
+                "trazos": [
+                  [
+                    35,
+                    73,
+                    40,
+                    59,
+                    7
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Cuádriceps derecho",
+                "funcion": "sinergista",
+                "marca": [
+                  61,
+                  61
+                ],
+                "trazos": [
+                  [
+                    44,
+                    74,
+                    64,
+                    72,
+                    9
+                  ]
+                ]
+              },
+              {
+                "musculo": "Pared abdominal",
+                "funcion": "estabilizador",
+                "marca": [
+                  30,
+                  53
+                ],
+                "trazos": [
+                  [
+                    26,
+                    48,
+                    32,
+                    69,
+                    9
+                  ]
+                ]
+              },
+              {
+                "musculo": "Serrato anterior",
+                "funcion": "estabilizador",
+                "marca": [
+                  12,
+                  54
+                ],
+                "trazos": [
+                  [
+                    20,
+                    44,
+                    24,
+                    55,
+                    7
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          },
+          {
+            "pose": "piston-antebrazos-derecha",
+            "fase": "14 · B / Recoge derecha",
+            "musculos": [
+              {
+                "musculo": "Iliopsoas derecho",
+                "funcion": "motor",
+                "marca": [
+                  73,
+                  74
+                ],
+                "trazos": [
+                  [
+                    66,
+                    73,
+                    60,
+                    59,
+                    7
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Cuádriceps izquierdo",
+                "funcion": "sinergista",
+                "marca": [
+                  40,
+                  61
+                ],
+                "trazos": [
+                  [
+                    56,
+                    74,
+                    35,
+                    72,
+                    9
+                  ]
+                ]
+              },
+              {
+                "musculo": "Pared abdominal",
+                "funcion": "estabilizador",
+                "marca": [
+                  72,
+                  54
+                ],
+                "trazos": [
+                  [
+                    74,
+                    48,
+                    68,
+                    69,
+                    9
+                  ]
+                ]
+              },
+              {
+                "musculo": "Serrato anterior",
+                "funcion": "estabilizador",
+                "marca": [
+                  87,
+                  53
+                ],
+                "trazos": [
+                  [
+                    79,
+                    45,
+                    76,
+                    54,
+                    7
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pie": "15. El rojo señala la inspiración tranquila durante el reposo.",
+        "alto": 124,
+        "paneles": [
+          {
+            "pose": "savasana-palmas-arriba",
+            "fase": "Boca arriba · Respiración libre",
+            "musculos": [
+              {
+                "musculo": "Diafragma costal",
+                "funcion": "motor",
+                "marca": [
+                  16,
+                  64
+                ],
+                "trazos": [
+                  [
+                    30,
+                    42,
+                    31,
+                    55,
+                    9
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Intercostales externos",
+                "funcion": "sinergista",
+                "marca": [
+                  42,
+                  17
+                ],
+                "trazos": [
+                  [
+                    25,
+                    33,
+                    28,
+                    41,
+                    5
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notas": [
+      [
+        "En clase",
+        "«Acerca una rodilla mientras la otra pierna se alarga. Mantén el pecho abierto»."
+      ]
+    ]
+  },
+  {
+    "grupo": "Kriya 01",
+    "titulo": "Mesa invertida",
+    "subtitulo": "Ilustración 16 · ≈ 1 min 25 s",
+    "laminas": [
+      16
+    ],
+    "practica": [
+      "Siéntate con los pies paralelos al ancho de las caderas y las manos apoyadas detrás. Inhala y eleva la pelvis hasta formar una mesa con el tronco y los muslos. Reparte el peso entre palmas y pies. Deja caer la cabeza hacia atrás si te resulta cómodo y no hay problemas cervicales. Conserva la cabeza alineada si hay limitación.",
+      "Respira largo y profundo, con mulbandh suave si puedes mantenerlo sin presión. Inhala al terminar, exhala y baja despacio. Reposa sentada unos 30 segundos y mueve las muñecas antes del siguiente apoyo."
+    ],
+    "energia": "El apoyo de cuatro puntos permite experimentar estabilidad mientras la atención se eleva desde la base.",
+    "anatomia": [
+      [
+        "Entrada y salida",
+        "Glúteo mayor extiende la cadera al subir. Isquiotibiales y aductor mayor posterior colaboran, según el ángulo de rodilla. Estos extensores pueden frenar excéntricamente el descenso."
+      ],
+      [
+        "Sostén",
+        "Caderas extendidas, rodillas flexionadas, hombros en extensión y codos largos. Tríceps, deltoides posterior y serrato transmiten carga hacia las palmas. El pectoral mayor se alarga delante del hombro. Abdominales y extensores regulan la posición de las costillas y la pelvis. [5–7,10]"
+      ]
+    ],
+    "mapas": [
+      {
+        "pie": "Mapa en el punto alto. Los extensores de cadera sostienen la pelvis de forma principalmente isométrica.",
+        "alto": 250,
+        "paneles": [
+          {
+            "pose": "mesa-invertida-cabeza-atras",
+            "fase": "16 · Sostén sobre palmas y pies",
+            "musculos": [
+              {
+                "musculo": "Glúteo mayor",
+                "funcion": "motor",
+                "marca": [
+                  58,
+                  60
+                ],
+                "trazos": [
+                  [
+                    56,
+                    40,
+                    66,
+                    44,
+                    12
+                  ]
+                ]
+              },
+              {
+                "musculo": "Isquiotibiales",
+                "funcion": "sinergista",
+                "marca": [
+                  76,
+                  57
+                ],
+                "trazos": [
+                  [
+                    64,
+                    44,
+                    79,
+                    41,
+                    10
+                  ]
+                ]
+              },
+              {
+                "musculo": "Tríceps braquial",
+                "funcion": "estabilizador",
+                "marca": [
+                  33,
+                  54
+                ],
+                "trazos": [
+                  [
+                    28,
+                    34,
+                    28,
+                    54,
+                    7
+                  ]
+                ]
+              },
+              {
+                "musculo": "Serrato anterior",
+                "funcion": "estabilizador",
+                "marca": [
+                  37,
+                  21
+                ],
+                "trazos": [
+                  [
+                    32,
+                    34,
+                    40,
+                    37,
+                    6
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Pectoral mayor",
+                "funcion": "elongación",
+                "marca": [
+                  33,
+                  18
+                ],
+                "trazos": [
+                  [
+                    24,
+                    30,
+                    32,
+                    29,
+                    6
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notas": [
+      [
+        "En clase",
+        "«Empuja con pies y manos. Eleva la pelvis hasta donde puedas respirar con calma»."
+      ]
+    ]
+  },
+  {
+    "grupo": "Kriya 02",
+    "titulo": "Rueda o puente sobre hombros",
+    "subtitulo": "Ilustraciones 17–18 · ≈ 1 min 20 s · Elige una variante",
+    "laminas": [
+      17,
+      18
+    ],
+    "practica": [
+      [
+        "Rueda",
+        "Túmbate, flexiona las rodillas y apoya los pies cerca de la pelvis. Coloca las palmas junto a las orejas, dedos hacia los hombros. Eleva el cuerpo progresivamente sobre palmas y pies. Conserva la cabeza libre de carga. Utiliza respiración de fuego solo si ya dominas la postura y la técnica. Baja con control."
+      ],
+      [
+        "Puente",
+        "Entrelaza las manos bajo el cuerpo con los brazos largos. Mantén pies, hombros y cabeza apoyados. Eleva pelvis y pecho hasta un arco cómodo. Mantén el cuello quieto y libre de presión. Baja con control y descansa boca arriba ≈ 1 min antes de girar."
+      ]
+    ],
+    "energia": "La apertura anterior se acompaña de una atención continua al sostén y al flujo respiratorio.",
+    "anatomia": [
+      [
+        "Rueda",
+        "Glúteo mayor, tríceps y cuádriceps impulsan la subida al extender caderas, codos y rodillas hacia sus ángulos de sostén. Erectores espinales extienden la columna; serrato y trapecio colaboran en la rotación superior de las escápulas. El dorsal ancho se alarga con brazos elevados."
+      ],
+      [
+        "Puente",
+        "Glúteo mayor e isquiotibiales elevan la pelvis. Los erectores colaboran con el arco. El recto femoral gana longitud al combinar extensión de cadera y flexión de rodilla. En ambas variantes, los extensores sostienen el peso arriba y dosifican la bajada. [5,7,10]"
+      ]
+    ],
+    "mapas": [
+      {
+        "pie": "La rueda sostiene el peso entre manos y pies. El puente utiliza hombros y pies como apoyos principales.",
+        "alto": 185,
+        "paneles": [
+          {
+            "pose": "rueda-manos-pies",
+            "fase": "17 · Rueda",
+            "musculos": [
+              {
+                "musculo": "Glúteo mayor",
+                "funcion": "motor",
+                "marca": [
+                  55,
+                  40
+                ],
+                "trazos": [
+                  [
+                    52,
+                    22,
+                    62,
+                    30,
+                    11
+                  ]
+                ]
+              },
+              {
+                "musculo": "Tríceps braquial",
+                "funcion": "motor",
+                "marca": [
+                  11,
+                  45
+                ],
+                "trazos": [
+                  [
+                    21,
+                    34,
+                    15,
+                    54,
+                    7
+                  ]
+                ]
+              },
+              {
+                "musculo": "Cuádriceps",
+                "funcion": "motor",
+                "marca": [
+                  83,
+                  32
+                ],
+                "trazos": [
+                  [
+                    63,
+                    19,
+                    80,
+                    40,
+                    9
+                  ]
+                ]
+              },
+              {
+                "musculo": "Serrato anterior",
+                "funcion": "estabilizador",
+                "marca": [
+                  40,
+                  35
+                ],
+                "trazos": [
+                  [
+                    27,
+                    28,
+                    33,
+                    24,
+                    6
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Dorsal ancho",
+                "funcion": "elongación",
+                "marca": [
+                  26,
+                  13
+                ],
+                "trazos": [
+                  [
+                    27,
+                    31,
+                    42,
+                    21,
+                    8
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "pose": "puente-hombros-arco-candado",
+            "fase": "18 · Puente sobre hombros",
+            "musculos": [
+              {
+                "musculo": "Glúteo mayor",
+                "funcion": "motor",
+                "marca": [
+                  62,
+                  60
+                ],
+                "trazos": [
+                  [
+                    58,
+                    41,
+                    66,
+                    42,
+                    13
+                  ]
+                ]
+              },
+              {
+                "musculo": "Isquiotibiales",
+                "funcion": "sinergista",
+                "marca": [
+                  76,
+                  49
+                ],
+                "trazos": [
+                  [
+                    67,
+                    38,
+                    79,
+                    27,
+                    9
+                  ]
+                ]
+              },
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "sinergista",
+                "marca": [
+                  42,
+                  61
+                ],
+                "trazos": [
+                  [
+                    33,
+                    71,
+                    41,
+                    59,
+                    6
+                  ],
+                  [
+                    41,
+                    59,
+                    55,
+                    45,
+                    6
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Recto femoral",
+                "funcion": "elongación",
+                "marca": [
+                  75,
+                  10
+                ],
+                "trazos": [
+                  [
+                    63,
+                    25,
+                    81,
+                    20,
+                    8
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notas": [
+      [
+        "EMG relacionada",
+        "Kim y Park midieron ambos glúteos mayores, semitendinosos y oblicuos interno y externo durante puentes sostenidos con distintos ángulos de una rodilla. Las funciones del puente alto con candado y de la rueda se interpretan aquí por biomecánica. [14]"
+      ],
+      [
+        "En clase",
+        "«Empuja el suelo y eleva el pecho manteniendo el cuello tranquilo»."
+      ]
+    ]
+  },
+  {
+    "grupo": "Kriya 03",
+    "titulo": "Langosta adaptada y reposo",
+    "subtitulo": "Ilustraciones 19–20 · ≈ 1 min de langosta + ≈ 45 s de reposo",
+    "laminas": [
+      19,
+      20
+    ],
+    "practica": [
+      "Túmbate boca abajo y entrelaza las manos detrás de la espalda. Apoya la frente con espacio para respirar. Inhala y eleva ligeramente las piernas juntas y los brazos, con codos y rodillas largos. Mantén el pecho apoyado. Usa respiración de fuego o lenta. Al terminar, inhala, exhala y baja brazos y piernas. Descansa con una mejilla apoyada."
+    ],
+    "energia": "Dirige la atención a la continuidad entre la base, la espalda y la respiración.",
+    "anatomia": [
+      [
+        "Elevación",
+        "Glúteo mayor e isquiotibiales extienden caderas contra gravedad. Deltoides posterior y dorsal ancho colaboran para elevar el candado en extensión de hombro. Erectores espinales ayudan a sostener el tronco; la pelvis descansa sobre el suelo. El pectoral mayor se alarga con la apertura de hombros."
+      ],
+      [
+        "Sostén y salida",
+        "El sostén es predominantemente isométrico. Los mismos extensores pueden frenar la bajada. Reduce la altura o deja las piernas apoyadas si predomina la presión lumbar. En el reposo, el diafragma sigue participando y el suelo asume el sostén. [5–7,10]"
+      ]
+    ],
+    "mapas": [
+      {
+        "pie": "En la variante activa se apoyan frente, pecho y pelvis. En la pausa se descarga todo el cuerpo.",
+        "alto": 205,
+        "paneles": [
+          {
+            "pose": "langosta-frente-apoyada-candado",
+            "fase": "19 · Frente apoyada",
+            "musculos": [
+              {
+                "musculo": "Glúteo mayor",
+                "funcion": "motor",
+                "marca": [
+                  57,
+                  37
+                ],
+                "trazos": [
+                  [
+                    50,
+                    54,
+                    58,
+                    59,
+                    12
+                  ]
+                ]
+              },
+              {
+                "musculo": "Isquiotibiales",
+                "funcion": "sinergista",
+                "marca": [
+                  70,
+                  45
+                ],
+                "trazos": [
+                  [
+                    58,
+                    64,
+                    76,
+                    53,
+                    9
+                  ]
+                ]
+              },
+              {
+                "musculo": "Deltoides posterior",
+                "funcion": "motor",
+                "marca": [
+                  29,
+                  35
+                ],
+                "trazos": [
+                  [
+                    35,
+                    50,
+                    40,
+                    42,
+                    9
+                  ]
+                ]
+              },
+              {
+                "musculo": "Dorsal ancho",
+                "funcion": "sinergista",
+                "marca": [
+                  35,
+                  79
+                ],
+                "trazos": [
+                  [
+                    35,
+                    56,
+                    45,
+                    62,
+                    10
+                  ]
+                ]
+              },
+              {
+                "musculo": "Pectoral mayor",
+                "funcion": "elongación",
+                "marca": [
+                  19,
+                  74
+                ],
+                "trazos": [
+                  [
+                    27,
+                    68,
+                    33,
+                    55,
+                    8
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          },
+          {
+            "pose": "reposo-prono-mejilla",
+            "fase": "20 · Reposo con mejilla apoyada",
+            "musculos": [
+              {
+                "musculo": "Diafragma costal",
+                "funcion": "motor",
+                "marca": [
+                  68,
+                  83
+                ],
+                "trazos": [
+                  [
+                    58,
+                    48,
+                    63,
+                    61,
+                    7
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Intercostales externos",
+                "funcion": "sinergista",
+                "marca": [
+                  76,
+                  36
+                ],
+                "trazos": [
+                  [
+                    66,
+                    48,
+                    71,
+                    57,
+                    7
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notas": [
+      [
+        "EMG relacionada",
+        "Sakamoto et al. registraron glúteo mayor, semitendinoso y erectores al iniciar extensiones de cadera boca abajo, incluida una con rodilla extendida. La elevación conjunta de las piernas y el candado de brazos corresponden a esta variante. [16]"
+      ],
+      [
+        "En clase",
+        "«Alarga piernas y brazos lejos del cuerpo. Eleva solo un poco y mantén la frente apoyada»."
+      ]
+    ]
+  },
+  {
+    "grupo": "Serie 04A · Surya Namaskar",
+    "titulo": "Saludo al sol · de pie y zancada",
+    "subtitulo": "Ilustración 21 · Una vuelta completa con la ficha siguiente",
+    "laminas": [
+      21
+    ],
+    "practica": [
+      [
+        "Pasos 1–4",
+        "De pie, palmas al pecho y exhala. Eleva los brazos con una extensión suave al inhalar. Flexiona el tronco hacia delante al exhalar. Lleva la pierna derecha atrás a la zancada al inhalar."
+      ],
+      [
+        "Pasos 9–12",
+        "Desde el perro, inhala al llevar el pie derecho entre las manos. Exhala al juntar los pies en flexión. Inhala al subir con los brazos arriba. Exhala al regresar a Tadasana. Repite los 12 pasos con la otra pierna de inicio. [11]"
+      ]
+    ],
+    "energia": "Enlaza cada transición con la respiración y regresa al eje al completar la vuelta.",
+    "anatomia": [
+      [
+        "Del eje a la flexión",
+        "Deltoides anterior eleva los brazos, con giro superior de las escápulas asistido por serrato y trapecio. En la flexión, la gravedad ayuda a bajar. Isquiotibiales y glúteo mayor ganan longitud y ayudan a frenar; al subir asisten a los erectores."
+      ],
+      [
+        "Zancada",
+        "Glúteo mayor y cuádriceps de la pierna adelantada regulan cadera y rodilla. La extensión de la cadera posterior alarga el iliopsoas. Apoya las manos alrededor del pie adelantado. [5,7,10]"
+      ]
+    ],
+    "mapas": [
+      {
+        "pie": "Tadasana da la referencia de pie. El ciclo comienza y termina con las palmas al pecho.",
+        "alto": 112,
+        "paneles": [
+          {
+            "pose": "tadasana-brazos-relajados",
+            "fase": "21 · Tadasana",
+            "musculos": [
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "estabilizador",
+                "marca": [
+                  59,
+                  40
+                ],
+                "trazos": [
+                  [
+                    49,
+                    31,
+                    49,
+                    44,
+                    6
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Sóleo",
+                "funcion": "estabilizador",
+                "marca": [
+                  61,
+                  76
+                ],
+                "trazos": [
+                  [
+                    55,
+                    74,
+                    55,
+                    88,
+                    7
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          },
+          {
+            "pose": "saludo-sol-oracion-de-pie",
+            "fase": "1 y 12 · Palmas al pecho",
+            "musculos": [
+              {
+                "musculo": "Pectoral mayor",
+                "funcion": "estabilizador",
+                "marca": [
+                  66,
+                  21
+                ],
+                "trazos": [
+                  [
+                    55,
+                    23,
+                    65,
+                    21,
+                    5
+                  ]
+                ]
+              },
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "estabilizador",
+                "marca": [
+                  62,
+                  44
+                ],
+                "trazos": [
+                  [
+                    51,
+                    33,
+                    51,
+                    43,
+                    5
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Sóleo",
+                "funcion": "estabilizador",
+                "marca": [
+                  34,
+                  79
+                ],
+                "trazos": [
+                  [
+                    44,
+                    75,
+                    44,
+                    87,
+                    6
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          },
+          {
+            "pose": "saludo-sol-brazos-arriba",
+            "fase": "2 y 11 · Eleva los brazos",
+            "musculos": [
+              {
+                "musculo": "Deltoides anterior",
+                "funcion": "motor",
+                "marca": [
+                  57,
+                  29
+                ],
+                "trazos": [
+                  [
+                    47,
+                    30,
+                    44,
+                    25,
+                    5
+                  ]
+                ]
+              },
+              {
+                "musculo": "Serrato anterior",
+                "funcion": "sinergista",
+                "marca": [
+                  60,
+                  47
+                ],
+                "trazos": [
+                  [
+                    50,
+                    37,
+                    48,
+                    44,
+                    6
+                  ]
+                ]
+              },
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "sinergista",
+                "marca": [
+                  33,
+                  41
+                ],
+                "trazos": [
+                  [
+                    46,
+                    48,
+                    43,
+                    36,
+                    6
+                  ]
+                ]
+              },
+              {
+                "musculo": "Pared abdominal",
+                "funcion": "elongación",
+                "marca": [
+                  63,
+                  39
+                ],
+                "trazos": [
+                  [
+                    54,
+                    45,
+                    56,
+                    37,
+                    7
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pie": "En la zancada se muestra una colocación; cambia el lado para completar la vuelta.",
+        "alto": 112,
+        "paneles": [
+          {
+            "pose": "saludo-sol-flexion-de-pie",
+            "fase": "3 y 10 · Flexión de pie",
+            "musculos": [
+              {
+                "musculo": "Isquiotibiales",
+                "funcion": "elongación",
+                "marca": [
+                  11,
+                  40
+                ],
+                "trazos": [
+                  [
+                    22,
+                    18,
+                    29,
+                    44,
+                    8
+                  ]
+                ]
+              },
+              {
+                "musculo": "Glúteo mayor",
+                "funcion": "elongación",
+                "marca": [
+                  11,
+                  12
+                ],
+                "trazos": [
+                  [
+                    21,
+                    13,
+                    28,
+                    8,
+                    11
+                  ]
+                ]
+              },
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "estabilizador",
+                "marca": [
+                  53,
+                  12
+                ],
+                "trazos": [
+                  [
+                    36,
+                    9,
+                    54,
+                    24,
+                    7
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "pose": "saludo-sol-zancada-baja",
+            "fase": "4 y 9 · Zancada baja",
+            "musculos": [
+              {
+                "musculo": "Glúteo mayor delantero",
+                "funcion": "estabilizador",
+                "marca": [
+                  53,
+                  55
+                ],
+                "trazos": [
+                  [
+                    45,
+                    60,
+                    48,
+                    66,
+                    9
+                  ]
+                ]
+              },
+              {
+                "musculo": "Cuádriceps delantero",
+                "funcion": "estabilizador",
+                "marca": [
+                  37,
+                  43
+                ],
+                "trazos": [
+                  [
+                    30,
+                    53,
+                    24,
+                    60,
+                    6
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Iliopsoas posterior",
+                "funcion": "elongación",
+                "marca": [
+                  63,
+                  64
+                ],
+                "trazos": [
+                  [
+                    44,
+                    54,
+                    53,
+                    72,
+                    8
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notas": [
+      [
+        "EMG relacionada",
+        "Mullerpatan et al. registraron trapecio inferior, dorsal ancho, erectores, recto abdominal, glúteo mayor, vasto lateral y gastrocnemio durante posturas sostenidas y transiciones del saludo tradicional. [12]"
+      ]
+    ],
+    "pasos_saludo": [
+      1,
+      2,
+      3,
+      4,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  {
+    "grupo": "Serie 04A · Surya Namaskar",
+    "titulo": "Saludo al sol · apoyos en el suelo",
+    "subtitulo": "Ilustración 22 · Continuación de la misma vuelta",
+    "laminas": [
+      22
+    ],
+    "practica": [
+      [
+        "Pasos 5–8",
+        "Pasa a plancha y mantén una respiración cómoda. Exhala al bajar rodillas, pecho y mentón al suelo. Inhala en cobra suave. Exhala en perro boca abajo y continúa con la zancada de regreso. [11]"
+      ]
+    ],
+    "energia": "Mantén la atención en la transición entre apoyos y en el ritmo de la respiración.",
+    "anatomia": [
+      [
+        "Plancha y ocho apoyos",
+        "Tríceps, serrato, cuádriceps y pared abdominal sostienen la plancha. En el descenso, tríceps y pectoral mayor pueden alargarse bajo carga para frenar la llegada al suelo."
+      ],
+      [
+        "Cobra y perro",
+        "En cobra, los erectores extienden el tronco mientras la pelvis sigue apoyada. El tríceps puede asistir según la carga en manos. En perro, el serrato ayuda a sostener la escápula y el tríceps mantiene el codo largo. Isquiotibiales y gastrocnemio ganan longitud al extender rodillas y acercar talones al suelo. [5–7,10]"
+      ]
+    ],
+    "mapas": [
+      {
+        "pie": "Los dos apoyos están unidos por una bajada controlada.",
+        "alto": 133,
+        "paneles": [
+          {
+            "pose": "saludo-sol-plancha-alta",
+            "fase": "5 · Plancha alta",
+            "musculos": [
+              {
+                "musculo": "Tríceps braquial",
+                "funcion": "estabilizador",
+                "marca": [
+                  12,
+                  54
+                ],
+                "trazos": [
+                  [
+                    23,
+                    29,
+                    21,
+                    44,
+                    6
+                  ]
+                ]
+              },
+              {
+                "musculo": "Serrato anterior",
+                "funcion": "estabilizador",
+                "marca": [
+                  37,
+                  25
+                ],
+                "trazos": [
+                  [
+                    27,
+                    29,
+                    33,
+                    36,
+                    8
+                  ]
+                ]
+              },
+              {
+                "musculo": "Recto y oblicuos",
+                "funcion": "estabilizador",
+                "marca": [
+                  41,
+                  69
+                ],
+                "trazos": [
+                  [
+                    33,
+                    46,
+                    45,
+                    53,
+                    8
+                  ]
+                ]
+              },
+              {
+                "musculo": "Cuádriceps",
+                "funcion": "estabilizador",
+                "marca": [
+                  61,
+                  78
+                ],
+                "trazos": [
+                  [
+                    54,
+                    55,
+                    70,
+                    62,
+                    7
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "pose": "saludo-sol-ocho-apoyos",
+            "fase": "6 · Rodillas, pecho y mentón",
+            "musculos": [
+              {
+                "musculo": "Tríceps braquial",
+                "funcion": "motor",
+                "marca": [
+                  31,
+                  38
+                ],
+                "trazos": [
+                  [
+                    33,
+                    50,
+                    42,
+                    45,
+                    8
+                  ]
+                ]
+              },
+              {
+                "musculo": "Pectoral mayor",
+                "funcion": "sinergista",
+                "marca": [
+                  27,
+                  78
+                ],
+                "trazos": [
+                  [
+                    23,
+                    66,
+                    31,
+                    60,
+                    8
+                  ]
+                ]
+              },
+              {
+                "musculo": "Pared abdominal",
+                "funcion": "estabilizador",
+                "marca": [
+                  60,
+                  69
+                ],
+                "trazos": [
+                  [
+                    44,
+                    66,
+                    49,
+                    48,
+                    7
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pie": "En cobra, eleva el pecho con suavidad. En perro orienta los isquiones arriba y atrás.",
+        "alto": 127,
+        "paneles": [
+          {
+            "pose": "saludo-sol-cobra-baja",
+            "fase": "7 · Cobra suave",
+            "musculos": [
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "motor",
+                "marca": [
+                  31,
+                  39
+                ],
+                "trazos": [
+                  [
+                    19,
+                    48,
+                    32,
+                    55,
+                    5
+                  ],
+                  [
+                    32,
+                    55,
+                    42,
+                    57,
+                    4
+                  ]
+                ]
+              },
+              {
+                "musculo": "Tríceps braquial",
+                "funcion": "sinergista",
+                "marca": [
+                  42,
+                  52
+                ],
+                "trazos": [
+                  [
+                    24,
+                    53,
+                    32,
+                    60,
+                    7
+                  ]
+                ]
+              },
+              {
+                "musculo": "Recto abdominal",
+                "funcion": "elongación",
+                "marca": [
+                  46,
+                  75
+                ],
+                "trazos": [
+                  [
+                    33,
+                    64,
+                    41,
+                    65,
+                    6
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          },
+          {
+            "pose": "perro-boca-abajo-simetrico",
+            "fase": "8 · Perro boca abajo",
+            "musculos": [
+              {
+                "musculo": "Serrato anterior",
+                "funcion": "estabilizador",
+                "marca": [
+                  55,
+                  30
+                ],
+                "trazos": [
+                  [
+                    45,
+                    35,
+                    51,
+                    45,
+                    7
+                  ]
+                ]
+              },
+              {
+                "musculo": "Tríceps braquial",
+                "funcion": "estabilizador",
+                "marca": [
+                  64,
+                  49
+                ],
+                "trazos": [
+                  [
+                    55,
+                    53,
+                    61,
+                    64,
+                    5
+                  ]
+                ]
+              },
+              {
+                "musculo": "Isquiotibiales",
+                "funcion": "elongación",
+                "marca": [
+                  24,
+                  31
+                ],
+                "trazos": [
+                  [
+                    36,
+                    15,
+                    28,
+                    48,
+                    9
+                  ]
+                ]
+              },
+              {
+                "musculo": "Gastrocnemio",
+                "funcion": "elongación",
+                "marca": [
+                  13,
+                  71
+                ],
+                "trazos": [
+                  [
+                    27,
+                    53,
+                    20,
+                    73,
+                    8
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notas": [
+      [
+        "EMG relacionada",
+        "Ni et al. estudiaron posturas por separado, entre ellas plancha alta y perro boca abajo. Registraron recto abdominal superior e inferior, longísimo torácico, oblicuo externo y glúteo mayor. Mullerpatan et al. incluyeron cobra y ocho apoyos en una secuencia. [12,13]"
+      ]
+    ],
+    "pasos_saludo": [
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "grupo": "Serie 04B",
+    "titulo": "Mariposa dinámica",
+    "subtitulo": "Ilustración 23 · ≈ 1 min orientativo",
+    "laminas": [
+      23
+    ],
+    "practica": [
+      "Siéntate, junta las plantas de los pies y sujétalos con las manos. Alarga la espalda. Sube y baja las rodillas como alas, con un movimiento suave y respiración natural. Deja que las piernas se muevan sin empujar las rodillas con las manos."
+    ],
+    "energia": "Atiende a la apertura de las caderas y al ritmo de las piernas.",
+    "anatomia": [
+      [
+        "Al subir",
+        "Los aductores largo, corto y mayor ayudan a aproximar los muslos contra gravedad desde la cadera. Conserva el contacto de las plantas y la flexión de rodillas."
+      ],
+      [
+        "Al bajar",
+        "La gravedad favorece la apertura. Los aductores se alargan y pueden dosificar la bajada de forma excéntrica. Erectores y oblicuos sostienen el tronco sobre los isquiones. Reduce la amplitud si aparece tensión en las rodillas. [5,6,10]"
+      ]
+    ],
+    "mapas": [
+      {
+        "pie": "Las plantas permanecen juntas mientras las rodillas suben y bajan desde la cadera.",
+        "alto": 255,
+        "paneles": [
+          {
+            "pose": "mariposa-rodillas-altas",
+            "fase": "23 · Rodillas arriba",
+            "musculos": [
+              {
+                "musculo": "Aductor largo",
+                "funcion": "motor",
+                "marca": [
+                  63,
+                  79
+                ],
+                "trazos": [
+                  [
+                    53,
+                    76,
+                    59,
+                    86,
+                    8
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Aductor mayor",
+                "funcion": "sinergista",
+                "marca": [
+                  27,
+                  75
+                ],
+                "trazos": [
+                  [
+                    46,
+                    87,
+                    38,
+                    77,
+                    8
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "estabilizador",
+                "marca": [
+                  64,
+                  59
+                ],
+                "trazos": [
+                  [
+                    50,
+                    62,
+                    50,
+                    43,
+                    5
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          },
+          {
+            "pose": "mariposa-rodillas-bajas",
+            "fase": "Descenso · Rodillas hacia el suelo",
+            "musculos": [
+              {
+                "musculo": "Aductores",
+                "funcion": "elongación",
+                "marca": [
+                  76,
+                  65
+                ],
+                "trazos": [
+                  [
+                    55,
+                    82,
+                    76,
+                    79,
+                    8
+                  ],
+                  [
+                    45,
+                    82,
+                    24,
+                    79,
+                    8
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "estabilizador",
+                "marca": [
+                  63,
+                  66
+                ],
+                "trazos": [
+                  [
+                    49,
+                    72,
+                    49,
+                    42,
+                    5
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notas": [
+      [
+        "En clase",
+        "«Deja que las rodillas suban y bajen desde la cadera, sin empujarlas»."
+      ]
+    ]
+  },
+  {
+    "grupo": "Kriya 05",
+    "titulo": "Loto de Kundalini",
+    "subtitulo": "Ilustraciones 24–25 · ≈ 1 min 30 s · Elige una variante",
+    "laminas": [
+      24,
+      25
+    ],
+    "practica": [
+      "Rodea cada dedo gordo con índice y medio de la mano del mismo lado, con ayuda del pulgar. Eleva las piernas y ábrelas en V. Estíralas hasta donde conserves el pecho abierto y la espalda larga. Mantén hombros bajos y mentón ligeramente recogido. Respira con fuego o respiración lenta.",
+      "Para salir, flexiona las rodillas, acerca los pies y apóyalos con control. Descansa sentada unos 40 segundos. Puedes mantener las rodillas flexionadas, sentarte sobre una manta o apoyar la espalda en la pared. Los pies permanecen separados."
+    ],
+    "energia": "En la tradición, esta postura se vincula a la vitalidad del segundo chakra. Observa el equilibrio sobre la base. [9]",
+    "anatomia": [
+      [
+        "Entrada y sostén",
+        "Iliopsoas y recto femoral levantan los muslos. Glúteo medio y fibras superiores del glúteo mayor ayudan a mantener la abducción. El cuádriceps extiende la rodilla en la versión larga. La flexión simultánea de cadera y extensión de rodilla alarga los isquiotibiales."
+      ],
+      [
+        "Estabilidad y salida",
+        "Erectores y abdominales sostienen el eje. Las manos ayudan a fijar la distancia de los pies sin tirar de los hombros. Al descender, los flexores de cadera pueden frenar excéntricamente. Con rodillas flexionadas disminuye la tensión de los isquiotibiales. [5–7,10]"
+      ]
+    ],
+    "mapas": [
+      {
+        "pie": "El esfuerzo se reparte entre el agarre, los flexores de cadera y el tronco sobre el asiento.",
+        "alto": 220,
+        "paneles": [
+          {
+            "pose": "loto-kundalini-piernas-extendidas",
+            "fase": "24 · Piernas extendidas",
+            "musculos": [
+              {
+                "musculo": "Iliopsoas",
+                "funcion": "motor",
+                "marca": [
+                  43,
+                  92
+                ],
+                "trazos": [
+                  [
+                    48,
+                    69,
+                    44,
+                    83,
+                    8
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Cuádriceps",
+                "funcion": "motor",
+                "marca": [
+                  79,
+                  69
+                ],
+                "trazos": [
+                  [
+                    59,
+                    82,
+                    76,
+                    63,
+                    12
+                  ]
+                ]
+              },
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "estabilizador",
+                "marca": [
+                  62,
+                  48
+                ],
+                "trazos": [
+                  [
+                    50,
+                    68,
+                    50,
+                    43,
+                    6
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Isquiotibiales",
+                "funcion": "elongación",
+                "marca": [
+                  18,
+                  70
+                ],
+                "trazos": [
+                  [
+                    41,
+                    86,
+                    24,
+                    68,
+                    8
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          },
+          {
+            "pose": "loto-kundalini-rodillas-flexionadas",
+            "fase": "25 · Rodillas flexionadas",
+            "musculos": [
+              {
+                "musculo": "Iliopsoas",
+                "funcion": "motor",
+                "marca": [
+                  43,
+                  90
+                ],
+                "trazos": [
+                  [
+                    48,
+                    61,
+                    44,
+                    76,
+                    8
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Glúteo medio",
+                "funcion": "sinergista",
+                "marca": [
+                  72,
+                  72
+                ],
+                "trazos": [
+                  [
+                    56,
+                    60,
+                    62,
+                    71,
+                    7
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Oblicuos abdominales",
+                "funcion": "estabilizador",
+                "marca": [
+                  36,
+                  56
+                ],
+                "trazos": [
+                  [
+                    44,
+                    48,
+                    47,
+                    63,
+                    7
+                  ]
+                ]
+              },
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "estabilizador",
+                "marca": [
+                  67,
+                  33
+                ],
+                "trazos": [
+                  [
+                    51,
+                    61,
+                    51,
+                    43,
+                    6
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notas": [
+      [
+        "En clase",
+        "«Mantén largo el tronco y dobla las rodillas cuanto necesites para respirar»."
+      ]
+    ]
+  },
+  {
+    "grupo": "Kriya 06",
+    "titulo": "Extender y recoger en cuadrupedia",
+    "subtitulo": "Ilustraciones 26–29 · ≈ 1 min por lado",
+    "laminas": [
+      26,
+      27,
+      28,
+      29
+    ],
+    "practica": [
+      "Con ambas manos y la rodilla izquierda apoyadas, inhala y extiende la pierna derecha atrás. Exhala al acercar la rodilla hacia la frente y redondear la espalda. La frente y la rodilla pueden quedar separadas. Al cabo de ≈ 1 min, termina extendiendo la pierna, exhala y apóyala. Repite del otro lado y al finalizar lleva la pelvis a los talones para Balasana."
+    ],
+    "energia": "Acompaña el ciclo con Sat al inhalar y Nam al exhalar. Observa cómo cambia el apoyo de un lado al otro.",
+    "anatomia": [
+      [
+        "Extender",
+        "Glúteo mayor extiende la cadera y el cuádriceps extiende la rodilla. Los isquiotibiales ayudan a extender cadera. Abdominales y glúteo medio del apoyo limitan el giro pélvico."
+      ],
+      [
+        "Recoger",
+        "Iliopsoas flexiona la cadera, los isquiotibiales ayudan a flexionar la rodilla y los abdominales redondean la columna. Serrato anterior y tríceps sostienen ambos apoyos de manos. Reduce la altura atrás si se arquea la zona lumbar. [5–7,10]"
+      ]
+    ],
+    "mapas": [
+      {
+        "pie": "Lado derecho. La rodilla izquierda permanece apoyada en ambas fases.",
+        "alto": 116,
+        "paneles": [
+          {
+            "pose": "cuadrupedia-extension-derecha",
+            "fase": "26 · A / Derecha atrás",
+            "musculos": [
+              {
+                "musculo": "Glúteo mayor derecho",
+                "funcion": "motor",
+                "marca": [
+                  50,
+                  22
+                ],
+                "trazos": [
+                  [
+                    51,
+                    33,
+                    43,
+                    42,
+                    11
+                  ]
+                ]
+              },
+              {
+                "musculo": "Isquiotibiales derechos",
+                "funcion": "sinergista",
+                "marca": [
+                  29,
+                  54
+                ],
+                "trazos": [
+                  [
+                    43,
+                    44,
+                    20,
+                    40,
+                    9
+                  ]
+                ]
+              },
+              {
+                "musculo": "Serrato anterior",
+                "funcion": "estabilizador",
+                "marca": [
+                  72,
+                  21
+                ],
+                "trazos": [
+                  [
+                    66,
+                    37,
+                    63,
+                    45,
+                    7
+                  ]
+                ]
+              },
+              {
+                "musculo": "Glúteo medio izquierdo",
+                "funcion": "estabilizador",
+                "marca": [
+                  46,
+                  63
+                ],
+                "trazos": [
+                  [
+                    52,
+                    38,
+                    49,
+                    48,
+                    9
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          },
+          {
+            "pose": "cuadrupedia-recoger-derecha",
+            "fase": "27 · B / Recoge derecha",
+            "musculos": [
+              {
+                "musculo": "Iliopsoas derecho",
+                "funcion": "motor",
+                "marca": [
+                  39,
+                  49
+                ],
+                "trazos": [
+                  [
+                    41,
+                    38,
+                    48,
+                    47,
+                    8
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Recto y oblicuos",
+                "funcion": "motor",
+                "marca": [
+                  52,
+                  30
+                ],
+                "trazos": [
+                  [
+                    51,
+                    28,
+                    47,
+                    37,
+                    8
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Serrato anterior",
+                "funcion": "estabilizador",
+                "marca": [
+                  69,
+                  17
+                ],
+                "trazos": [
+                  [
+                    58,
+                    22,
+                    55,
+                    35,
+                    7
+                  ]
+                ]
+              },
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "elongación",
+                "marca": [
+                  49,
+                  4
+                ],
+                "trazos": [
+                  [
+                    43,
+                    16,
+                    57,
+                    14,
+                    7
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pie": "Lado izquierdo. La rodilla derecha permanece apoyada en ambas fases.",
+        "alto": 116,
+        "paneles": [
+          {
+            "pose": "cuadrupedia-extension-izquierda",
+            "fase": "28 · A / Izquierda atrás",
+            "musculos": [
+              {
+                "musculo": "Glúteo mayor izquierdo",
+                "funcion": "motor",
+                "marca": [
+                  51,
+                  22
+                ],
+                "trazos": [
+                  [
+                    49,
+                    36,
+                    57,
+                    43,
+                    10
+                  ]
+                ]
+              },
+              {
+                "musculo": "Isquiotibiales izquierdos",
+                "funcion": "sinergista",
+                "marca": [
+                  71,
+                  55
+                ],
+                "trazos": [
+                  [
+                    55,
+                    45,
+                    81,
+                    39,
+                    8
+                  ]
+                ]
+              },
+              {
+                "musculo": "Serrato anterior",
+                "funcion": "estabilizador",
+                "marca": [
+                  27,
+                  24
+                ],
+                "trazos": [
+                  [
+                    27,
+                    36,
+                    32,
+                    45,
+                    7
+                  ]
+                ]
+              },
+              {
+                "musculo": "Glúteo medio derecho",
+                "funcion": "estabilizador",
+                "marca": [
+                  55,
+                  62
+                ],
+                "trazos": [
+                  [
+                    46,
+                    44,
+                    49,
+                    53,
+                    8
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          },
+          {
+            "pose": "cuadrupedia-recoger-izquierda",
+            "fase": "29 · B / Recoge izquierda",
+            "musculos": [
+              {
+                "musculo": "Iliopsoas izquierdo",
+                "funcion": "motor",
+                "marca": [
+                  64,
+                  45
+                ],
+                "trazos": [
+                  [
+                    62,
+                    36,
+                    53,
+                    42,
+                    8
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Recto y oblicuos",
+                "funcion": "motor",
+                "marca": [
+                  47,
+                  27
+                ],
+                "trazos": [
+                  [
+                    47,
+                    29,
+                    53,
+                    36,
+                    8
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Serrato anterior",
+                "funcion": "estabilizador",
+                "marca": [
+                  33,
+                  18
+                ],
+                "trazos": [
+                  [
+                    38,
+                    24,
+                    42,
+                    34,
+                    7
+                  ]
+                ]
+              },
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "elongación",
+                "marca": [
+                  54,
+                  5
+                ],
+                "trazos": [
+                  [
+                    47,
+                    17,
+                    60,
+                    19,
+                    7
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notas": [
+      [
+        "EMG relacionada",
+        "Lehecka et al. midieron glúteo mayor y medio durante el sostén de bird dog, con brazo y pierna contrarios elevados. Aquí permanecen las dos manos apoyadas y hay una fase de recogida. [15]"
+      ],
+      [
+        "En clase",
+        "«Alarga la pierna al inhalar. Recoge al exhalar y empuja el suelo»."
+      ]
+    ]
+  },
+  {
+    "grupo": "Integración y relajación",
+    "titulo": "Balasana y Savasana",
+    "subtitulo": "Ilustraciones 30–31 · ≈ 45 s + ≈ 6 min",
+    "laminas": [
+      30,
+      31
+    ],
+    "practica": [
+      [
+        "Balasana",
+        "Acerca la pelvis hacia los talones, apoya la frente y deja los brazos a los lados o en una posición cómoda. Separa las rodillas si necesitas espacio para el abdomen. Una manta entre pelvis y talones o un soporte bajo el pecho puede ayudar. Respira sin dirigir el ritmo."
+      ],
+      [
+        "Savasana",
+        "Túmbate boca arriba con los pies sueltos hacia los lados. Separa un poco los brazos y orienta las palmas al techo. Cúbrete si baja la temperatura. Puedes colocar una manta enrollada bajo las rodillas. Deja que el suelo reciba el peso."
+      ]
+    ],
+    "energia": "Balasana permite pasar del esfuerzo a la quietud. Savasana deja espacio para integrar la práctica en reposo.",
+    "anatomia": [
+      [
+        "Balasana",
+        "La flexión de caderas alarga el glúteo mayor y el redondeo suave puede alargar los erectores. La flexión profunda de rodillas pone en longitud los vastos del cuádriceps. La respiración tranquila permite apreciar el movimiento de las costillas posteriores."
+      ],
+      [
+        "Savasana",
+        "El apoyo completo descarga gran parte de la tarea postural. En la inspiración, diafragma e intercostales externos expanden la caja torácica. La exhalación tranquila se beneficia del retroceso elástico. [5,6,8,10]"
+      ]
+    ],
+    "mapas": [
+      {
+        "pie": "El verde indica elongación suave al recogerse. En Savasana se ilustra la inspiración tranquila.",
+        "alto": 224,
+        "paneles": [
+          {
+            "pose": "balasana-brazos-a-los-lados",
+            "fase": "30 · Balasana",
+            "musculos": [
+              {
+                "musculo": "Glúteo mayor",
+                "funcion": "elongación",
+                "marca": [
+                  15,
+                  33
+                ],
+                "trazos": [
+                  [
+                    12,
+                    55,
+                    22,
+                    49,
+                    12
+                  ]
+                ]
+              },
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "elongación",
+                "marca": [
+                  46,
+                  20
+                ],
+                "trazos": [
+                  [
+                    26,
+                    38,
+                    38,
+                    36,
+                    7
+                  ],
+                  [
+                    38,
+                    36,
+                    49,
+                    45,
+                    7
+                  ]
+                ]
+              },
+              {
+                "musculo": "Vastos del cuádriceps",
+                "funcion": "elongación",
+                "marca": [
+                  31,
+                  96
+                ],
+                "trazos": [
+                  [
+                    17,
+                    76,
+                    35,
+                    72,
+                    9
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          },
+          {
+            "pose": "savasana-palmas-arriba",
+            "fase": "31 · Savasana",
+            "musculos": [
+              {
+                "musculo": "Diafragma costal",
+                "funcion": "motor",
+                "marca": [
+                  16,
+                  64
+                ],
+                "trazos": [
+                  [
+                    30,
+                    42,
+                    31,
+                    55,
+                    9
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Intercostales externos",
+                "funcion": "sinergista",
+                "marca": [
+                  42,
+                  17
+                ],
+                "trazos": [
+                  [
+                    25,
+                    33,
+                    28,
+                    41,
+                    5
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notas": [
+      [
+        "En clase",
+        "«Apoya la frente y afloja. Boca arriba, deja caer también el peso de las manos»."
+      ]
+    ]
+  },
+  {
+    "grupo": "Despertar",
+    "titulo": "Torsión suave y regreso",
+    "subtitulo": "Ilustración 32 · ≈ 1 min en total",
+    "laminas": [
+      32
+    ],
+    "practica": [
+      "Mueve los dedos de manos y pies y estírate con suavidad. Boca arriba, flexiona una rodilla y deja que cruce hacia el lado opuesto, manteniendo cómodos los hombros. Vuelve y repite al otro lado. Deja que el peso de la pierna marque la amplitud. Al terminar, gira de lado e incorpórate con ayuda de las manos. Si te resulta agradable, frota manos y pies."
+    ],
+    "energia": "Regresa al movimiento manteniendo la cualidad de escucha cultivada en el reposo.",
+    "anatomia": [
+      [
+        "Torsión",
+        "La rodilla cruza por aducción de cadera mientras la pelvis rota respecto al tórax. La gravedad asiste la bajada. El glúteo mayor y las fibras posteriores del glúteo medio del lado de la pierna flexionada pueden ganar longitud. Los oblicuos pueden frenar el giro y contribuir al regreso."
+      ],
+      [
+        "Reincorporación",
+        "Al apoyarse de lado, tríceps y serrato transmiten el empuje de la mano al tronco. Deja fluir la respiración y permite que un soporte reciba la rodilla si esta queda suspendida. [5–7,10]"
+      ]
+    ],
+    "mapas": [
+      {
+        "pie": "Repite hacia el otro lado con una amplitud cómoda.",
+        "alto": 276,
+        "paneles": [
+          {
+            "pose": "torsion-supina-una-rodilla",
+            "fase": "32 · Rodilla hacia el lado opuesto",
+            "musculos": [
+              {
+                "musculo": "Oblicuo externo",
+                "funcion": "estabilizador",
+                "marca": [
+                  38,
+                  54
+                ],
+                "trazos": [
+                  [
+                    30,
+                    33,
+                    39,
+                    36,
+                    8
+                  ]
+                ]
+              },
+              {
+                "musculo": "Glúteo mayor",
+                "funcion": "elongación",
+                "marca": [
+                  62,
+                  35
+                ],
+                "trazos": [
+                  [
+                    50,
+                    37,
+                    57,
+                    41,
+                    11
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Glúteo medio posterior",
+                "funcion": "elongación",
+                "marca": [
+                  50,
+                  20
+                ],
+                "trazos": [
+                  [
+                    45,
+                    35,
+                    52,
+                    40,
+                    8
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notas": [
+      [
+        "En clase",
+        "«Deja caer el peso de la rodilla con suavidad y vuelve hacia el centro»."
+      ]
+    ]
+  },
+  {
+    "grupo": "Meditación 01",
+    "titulo": "Dedos en tijera",
+    "subtitulo": "Ilustraciones 33–34 · ≈ 5 min 15 s compartidos",
+    "laminas": [
+      33,
+      34
+    ],
+    "practica": [
+      "Siéntate con la espalda erguida y los ojos cerrados. Mantén codos junto al cuerpo, antebrazos verticales y palmas al frente a la altura de los hombros. Extiende índice y medio y recoge anular y meñique bajo el pulgar. Abre y junta índice y medio a un ritmo continuo. Respira largo y profundo por la nariz a tu propio ritmo."
+    ],
+    "energia": "En la tradición de Open to Newness in You, la tijera simboliza dejar espacio a nuevas posibilidades. Esta versión abreviada conserva dos fases; la práctica de KRI dura 22 min 30 s. [2]",
+    "anatomia": [
+      [
+        "Dedos",
+        "Los interóseos dorsales separan los dedos. Al juntarlos, el interóseo palmar del índice lo aproxima al eje del dedo medio. Si el dedo medio se separa, el interóseo dorsal del lado opuesto puede llevarlo de vuelta al centro. El extensor común sostiene los nudillos de índice y medio. Los flexores sostienen anular y meñique."
+      ],
+      [
+        "Brazos",
+        "Bíceps y braquial sostienen los codos flexionados. El bíceps ayuda a mantener la supinación. Suelta el agarre del pulgar si sube la tensión en la mandíbula o en los hombros. [7]"
+      ]
+    ],
+    "mapas": [
+      {
+        "pie": "La tijera nace en la base de los dedos. Los interóseos están situados entre los metacarpianos.",
+        "alto": 105,
+        "paneles": [
+          {
+            "pose": "tijera-mudra-abierto",
+            "fase": "33 · A / Dedos abiertos",
+            "musculos": [
+              {
+                "musculo": "Bíceps y braquial",
+                "funcion": "estabilizador",
+                "marca": [
+                  15,
+                  61
+                ],
+                "trazos": [
+                  [
+                    27,
+                    45,
+                    27,
+                    56,
+                    6
+                  ]
+                ]
+              },
+              {
+                "musculo": "Flexores de los dedos",
+                "funcion": "estabilizador",
+                "marca": [
+                  11,
+                  44
+                ],
+                "trazos": [
+                  [
+                    25,
+                    46,
+                    22,
+                    39,
+                    6
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "pose": "tijera-mudra-cerrado",
+            "fase": "34 · B / Dedos juntos",
+            "musculos": [
+              {
+                "musculo": "Bíceps y braquial",
+                "funcion": "estabilizador",
+                "marca": [
+                  78,
+                  62
+                ],
+                "trazos": [
+                  [
+                    73,
+                    45,
+                    73,
+                    57,
+                    6
+                  ]
+                ]
+              },
+              {
+                "musculo": "Flexores de los dedos",
+                "funcion": "estabilizador",
+                "marca": [
+                  87,
+                  46
+                ],
+                "trazos": [
+                  [
+                    76,
+                    46,
+                    77,
+                    40,
+                    6
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "pie": "Detalle palmar. Las marcas indican músculos o trayectos tendinosos bajo la piel.",
+        "alto": 119,
+        "paneles": [
+          {
+            "pose": "detalle-palmar-tijera",
+            "fase": "Detalle · Abre índice y medio",
+            "musculos": [
+              {
+                "musculo": "Interóseos dorsales",
+                "funcion": "motor",
+                "marca": [
+                  74,
+                  31
+                ],
+                "trazos": [
+                  [
+                    40,
+                    35,
+                    42,
+                    49,
+                    7
+                  ],
+                  [
+                    50,
+                    35,
+                    49,
+                    48,
+                    7
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Extensor común de los dedos",
+                "funcion": "estabilizador",
+                "marca": [
+                  19,
+                  74
+                ],
+                "trazos": [
+                  [
+                    34,
+                    48,
+                    34,
+                    20,
+                    5
+                  ],
+                  [
+                    48,
+                    50,
+                    53,
+                    20,
+                    5
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Flexores de anular y meñique",
+                "funcion": "estabilizador",
+                "marca": [
+                  79,
+                  64
+                ],
+                "trazos": [
+                  [
+                    56,
+                    55,
+                    65,
+                    49,
+                    6
+                  ],
+                  [
+                    55,
+                    63,
+                    63,
+                    61,
+                    6
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          },
+          {
+            "pose": "detalle-palmar-tijera-cerrada",
+            "fase": "Detalle · Junta índice y medio",
+            "musculos": [
+              {
+                "musculo": "Interóseo palmar del índice",
+                "funcion": "motor",
+                "marca": [
+                  66,
+                  40
+                ],
+                "trazos": [
+                  [
+                    43,
+                    42,
+                    43,
+                    53,
+                    6
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Extensor común de los dedos",
+                "funcion": "estabilizador",
+                "marca": [
+                  23,
+                  42
+                ],
+                "trazos": [
+                  [
+                    40,
+                    46,
+                    40,
+                    24,
+                    5
+                  ],
+                  [
+                    48,
+                    45,
+                    48,
+                    25,
+                    5
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Aductor del pulgar",
+                "funcion": "estabilizador",
+                "marca": [
+                  21,
+                  61
+                ],
+                "trazos": [
+                  [
+                    34,
+                    60,
+                    45,
+                    55,
+                    7
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notas": [
+      [
+        "En clase",
+        "«Abre y junta los dedos con los hombros sueltos»."
+      ]
+    ]
+  },
+  {
+    "grupo": "Meditación 02",
+    "titulo": "Respiración por la boca",
+    "subtitulo": "Ilustración 35 · ≈ 2 min 20 s",
+    "laminas": [
+      35
+    ],
+    "practica": [
+      "Conserva el mismo movimiento de los dedos. Forma una O pequeña con los labios e inhala y exhala por la boca. Acompaña la exhalación recogiendo el ombligo hacia dentro y permite que se afloje al inhalar. Mantén una amplitud cómoda. Si aparece mareo, vuelve a respirar lento por la nariz."
+    ],
+    "energia": "La atención reúne el gesto de las manos y el movimiento del centro abdominal.",
+    "anatomia": [
+      [
+        "Inspiración",
+        "El diafragma se contrae y desciende mientras se expanden las costillas. La pared abdominal cede para permitir ese movimiento."
+      ],
+      [
+        "Espiración activa",
+        "Transverso y oblicuos ayudan a reducir el volumen abdominal mientras asciende el diafragma. El orbicular de la boca sostiene el redondeo de los labios. La coordinación fina de la mano sigue la ficha anterior. [6,7]"
+      ]
+    ],
+    "mapas": [
+      {
+        "pie": "La postura se mantiene y cambia la función respiratoria. La O de los labios conserva una abertura pequeña.",
+        "alto": 250,
+        "paneles": [
+          {
+            "pose": "tijera-respiracion-boca-o",
+            "fase": "35 · Inspiración",
+            "musculos": [
+              {
+                "musculo": "Diafragma costal",
+                "funcion": "motor",
+                "marca": [
+                  37,
+                  58
+                ],
+                "trazos": [
+                  [
+                    43,
+                    57,
+                    50,
+                    54,
+                    7
+                  ],
+                  [
+                    50,
+                    54,
+                    57,
+                    57,
+                    7
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Intercostales externos",
+                "funcion": "sinergista",
+                "marca": [
+                  74,
+                  47
+                ],
+                "trazos": [
+                  [
+                    58,
+                    47,
+                    65,
+                    54,
+                    5
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Orbicular de la boca",
+                "funcion": "estabilizador",
+                "marca": [
+                  59,
+                  25
+                ],
+                "trazos": [
+                  [
+                    47,
+                    22,
+                    51,
+                    22,
+                    3
+                  ],
+                  [
+                    47,
+                    24,
+                    51,
+                    24,
+                    3
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "pose": "tijera-respiracion-boca-o",
+            "fase": "35 · Espiración activa",
+            "musculos": [
+              {
+                "musculo": "Transverso abdominal",
+                "funcion": "motor",
+                "marca": [
+                  30,
+                  72
+                ],
+                "trazos": [
+                  [
+                    39,
+                    68,
+                    60,
+                    68,
+                    8
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Oblicuos abdominales",
+                "funcion": "sinergista",
+                "marca": [
+                  72,
+                  68
+                ],
+                "trazos": [
+                  [
+                    62,
+                    57,
+                    57,
+                    72,
+                    9
+                  ],
+                  [
+                    38,
+                    57,
+                    43,
+                    72,
+                    9
+                  ]
+                ]
+              },
+              {
+                "musculo": "Orbicular de la boca",
+                "funcion": "estabilizador",
+                "marca": [
+                  60,
+                  25
+                ],
+                "trazos": [
+                  [
+                    47,
+                    22,
+                    51,
+                    22,
+                    3
+                  ],
+                  [
+                    47,
+                    24,
+                    51,
+                    24,
+                    3
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notas": [
+      [
+        "En clase",
+        "«Deja entrar el aire y recoge suavemente el ombligo al soltarlo»."
+      ]
+    ]
+  },
+  {
+    "grupo": "Cierre",
+    "titulo": "Quietud y oración",
+    "subtitulo": "Ilustración 36 · ≈ 2 min en total",
+    "laminas": [
+      36
+    ],
+    "practica": [
+      "Realiza cuatro ciclos de terminación. Inhala profundamente, suspende el aire un instante cómodo mientras recoges el ombligo y continúa moviendo los dedos. Suelta el aire de una vez por la boca, como una exhalación de cañón. Omite la retención si genera tensión. Relaja las manos y reposa ≈ 45 s con respiración natural.",
+      "Frota las manos y llévalas al centro del pecho. Dedica el cierre a alguien o a una intención. Canta El eterno sol dos veces y concluye con tres Sat Nam prolongados. Permanece unos instantes sintiendo el contacto de la pelvis con el suelo."
+    ],
+    "energia": "La quietud permite observar la respiración y el apoyo antes de terminar. La imagen de apertura pertenece al lenguaje contemplativo de la práctica.",
+    "anatomia": [
+      [
+        "Espiración y quietud",
+        "Durante la salida activa del aire, transverso y oblicuos aumentan la presión abdominal. Al reposar, diafragma e intercostales facilitan la inspiración y disminuye la exigencia voluntaria de sostén."
+      ],
+      [
+        "Oración",
+        "Al juntar las manos, pectoral mayor y bíceps sostienen el gesto con poca carga. Los erectores ayudan a mantener el eje sobre la pelvis. Deja que los hombros descansen mientras cantas. [6,7,10]"
+      ]
+    ],
+    "mapas": [
+      {
+        "pie": "La fase respiratoria se representa en la ficha 35. Aquí se muestran el reposo y las manos al pecho.",
+        "alto": 237,
+        "paneles": [
+          {
+            "pose": "sukhasana-base",
+            "fase": "36 · Quietud con respiración libre",
+            "musculos": [
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "estabilizador",
+                "marca": [
+                  35,
+                  47
+                ],
+                "trazos": [
+                  [
+                    45,
+                    64,
+                    45,
+                    38,
+                    5
+                  ]
+                ],
+                "proyeccion": true
+              },
+              {
+                "musculo": "Oblicuos abdominales",
+                "funcion": "estabilizador",
+                "marca": [
+                  65,
+                  62
+                ],
+                "trazos": [
+                  [
+                    54,
+                    53,
+                    51,
+                    69,
+                    7
+                  ]
+                ]
+              },
+              {
+                "musculo": "Diafragma costal",
+                "funcion": "motor",
+                "marca": [
+                  62,
+                  47
+                ],
+                "trazos": [
+                  [
+                    46,
+                    57,
+                    51,
+                    55,
+                    4
+                  ],
+                  [
+                    51,
+                    55,
+                    56,
+                    57,
+                    4
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          },
+          {
+            "pose": "oracion-sentada",
+            "fase": "36 · Oración sentada",
+            "musculos": [
+              {
+                "musculo": "Pectoral mayor",
+                "funcion": "estabilizador",
+                "marca": [
+                  65,
+                  39
+                ],
+                "trazos": [
+                  [
+                    51,
+                    43,
+                    59,
+                    39,
+                    7
+                  ]
+                ]
+              },
+              {
+                "musculo": "Bíceps braquial",
+                "funcion": "estabilizador",
+                "marca": [
+                  67,
+                  54
+                ],
+                "trazos": [
+                  [
+                    61,
+                    47,
+                    63,
+                    58,
+                    5
+                  ]
+                ]
+              },
+              {
+                "musculo": "Erectores espinales",
+                "funcion": "estabilizador",
+                "marca": [
+                  35,
+                  62
+                ],
+                "trazos": [
+                  [
+                    48,
+                    57,
+                    48,
+                    72,
+                    5
+                  ]
+                ],
+                "proyeccion": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notas": [
+      [
+        "En clase",
+        "«Suelta el esfuerzo de las manos y vuelve a sentir el suelo»."
+      ]
+    ]
+  }
+]

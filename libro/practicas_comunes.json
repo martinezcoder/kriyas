@@ -1,0 +1,97 @@
+[
+  {
+    "titulo": "Apertura",
+    "subtitulo": "Asiento, atención y canto inicial",
+    "practicas": [
+      {
+        "id": "postura-facil",
+        "titulo": "Postura fácil · Sukhasana",
+        "pose": "sukhasana-base",
+        "texto": [
+          "Siéntate sobre los isquiones, cruza las piernas con comodidad y apoya las manos sobre los muslos o las rodillas. Alarga el tronco, deja caer los hombros y recoge apenas el mentón.",
+          "Eleva el asiento con una manta firme si la pelvis cae hacia atrás. Puedes apoyar las rodillas o sentarte en una silla con los pies en el suelo.",
+          "Las caderas se flexionan, se abren y rotan hacia fuera. Los extensores del tronco sostienen la vertical con poca carga. Deja espacio para que el diafragma y las costillas se muevan."
+        ]
+      },
+      {
+        "id": "adi-mantra",
+        "titulo": "Adi Mantra · Ong Namo Guru Dev Namo",
+        "pose": "oracion-sentada",
+        "texto": [
+          "Desde postura fácil, reúne las palmas a la altura del esternón. Inhala con comodidad y canta Ong Namo Guru Dev Namo al exhalar. Repite tres veces y deja una toma de aire entre cada repetición.",
+          "En la tradición del Kundalini Yoga, este canto sirve para centrar la atención y conectar con la sabiduría interior. Mantén la presión de las palmas ligera y permite que la voz siga el flujo del aire.",
+          "Algunas clases añaden el Mangala Charan Mantra tras el Adi Mantra. Su comienzo es Aad Guray Nameh, seguido de Jugaad Guray Nameh, Sat Guray Nameh y Siri Guru Devay Nameh."
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Savasana y regreso",
+    "subtitulo": "Relajación boca arriba y transición al movimiento",
+    "solo_libro": true,
+    "practicas": [
+      {
+        "id": "savasana",
+        "titulo": "Savasana · Relajación boca arriba",
+        "pose": "savasana-palmas-arriba",
+        "texto": [
+          "Túmbate boca arriba. Separa un poco las piernas y los brazos, con las palmas hacia arriba. Deja que los pies caigan hacia los lados y suelta la mandíbula. Usa un apoyo bajo las rodillas o la cabeza si te ayuda a estar cómoda y una manta si necesitas abrigo.",
+          "El suelo sostiene el peso. Al inspirar, el diafragma desciende y los intercostales externos ayudan a expandir las costillas. Al espirar tranquilamente, predomina el retroceso elástico. Deja que el abdomen se mueva a su ritmo. [2]",
+          "Guía la atención hacia los puntos de apoyo. Para volver, mueve los dedos de manos y pies. Puedes hacer la torsión de abajo si la secuencia la incluye, o girar de lado y sentarte con ayuda de las manos. [1]"
+        ]
+      },
+      {
+        "id": "torsion-rodilla-cruzada",
+        "titulo": "Torsión suave con una rodilla cruzada",
+        "pose": "torsion-supina-una-rodilla",
+        "texto": [
+          "Desde boca arriba, flexiona una rodilla y déjala cruzar hacia el lado opuesto. La otra pierna queda larga. Respira con naturalidad, vuelve al centro y cambia de lado.",
+          "La cadera y la rodilla se flexionan, el muslo cruza por aducción y la pelvis gira respecto al tórax. La gravedad asiste el descenso. Los oblicuos pueden frenarlo de forma excéntrica y participar en el regreso activo. Las fibras posteriores del glúteo medio del lado que cruza pueden elongarse. [3]",
+          "Mantén los hombros cómodos y deja que el suelo reciba el peso del tórax. Si el hombro se levanta, reduce el recorrido o apoya el muslo en una manta doblada. En clase, indica «Deja cruzar la rodilla solo hasta donde puedas respirar con comodidad»."
+        ]
+      }
+    ],
+    "mapa": {
+      "pie": "El trazo discontinuo indica una proyección profunda. La función muscular en la torsión se interpreta a partir de la postura y de sus apoyos.",
+      "paneles": [
+        {
+          "pose": "savasana-palmas-arriba",
+          "fase": "Savasana · inspiración",
+          "musculos": [
+            {"musculo": "Diafragma", "funcion": "motor", "marca": [184, 33], "trazos": [[153, 65, 161, 107, 17]], "proyeccion": true},
+            {"musculo": "Intercostales externos", "funcion": "sinergista", "marca": [107, 123], "trazos": [[111, 71, 134, 86, 8], [114, 81, 137, 96, 8], [119, 92, 140, 106, 7]], "proyeccion": true}
+          ]
+        },
+        {
+          "pose": "torsion-supina-una-rodilla",
+          "fase": "Torsión · descenso con control",
+          "musculos": [
+            {"musculo": "Oblicuo externo · freno", "funcion": "motor", "marca": [173, 185], "trazos": [[170, 110, 211, 151, 27]]},
+            {"musculo": "Multífidos", "funcion": "estabilizador", "marca": [217, 50], "trazos": [[190, 101, 223, 119, 10]], "proyeccion": true},
+            {"musculo": "Glúteo medio · fibras posteriores", "funcion": "elongación", "marca": [333, 104], "trazos": [[212, 143, 239, 178, 22]], "proyeccion": true}
+          ]
+        }
+      ]
+    },
+    "referencias": [
+      ["[1] 3HO · Creating a Home Practice Session", "https://www.3ho.org/creating-a-home-practice-session/"],
+      ["[2] OpenStax · El proceso de la respiración, § 22.3", "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"],
+      ["[3] OpenStax · Musculatura de la pared abdominal, § 11.4", "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax"]
+    ]
+  },
+  {
+    "titulo": "Cierre",
+    "subtitulo": "Canto de despedida",
+    "practicas": [
+      {
+        "id": "eterno-sol",
+        "titulo": "El Eterno Sol · Canto de cierre",
+        "pose": "oracion-sentada",
+        "texto": [
+          "Vuelve a una postura sentada cómoda y reúne las palmas al pecho. Canta El Eterno Sol, el canto de despedida conocido en inglés como Long Time Sun Shine. Dedícalo si lo deseas.",
+          "Toma aire entre frases y suelta la presión en los hombros. Si la práctica incluye Sat Nam al terminar, cántalo con una exhalación cómoda y deja reposar las manos."
+        ]
+      }
+    ]
+  }
+]

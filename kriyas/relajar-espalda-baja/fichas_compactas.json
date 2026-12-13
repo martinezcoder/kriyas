@@ -1,0 +1,158 @@
+{
+  "Inclinaciones alternas con brazos atrás": {
+    "practica": "Sobre una manta baja, piernas en V y manos entrelazadas atrás. Inclínate sobre una pierna con Har. Vuelve erguida con Haray y alterna. Al final, inhala al centro y descansa [1].",
+    "energia": "Har y Haray marcan el ritmo.",
+    "detalle": {
+      "articulaciones": "Caderas abiertas y flexión asimétrica. Gira el tórax y extiende hombros con codos largos.",
+      "fases": [
+        {
+          "nombre": "Descenso diagonal",
+          "motores": "Iliocostal, longísimo y extensores de cadera frenan la gravedad.",
+          "sinergistas": "Oblicuos orientan. Iliopsoas y recto femoral guían la flexión. Deltoides posterior y cabeza larga del tríceps alzan los brazos.",
+          "contraccion": "Freno excéntrico. Extensión de hombro concéntrica."
+        },
+        {
+          "nombre": "Regreso",
+          "motores": "Glúteo mayor y erectores recuperan el eje.",
+          "sinergistas": "Isquiotibiales ayudan. Tríceps sostiene codos largos. El braquial puede intervenir si se flexionan.",
+          "contraccion": "Extensores concéntricos. Tríceps isométrico en el codo."
+        }
+      ],
+      "estabilizadores": "Iliopsoas y recto femoral pueden sostener la pelvis al volver. Vastos mantienen las rodillas extendidas. Multífidos y transverso dan sostén al tronco.",
+      "elongacion": "La apertura alarga aductores largo, mayor y grácil. Flexionar caderas con piernas largas alarga los isquiotibiales, que también frenan.",
+      "respiracion": "Canta al espirar. Toma aire con el diafragma entre emisiones.",
+      "ajustes": "Reduce la apertura si se fatigan las caderas. Eleva el asiento o afloja el candado con una cinta.",
+      "evidencia": "EMG de psoas mayor e ilíaco en tareas sentadas, de pie y tumbadas [15]. Funciones inferidas para esta variante [6,7]."
+    }
+  },
+  "Inclinaciones con flexión al centro": {
+    "practica": "Con piernas en V y manos entrelazadas atrás, inclínate a la izquierda, al centro y a la derecha con Har. Vuelve a la vertical con Haray entre gestos. Al terminar, suelta brazos y piernas [1].",
+    "energia": "La flexión central da un punto de referencia a la alternancia.",
+    "detalle": {
+      "articulaciones": "Flexión de caderas en abducción, simétrica al centro. Extensión de hombros al bajar.",
+      "fases": [
+        {
+          "nombre": "Diagonal",
+          "motores": "Extensores de cadera e iliocostal y longísimo frenan.",
+          "sinergistas": "Oblicuos orientan el tórax.",
+          "contraccion": "Freno excéntrico."
+        },
+        {
+          "nombre": "Al centro",
+          "motores": "Glúteo mayor e isquiotibiales frenan.",
+          "sinergistas": "Iliopsoas y recto femoral guían la flexión. Deltoides posterior y cabeza larga del tríceps alzan los brazos.",
+          "contraccion": "Freno excéntrico y elevación de brazos concéntrica."
+        },
+        {
+          "nombre": "Regreso",
+          "motores": "Glúteo mayor y erectores recuperan el eje.",
+          "sinergistas": "Isquiotibiales ayudan. Tríceps sostiene codos largos. El braquial puede intervenir si se flexionan.",
+          "contraccion": "Extensores concéntricos. Tríceps isométrico en el codo."
+        }
+      ],
+      "estabilizadores": "Iliopsoas y recto femoral pueden sostener la pelvis al volver. Vastos mantienen las rodillas extendidas. Multífidos y transverso dan sostén al tronco.",
+      "elongacion": "La apertura alarga aductores largo, mayor y grácil. Flexionar caderas con piernas largas alarga los isquiotibiales, que también frenan.",
+      "respiracion": "Inspira con el diafragma. Gradúa el canto con el abdomen.",
+      "ajustes": "Eleva el asiento o reduce la apertura si se fatigan las caderas. Afloja los hombros.",
+      "evidencia": "EMG de psoas mayor e ilíaco en tareas sentadas, de pie y tumbadas [15]. Funciones inferidas para esta variante [6,7]."
+    }
+  },
+  "Incorporación del tronco con fuego por la boca": {
+    "practica": "Boca arriba, piernas largas algo más separadas que las caderas y manos entrelazadas bajo el ombligo. Incorpórate a 90° y vuelve. Inhala y exhala por la boca con fuego oral y lengua en U, como en Sitali pranayama [1,3,14].",
+    "detalle": {
+      "articulaciones": "Flexión de columna al despegar y de cadera al sentarse. Rodillas largas y pies libres.",
+      "fases": [
+        {
+          "nombre": "Despegar",
+          "motores": "Recto del abdomen.",
+          "sinergistas": "Oblicuos interno y externo.",
+          "contraccion": "Concéntrica."
+        },
+        {
+          "nombre": "Sentarse",
+          "motores": "Iliopsoas.",
+          "sinergistas": "Recto femoral y sartorio, según el apoyo.",
+          "contraccion": "Concéntrica."
+        },
+        {
+          "nombre": "Bajar",
+          "motores": "Iliopsoas y recto del abdomen.",
+          "sinergistas": "Oblicuos.",
+          "contraccion": "Excéntrica contra la gravedad."
+        }
+      ],
+      "estabilizadores": "Oblicuos y transverso afirman el abdomen. Vastos mantienen las rodillas extendidas. Talones al suelo.",
+      "elongacion": "Al sentarte se alargan los isquiotibiales. Los flexores se alargan al frenar la bajada.",
+      "respiracion": "Abdomen activo al espirar. Inspira con el diafragma. Con respiración tranquila, exhala al subir.",
+      "ajustes": "Acorta si tiras del cuello. Si aparece mareo, para.",
+      "consigna": "Sube y baja con control. Descansa boca arriba al terminar.",
+      "evidencia": "EMG de abdomen, ilíaco, recto femoral y sartorio en incorporaciones de tronco y cadera [10]."
+    }
+  },
+  "Silla baja (cuervo) con oración y mantra": {
+    "practica": "Baja en sentadilla, talones abajo y rodillas en la línea de los pies. Junta palmas al esternón y deja los codos dentro de las rodillas. Canta Har Har Mukande y recoge el ombligo con cada Har. Puedes poner «Har Har Mukande», de Paramjeet Singh & Kaur [13]. Luego estira las piernas.",
+    "energia": "Sostén el ritmo con el canto y la atención al apoyo.",
+    "detalle": {
+      "articulaciones": "Flexión de caderas, rodillas y codos. Dorsiflexión de tobillos.",
+      "fases": [
+        {
+          "nombre": "Descenso",
+          "motores": "Vastos y glúteo mayor frenan.",
+          "sinergistas": "El tibial anterior ajusta la dorsiflexión y el sóleo dosifica el avance de la tibia.",
+          "contraccion": "Excéntrica."
+        },
+        {
+          "nombre": "Sostén y salida",
+          "motores": "Vastos y glúteo mayor sostienen y elevan.",
+          "sinergistas": "Aductor mayor ayuda a extender la cadera.",
+          "contraccion": "Isométrica en sostén y concéntrica al subir."
+        }
+      ],
+      "estabilizadores": "Tibial anterior equilibra el apoyo. Iliopsoas y recto femoral ayudan a sostener la cadera flexionada. Glúteo medio orienta los fémures.",
+      "elongacion": "La dorsiflexión alarga el sóleo. Abrir la cadera en flexión alarga glúteo mayor y aductores.",
+      "respiracion": "Diafragma entre frases. Oblicuos y transverso en los pulsos.",
+      "ajustes": "Reduce la profundidad o usa un soporte firme si se elevan los talones o caen las rodillas hacia dentro.",
+      "consigna": "Pie entero en el suelo. Rodilla en la línea de los dedos.",
+      "evidencia": "EMG de tibial anterior y recto femoral durante el sostén de sentadillas profundas [16]. Aquí el papel del iliopsoas se infiere [7,15]."
+    }
+  },
+  "Rana de Kundalini con Har Har Mukande": {
+    "practica": "En cuclillas, talones juntos y altos, antepiés en V y dedos de las manos al suelo. Canta Har Har Mukande. Recoge el ombligo en Har Har. En Mukande, alarga las rodillas, eleva la pelvis y relaja la cabeza hacia el ombligo. Baja con control [1]. Puedes poner «Har Har Mukande», de Paramjeet Singh & Kaur [13].",
+    "energia": "El mantra guía el ritmo y la mirada interior afina la atención.",
+    "detalle": {
+      "articulaciones": "Flexión y extensión de rodillas. Caderas flexionadas, más abiertas y rotadas fuera al bajar. Apoyo en antepiés.",
+      "fases": [
+        {
+          "nombre": "Abajo · Har Har",
+          "motores": "Vastos frenan y sostienen.",
+          "sinergistas": "Glúteo mayor dosifica la flexión. Oblicuos y transverso acompañan los pulsos.",
+          "contraccion": "Excéntrica al bajar, isométrica en sostén."
+        },
+        {
+          "nombre": "Arriba · Mukande",
+          "motores": "Vastos extienden rodillas.",
+          "sinergistas": "Iliopsoas puede mantener flexión y peso hacia delante.",
+          "contraccion": "Cuádriceps concéntrico. Flexores plantares isométricos."
+        }
+      ],
+      "estabilizadores": "Sóleo y gastrocnemio sostienen talones. Glúteo medio y rotadores orientan rodillas. Serrato anterior y tríceps sostienen los brazos.",
+      "elongacion": "Semitendinoso, semimembranoso y cabeza larga del bíceps femoral se alargan al elevar la pelvis.",
+      "respiracion": "Pulsa al espirar en Har Har. Toma aire entre frases.",
+      "ajustes": "Si las piernas quedan flexionadas al subir, eleva las manos sobre dos bloques firmes. Reduce el recorrido si se desvían las rodillas."
+    }
+  },
+  "Meditación con brazos asimétricos": {
+    "practica": "En postura fácil, eleva el brazo derecho vertical junto a la oreja y el izquierdo a unos 60° del suelo. Palmas al frente y pulgares hacia la base del meñique. Cierra los ojos y respira largo. Al terminar, inhala, retén brevemente mientras sacudes las manos arriba y exhala con fuerza por la boca. Haz tres ciclos y baja los brazos. En la primera retención puedes aplicar el cierre suave si lo conoces.",
+    "energia": "La tradición enfoca la atención en el triángulo inferior y la mente neutral.",
+    "detalle": {
+      "fases": [
+        {"nombre": "Elevar", "motores": "Deltoides anterior y medio.", "sinergistas": "Supraespinoso y serrato anterior colaboran en la elevación humeral y escapular.", "contraccion": "Concéntrica."},
+        {"nombre": "Sostener y bajar", "motores": "Deltoides mantiene las alturas y tríceps extiende codos.", "sinergistas": "Oponente y flexor corto del pulgar sostienen el gesto.", "contraccion": "Isométrica en el sostén y excéntrica de los elevadores al bajar."}
+      ],
+      "estabilizadores": "Serrato anterior, trapecio superior e inferior y manguito rotador coordinan escápulas. Oblicuos y cuadrado lumbar evitan la inclinación.",
+      "elongacion": "Dorsal ancho y redondo mayor se alargan, sobre todo en el brazo vertical si mantienes las costillas.",
+      "respiracion": "Deja expandir las costillas con el diafragma. Al cerrar, el abdomen impulsa cada exhalación tras una retención breve.",
+      "ajustes": "Si arqueas la zona lumbar o te inclinas por fatiga, baja los brazos, descansa y reduce la altura."
+    }
+  }
+}

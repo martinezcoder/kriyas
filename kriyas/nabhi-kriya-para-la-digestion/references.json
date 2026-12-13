@@ -1,0 +1,37 @@
+[
+  {
+    "numero": 11,
+    "autor": "Lehecka BJ, Stoffregen S, May A, et al.",
+    "titulo": "Gluteal Muscle Activation During Common Yoga Poses",
+    "nota": "Int J Sports Phys Ther. 2021;16(3):662–670. EMG glútea en el sostén de cinco posturas, entre ellas árbol y bird dog.",
+    "url": "https://ijspt.scholasticahq.com/article/22499-gluteal-muscle-activation-during-common-yoga-poses"
+  },
+  {
+    "numero": 12,
+    "autor": "Ni M, Mooney K, Balachandran A, et al.",
+    "titulo": "Core muscle function during specific yoga poses",
+    "nota": "Complement Ther Med. 2014;22(2):235–243. EMG de cinco músculos en once posturas individuales de yoga.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24731894/"
+  },
+  {
+    "numero": 13,
+    "autor": "Sakamoto ACL, Teixeira-Salmela LF, de Paula-Goulart FR, et al.",
+    "titulo": "Muscular activation patterns during active prone hip extension exercises",
+    "nota": "J Electromyogr Kinesiol. 2009;19(1):105–112. Secuencia de activación en cuatro variantes de extensión de cadera en prono.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17764974/"
+  },
+  {
+    "numero": 14,
+    "autor": "Abe T, Kusuhara N, Yoshimura N, Tomita T, Easton PA",
+    "titulo": "Differential respiratory activity of four abdominal muscles in humans",
+    "nota": "J Appl Physiol. 1996;80(4):1379–1389. EMG de recto, oblicuos y transverso durante distintas condiciones ventilatorias.",
+    "url": "https://journals.physiology.org/doi/abs/10.1152/jappl.1996.80.4.1379"
+  },
+  {
+    "numero": 15,
+    "autor": "Ludewig PM, Cook TM",
+    "titulo": "Alterations in shoulder kinematics and associated muscle activity in people with symptoms of shoulder impingement",
+    "nota": "Phys Ther. 2000;80(3):276–291. Elevación en el plano escapular con EMG de trapecio y serrato.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10696154/"
+  }
+]

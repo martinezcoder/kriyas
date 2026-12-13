@@ -1,0 +1,10 @@
+{
+  "titulo": "The Brain Doctor",
+  "archivo": "original.pdf",
+  "tipo": "PDF facilitado por el usuario",
+  "nombre_adjunto": "The_Brain_Doctor_Guia_A4.pdf",
+  "sha256": "3f8e4fa6487048914f83533ee51a565327d2bc35f8ede2be66779acac8ee09f5",
+  "paginas": 11,
+  "idioma": "es",
+  "comprobacion": "Se cotejaron las 3 láminas originales y los 48 recuadros con las fichas del documento aportado."
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "numero": 9,
+    "autor": "Ludewig PM, Cook TM",
+    "titulo": "Alterations in shoulder kinematics and associated muscle activity in people with symptoms of shoulder impingement",
+    "nota": "Phys Ther. 2000;80(3):276–291. Elevación en el plano escapular con EMG de trapecio y serrato.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10696154/"
+  },
+  {
+    "numero": 10,
+    "autor": "Ni M, Mooney K, Balachandran A, et al.",
+    "titulo": "Core muscle function during specific yoga poses",
+    "nota": "Complement Ther Med. 2014;22(2):235–243. EMG de cinco músculos en once posturas individuales de yoga.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24731894/"
+  },
+  {
+    "numero": 11,
+    "autor": "Juker D, McGill S, Kropf P, Steffen T",
+    "titulo": "Quantitative intramuscular myoelectric activity of lumbar portions of psoas and the abdominal wall during a wide variety of tasks",
+    "nota": "Med Sci Sports Exerc. 1998;30(2):301–310. Registros intramusculares durante tareas de flexión, giro y estabilización.",
+    "url": "https://libra.unine.ch/entities/publication/52090465-53f4-4cb3-83f8-81fdcbd14d42"
+  },
+  {
+    "numero": 12,
+    "autor": "Kim J, Park M",
+    "titulo": "Changes in the activity of trunk and hip extensor muscles during bridge exercises with variations in unilateral knee joint angle",
+    "nota": "J Phys Ther Sci. 2016;28(9):2532–2535. EMG bilateral con distintas posiciones de rodilla.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27799688/"
+  },
+  {
+    "numero": 13,
+    "autor": "Lehecka BJ, Stoffregen S, May A, et al.",
+    "titulo": "Gluteal Muscle Activation During Common Yoga Poses",
+    "nota": "Int J Sports Phys Ther. 2021;16(3):662–670. EMG glútea en el sostén de cinco posturas, entre ellas árbol y bird dog.",
+    "url": "https://ijspt.scholasticahq.com/article/22499-gluteal-muscle-activation-during-common-yoga-poses"
+  },
+  {
+    "numero": 14,
+    "autor": "Slater LV, Hart JM",
+    "titulo": "Muscle Activation Patterns During Different Squat Techniques",
+    "nota": "J Strength Cond Res. 2017;31(3):667–676. Registros de pierna durante fases de subida y bajada de sentadilla.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26808843/"
+  }
+]

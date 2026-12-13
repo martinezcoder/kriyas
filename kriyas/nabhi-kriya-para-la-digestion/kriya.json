@@ -1,0 +1,3031 @@
+{
+  "titulo": "Nabhi Kriya para la digestión",
+  "paginas_originales": 9,
+  "paginas_iniciales": 3,
+  "recuadros": 35,
+  "fichas": [
+    {
+      "titulo": "Postura fácil",
+      "laminas": [
+        1
+      ],
+      "tiempo": "≈ 3 min",
+      "practica": [
+        "Siéntate con las piernas cruzadas y las manos en las rodillas. Si la pelvis cae hacia atrás, eleva el asiento con una manta doblada. Deja el mentón ligeramente recogido."
+      ],
+      "energia": "El peso en los isquiones sirve de ancla mientras observas la expansión y el descenso del vientre. [3, 4]",
+      "original_anatomia": "Las caderas se flexionan y rotan hacia fuera. Los extensores del tronco sostienen la posición erguida y el diafragma participa en la inhalación. [8, 9]",
+      "anatomia": "Los erectores y los oblicuos sostienen la vertical sobre los isquiones. El diafragma desciende al inspirar y los intercostales externos ayudan a expandir las costillas. La manta permite elevar el asiento si la pelvis cae atrás.",
+      "notas": [
+        [
+          "En clase",
+          "«Deja que el asiento te sostenga y respira con amplitud cómoda.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 270,
+          "leyenda_debajo": false,
+          "paneles": [
+            {
+              "pose": "nabhi-kriya-para-la-digestion-01",
+              "fase": "01 · Postura fácil",
+              "musculos": [
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      49.0,
+                      70.0,
+                      48.0,
+                      38.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    60,
+                    37
+                  ]
+                },
+                {
+                  "musculo": "Diafragma",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      37.0,
+                      54.0,
+                      55.0,
+                      54.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    32,
+                    68
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      56.0,
+                      61.0,
+                      61.0,
+                      71.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    72,
+                    82
+                  ]
+                }
+              ],
+              "laminas": [
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Adi Mantra y Mangala Charan Mantra",
+      "laminas": [
+        2
+      ],
+      "tiempo": "≈ 3 min con el gesto de apertura",
+      "practica": [
+        "Une las palmas al esternón. Canta Ong Namo Guru Dev Namo y después Aad Guray Nameh, Jugaad Guray Nameh, Sat Guray Nameh, Siri Guru Devay Nameh. Al terminar, inhala, aplica suavemente el cierre de raíz si lo conoces y suéltalo al exhalar."
+      ],
+      "energia": "El Adi Mantra abre la práctica. El Mangala Charan Mantra se asocia con guía y protección en la tradición. [3]",
+      "original_anatomia": "La presión ligera entre las palmas activa la musculatura de manos y antebrazos. En el canto, la salida gradual del aire sostiene la voz. [8, 9]",
+      "anatomia": "El pectoral mayor aproxima los brazos y el bíceps sostiene la flexión de codo; los flexores de dedos y muñeca regulan la presión de las palmas. Durante el canto, la salida de aire es gradual y el abdomen puede acompañar el final de las frases.",
+      "notas": [
+        [
+          "En clase",
+          "«Junta las palmas con poca presión y deja que el aire sostenga el canto.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 270,
+          "leyenda_debajo": false,
+          "paneles": [
+            {
+              "pose": "nabhi-kriya-para-la-digestion-02",
+              "fase": "02 · Palmas al esternón",
+              "musculos": [
+                {
+                  "musculo": "Pectoral mayor",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      51.0,
+                      42.0,
+                      66.0,
+                      41.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    70,
+                    24
+                  ]
+                },
+                {
+                  "musculo": "Bíceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      72.0,
+                      46.0,
+                      77.0,
+                      59.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    86,
+                    36
+                  ]
+                },
+                {
+                  "musculo": "Flexores de la muñeca y los dedos",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      70.0,
+                      60.0,
+                      56.0,
+                      54.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    76,
+                    73
+                  ]
+                }
+              ],
+              "laminas": [
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Círculos sufíes",
+      "laminas": [
+        3,
+        4
+      ],
+      "tiempo": "≈ 2 min · cambia de sentido",
+      "practica": [
+        "Sujeta las rodillas. Inhala al desplazar el torso hacia delante. Rodea un costado y exhala al pasar atrás, recogiendo el abdomen. Continúa por el otro costado e invierte el giro a mitad."
+      ],
+      "energia": "El recorrido circular mantiene la atención en el vientre y en cómo cambia su tono con cada fase.",
+      "original_anatomia": "El movimiento combina inclinación de pelvis, flexión, extensión e inclinación lateral del tronco. Los oblicuos y la musculatura de la espalda guían el recorrido. [8, 9]",
+      "anatomia": "En A, la pelvis gira hacia delante y colaboran los erectores. En B, recto y oblicuos acompañan el retorno, y los extensores se alargan. En los tramos laterales ambos costados alternan acción y freno. Reducir el círculo ayuda a repartirlo entre caderas y tronco.",
+      "notas": [
+        [
+          "En clase",
+          "«Guía el círculo desde el asiento y exhala al pasar atrás.»"
+        ],
+        [
+          "Al terminar",
+          "Vuelve al centro e inhala. Si ya practicas mulbandh, aplícalo suavemente y suéltalo al exhalar."
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 197,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "nabhi-kriya-para-la-digestion-03",
+              "fase": "03 · A · El torso avanza",
+              "musculos": [
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      26.0,
+                      68.0,
+                      53.0,
+                      29.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    50,
+                    32
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      47.0,
+                      58.0,
+                      36.0,
+                      72.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    54,
+                    81
+                  ]
+                },
+                {
+                  "musculo": "Diafragma",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      59.0,
+                      45.0,
+                      57.0,
+                      58.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    69,
+                    34
+                  ]
+                }
+              ],
+              "laminas": [
+                3
+              ]
+            },
+            {
+              "pose": "nabhi-kriya-para-la-digestion-04",
+              "fase": "04 · B · El torso retrocede",
+              "musculos": [
+                {
+                  "musculo": "Recto abdominal",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      25.0,
+                      53.0,
+                      19.0,
+                      74.0,
+                      8.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    33,
+                    46
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      14.0,
+                      48.0,
+                      16.0,
+                      70.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    28,
+                    75
+                  ]
+                },
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      9.0,
+                      47.0,
+                      19.0,
+                      71.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    14,
+                    36
+                  ]
+                }
+              ],
+              "laminas": [
+                4
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Flexiones espinales con manos en hombros",
+      "laminas": [
+        5,
+        6
+      ],
+      "tiempo": "≈ 2 min",
+      "practica": [
+        "Coloca los pulgares detrás de los hombros. Inhala, separa los codos y eleva el esternón con la nuca larga. Exhala, acerca los codos, redondea la espalda y lleva el mentón hacia el pecho. Para volver a la fase A, inhala y sube los codos trazando un arco hacia atrás. Puedes pensar Sat al inhalar y Nam al exhalar."
+      ],
+      "energia": "Sat Nam ofrece una referencia mental mientras alternas expansión del pecho y recogimiento. [3]",
+      "original_anatomia": "La columna alterna extensión y flexión. Las escápulas acompañan la apertura de los codos y los abdominales colaboran al redondear. [8, 9]",
+      "anatomia": "En A, erectores torácicos abren el pecho, el deltoides posterior separa los codos y el trapecio medio aproxima las escápulas. En B, los abdominales redondean la espalda, el pectoral aproxima los brazos y el serrato acompaña la separación de las escápulas.",
+      "notas": [
+        [
+          "En clase",
+          "«Inhala y abre los codos; exhala y redondea desde la pelvis.»"
+        ],
+        [
+          "Al terminar",
+          "Vuelve al centro e inhala. Si ya practicas mulbandh, aplícalo suavemente y suéltalo al exhalar."
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 197,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "nabhi-kriya-para-la-digestion-05",
+              "fase": "05 · A · Abre los codos",
+              "musculos": [
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      50.0,
+                      72.0,
+                      49.0,
+                      37.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    62,
+                    70
+                  ]
+                },
+                {
+                  "musculo": "Deltoides posterior",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      66.0,
+                      39.0,
+                      74.0,
+                      44.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    81,
+                    24
+                  ]
+                },
+                {
+                  "musculo": "Trapecio medio",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      50.0,
+                      40.0,
+                      66.0,
+                      39.0,
+                      5.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    44,
+                    24
+                  ]
+                },
+                {
+                  "musculo": "Pectoral mayor",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      53.0,
+                      44.0,
+                      70.0,
+                      48.0,
+                      6.0
+                    ]
+                  ],
+                  "marca": [
+                    84,
+                    48
+                  ]
+                }
+              ],
+              "laminas": [
+                5
+              ]
+            },
+            {
+              "pose": "nabhi-kriya-para-la-digestion-06",
+              "fase": "06 · B · Reúne los codos",
+              "musculos": [
+                {
+                  "musculo": "Recto abdominal",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      48.0,
+                      58.0,
+                      37.0,
+                      73.0,
+                      8.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    56,
+                    82
+                  ]
+                },
+                {
+                  "musculo": "Pectoral mayor",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      46.0,
+                      43.0,
+                      57.0,
+                      51.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    62,
+                    30
+                  ]
+                },
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      19.0,
+                      42.0,
+                      12.0,
+                      70.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    26,
+                    39
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      33.0,
+                      46.0,
+                      30.0,
+                      56.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    32,
+                    74
+                  ]
+                }
+              ],
+              "laminas": [
+                6
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Mesa y extensión contralateral",
+      "laminas": [
+        7,
+        8,
+        9
+      ],
+      "tiempo": "≈ 2 min · alterna los lados",
+      "practica": [
+        "Con manos bajo hombros y rodillas bajo caderas, inhala con Sat mental y extiende un brazo y la pierna contraria. Exhala con Nam mental y aproxima codo y rodilla bajo el tronco. Inhala con Sat para alargar de nuevo. Exhala con Nam al apoyar y cambia de lado."
+      ],
+      "energia": "Mantén una respiración enérgica y fluida al ritmo de Sat Nam. Con la exhalación, recoge el vientre.",
+      "original_anatomia": "Los oblicuos y los estabilizadores de la cadera ayudan a limitar el giro de la pelvis. El serrato anterior contribuye al soporte del hombro de apoyo. [8, 9]",
+      "anatomia": "En mesa, serrato y tríceps sostienen los apoyos. Al alargar, glúteo mayor e isquiotibiales extienden la cadera y el deltoides anterior eleva el brazo contrario. Al recoger, iliopsoas y abdominales acercan codo y rodilla. Evita que la pelvis gire o que el gesto se concentre en la zona lumbar.",
+      "notas": [
+        [
+          "En clase",
+          "«Extiende lejos al inhalar y reúne codo y rodilla al exhalar.»"
+        ],
+        [
+          "EMG relacionada",
+          "Lehecka et al. registraron glúteo mayor y medio en la extensión contralateral sostenida de bird dog. El acercamiento de codo y rodilla de esta ficha se interpreta por biomecánica. [11]"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 164,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "nabhi-kriya-para-la-digestion-07",
+              "fase": "07 · Mesa · Cuatro apoyos",
+              "musculos": [
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      67.0,
+                      39.0,
+                      63.0,
+                      52.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    76,
+                    28
+                  ]
+                },
+                {
+                  "musculo": "Tríceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      72.0,
+                      43.0,
+                      74.0,
+                      62.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    86,
+                    68
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      52.0,
+                      49.0,
+                      42.0,
+                      52.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    58,
+                    34
+                  ]
+                }
+              ],
+              "laminas": [
+                7
+              ]
+            },
+            {
+              "pose": "nabhi-kriya-para-la-digestion-08",
+              "fase": "08 · A / Extensión cruzada",
+              "musculos": [
+                {
+                  "musculo": "Glúteo mayor",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      38.0,
+                      35.0,
+                      43.0,
+                      45.0,
+                      10.0
+                    ]
+                  ],
+                  "marca": [
+                    52,
+                    23
+                  ]
+                },
+                {
+                  "musculo": "Isquiotibiales",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      31.0,
+                      43.0,
+                      16.0,
+                      38.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    36,
+                    56
+                  ]
+                },
+                {
+                  "musculo": "Deltoides anterior",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      61.0,
+                      35.0,
+                      72.0,
+                      38.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    78,
+                    20
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      62.0,
+                      42.0,
+                      65.0,
+                      51.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    76,
+                    62
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      51.0,
+                      46.0,
+                      45.0,
+                      51.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    49,
+                    72
+                  ]
+                }
+              ],
+              "laminas": [
+                8
+              ]
+            },
+            {
+              "pose": "nabhi-kriya-para-la-digestion-09",
+              "fase": "09 · B / Codo y rodilla",
+              "musculos": [
+                {
+                  "musculo": "Iliopsoas",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      34.0,
+                      39.0,
+                      41.0,
+                      54.0,
+                      8.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    50,
+                    62
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      55.0,
+                      26.0,
+                      49.0,
+                      39.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    63,
+                    16
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      65.0,
+                      30.0,
+                      62.0,
+                      44.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    76,
+                    53
+                  ]
+                },
+                {
+                  "musculo": "Bíceps braquial",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      69.0,
+                      42.0,
+                      60.0,
+                      50.0,
+                      6.0
+                    ]
+                  ],
+                  "marca": [
+                    76,
+                    29
+                  ]
+                }
+              ],
+              "laminas": [
+                9
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Torsión en mesa",
+      "laminas": [
+        10,
+        11,
+        12
+      ],
+      "tiempo": "≈ 1 min · un lado y después el otro",
+      "practica": [
+        "En mesa, inhala, abre el pecho y eleva el brazo izquierdo. Exhala y lleva ese brazo por debajo del pecho con el codo flexionado. Mantén la palma derecha en el suelo y el brazo derecho recto. Conserva ambas rodillas apoyadas y la cabeza elevada. Completa primero este lado. Vuelve a mesa y repite abriendo el brazo derecho, con el izquierdo como apoyo."
+      ],
+      "energia": "Deja que el giro siga a la respiración. Percibe qué costado se abre y qué apoyos siguen firmes.",
+      "original_anatomia": "La rotación se reparte en la columna torácica. Oblicuos y músculos escapulares colaboran para girar con la pelvis relativamente estable. [8, 9]",
+      "anatomia": "Al abrir, los oblicuos producen rotación torácica y el deltoides posterior contribuye al gesto de brazo. Al pasarlo debajo, el otro brazo mantiene el apoyo con tríceps y serrato; los glúteos medios limitan el giro pélvico. Mantén ambas rodillas abajo y ajusta la rotación a un rango cómodo.",
+      "notas": [
+        [
+          "En clase",
+          "«Gira desde las costillas y mantén firmes las dos rodillas.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 164,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "nabhi-kriya-para-la-digestion-10",
+              "fase": "10 · A · Apertura torácica",
+              "musculos": [
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      59.0,
+                      55.0,
+                      51.0,
+                      62.0,
+                      9.0
+                    ]
+                  ],
+                  "marca": [
+                    68,
+                    74
+                  ]
+                },
+                {
+                  "musculo": "Deltoides posterior",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      67.0,
+                      48.0,
+                      64.0,
+                      37.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    76,
+                    26
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      72.0,
+                      57.0,
+                      75.0,
+                      62.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    84,
+                    42
+                  ]
+                },
+                {
+                  "musculo": "Tríceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      79.0,
+                      56.0,
+                      78.0,
+                      74.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    92,
+                    81
+                  ]
+                }
+              ],
+              "laminas": [
+                10
+              ]
+            },
+            {
+              "pose": "nabhi-kriya-para-la-digestion-11",
+              "fase": "11 · B · Pasa el brazo izquierdo",
+              "musculos": [
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      42.0,
+                      27.0,
+                      55.0,
+                      31.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    60,
+                    12
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      20.0,
+                      25.0,
+                      24.0,
+                      37.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    33,
+                    14
+                  ]
+                },
+                {
+                  "musculo": "Tríceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      22.0,
+                      38.0,
+                      18.0,
+                      66.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    33,
+                    68
+                  ]
+                },
+                {
+                  "musculo": "Glúteo medio",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      64.0,
+                      19.0,
+                      66.0,
+                      33.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    78,
+                    42
+                  ]
+                }
+              ],
+              "laminas": [
+                11
+              ]
+            },
+            {
+              "pose": "nabhi-kriya-para-la-digestion-12",
+              "fase": "12 · B · Pasa el brazo derecho",
+              "musculos": [
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      57.0,
+                      26.0,
+                      44.0,
+                      31.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    62,
+                    12
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      79.0,
+                      25.0,
+                      76.0,
+                      36.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    88,
+                    14
+                  ]
+                },
+                {
+                  "musculo": "Tríceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      78.0,
+                      38.0,
+                      82.0,
+                      66.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    91,
+                    35
+                  ]
+                },
+                {
+                  "musculo": "Glúteo medio",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      35.0,
+                      19.0,
+                      33.0,
+                      33.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    47,
+                    42
+                  ]
+                }
+              ],
+              "laminas": [
+                12
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Ciclo de vaca, perro y bebé",
+      "laminas": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "tiempo": "Dos respiraciones en bebé y ≈ 1 min 30 s de ciclos",
+      "practica": [
+        "Descansa primero en bebé. Inhala en vaca (A), exhala en perro boca abajo (B), inhala al volver a vaca (C) y exhala en bebé (D). Repite. Al terminar, inhala en vaca, aplica mulbandh y exhala al entrar en Adho Mukha Svanasana. Quédate unas respiraciones."
+      ],
+      "energia": "La repetición acompasada une movimiento y atención. En bebé, siente el aire en los costados y la espalda.",
+      "original_anatomia": "Vaca moviliza la columna en extensión. Perro boca abajo carga manos y hombros con las caderas flexionadas. En bebé se flexionan las caderas y las rodillas. [8, 9]",
+      "anatomia": "En vaca los erectores acompañan la extensión; en perro se suman el sostén de serrato y tríceps, y la elongación posterior de piernas. En bebé la flexión de caderas y rodillas descarga los brazos y alarga glúteos, vastos y espalda. La inhalación abre en A y C; la exhalación acompaña B y D.",
+      "notas": [
+        [
+          "En clase",
+          "«Abre en vaca, empuja en perro y vuelve a recibir el peso en bebé.»"
+        ],
+        [
+          "EMG relacionada",
+          "Ni et al. midieron recto abdominal superior e inferior, oblicuo externo, longísimo torácico y glúteo mayor en posturas individuales, incluido perro boca abajo sostenido. Aquí también se interpreta la transición desde vaca. [12]"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Las apariciones repetidas de una misma postura comparten mapa.",
+          "alto": 164,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "nabhi-kriya-para-la-digestion-13",
+              "fase": "13 y 17 · Bebé",
+              "musculos": [
+                {
+                  "musculo": "Glúteo mayor",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      16.0,
+                      34.0,
+                      27.0,
+                      46.0,
+                      12.0
+                    ]
+                  ],
+                  "marca": [
+                    8,
+                    54
+                  ]
+                },
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      22.0,
+                      19.0,
+                      38.0,
+                      26.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    41,
+                    6
+                  ]
+                },
+                {
+                  "musculo": "Vastos del cuádriceps",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      29.0,
+                      70.0,
+                      41.0,
+                      70.0,
+                      8.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    48,
+                    86
+                  ]
+                },
+                {
+                  "musculo": "Diafragma",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      39.0,
+                      47.0,
+                      47.0,
+                      51.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    54,
+                    32
+                  ]
+                }
+              ],
+              "laminas": [
+                13,
+                17
+              ]
+            },
+            {
+              "pose": "nabhi-kriya-para-la-digestion-14",
+              "fase": "14 y 16 · Vaca",
+              "musculos": [
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      49.0,
+                      42.0,
+                      71.0,
+                      42.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    71,
+                    25
+                  ]
+                },
+                {
+                  "musculo": "Multífidos",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      46.0,
+                      48.0,
+                      58.0,
+                      48.0,
+                      5.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    65,
+                    64
+                  ]
+                },
+                {
+                  "musculo": "Tríceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      77.0,
+                      38.0,
+                      78.0,
+                      60.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    88,
+                    32
+                  ]
+                }
+              ],
+              "laminas": [
+                14,
+                16
+              ]
+            },
+            {
+              "pose": "nabhi-kriya-para-la-digestion-15",
+              "fase": "15 y 18 · Perro boca abajo",
+              "musculos": [
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      46.0,
+                      34.0,
+                      53.0,
+                      46.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    60,
+                    23
+                  ]
+                },
+                {
+                  "musculo": "Tríceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      55.0,
+                      47.0,
+                      67.0,
+                      64.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    72,
+                    38
+                  ]
+                },
+                {
+                  "musculo": "Isquiotibiales",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      28.0,
+                      17.0,
+                      19.0,
+                      43.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    34,
+                    13
+                  ]
+                },
+                {
+                  "musculo": "Gastrocnemio",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      17.0,
+                      51.0,
+                      12.0,
+                      71.0,
+                      6.0
+                    ]
+                  ],
+                  "marca": [
+                    26,
+                    44
+                  ]
+                }
+              ],
+              "laminas": [
+                15,
+                18
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Perro en torsión y vuelta al centro",
+      "laminas": [
+        19,
+        20,
+        21
+      ],
+      "tiempo": "Tres respiraciones profundas por pase · dos pases por lado",
+      "practica": [
+        "Desde perro boca abajo, lleva la mano derecha al tobillo izquierdo. Haz tres respiraciones profundas y vuelve al centro. Repite con la mano izquierda al tobillo derecho. Alterna una vez más. Puedes sujetar la pierna más arriba. Al acabar, apoya las dos manos e inhala y exhala en Adho Mukha Svanasana. Después baja las rodillas para pasar a la pinza."
+      ],
+      "energia": "La mirada y el aliento ayudan a sostener la atención al pasar de dos manos a una. Regresa al centro entre lados.",
+      "original_anatomia": "Hombros y muñecas reciben carga. El perro combina flexión de cadera y dorsiflexión de tobillo según la altura de los talones. En el giro, aumenta la demanda de estabilidad del tronco. [8, 9]",
+      "anatomia": "Los oblicuos asisten al giro mientras serrato, manguito y tríceps sostienen el brazo que queda en el suelo. Isquiotibiales y gastrocnemio ganan longitud según la extensión de rodillas y la posición del talón. Al volver a dos manos se redistribuye la carga.",
+      "notas": [
+        [
+          "En clase",
+          "«Presiona con la mano de apoyo y vuelve al centro entre lados.»"
+        ],
+        [
+          "EMG relacionada",
+          "Ni et al. registraron actividad de recto abdominal, oblicuo externo, longísimo torácico y glúteo mayor en perro con dos manos. El paso a una mano y el giro de esta ficha se interpretan por biomecánica. [12]"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 164,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "nabhi-kriya-para-la-digestion-19",
+              "fase": "19 · A / Mano derecha",
+              "musculos": [
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      48.0,
+                      39.0,
+                      53.0,
+                      29.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    62,
+                    17
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      30.0,
+                      59.0,
+                      35.0,
+                      46.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    46,
+                    68
+                  ]
+                },
+                {
+                  "musculo": "Tríceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      29.0,
+                      58.0,
+                      21.0,
+                      75.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    11,
+                    80
+                  ]
+                },
+                {
+                  "musculo": "Isquiotibiales",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      71.0,
+                      25.0,
+                      80.0,
+                      48.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    86,
+                    20
+                  ]
+                }
+              ],
+              "laminas": [
+                19
+              ]
+            },
+            {
+              "pose": "nabhi-kriya-para-la-digestion-20",
+              "fase": "20 · B / Mano izquierda",
+              "musculos": [
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      52.0,
+                      39.0,
+                      47.0,
+                      29.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    60,
+                    17
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      69.0,
+                      59.0,
+                      64.0,
+                      46.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    78,
+                    36
+                  ]
+                },
+                {
+                  "musculo": "Tríceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      70.0,
+                      58.0,
+                      79.0,
+                      75.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    88,
+                    82
+                  ]
+                },
+                {
+                  "musculo": "Isquiotibiales",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      28.0,
+                      25.0,
+                      20.0,
+                      48.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    35,
+                    20
+                  ]
+                }
+              ],
+              "laminas": [
+                20
+              ]
+            },
+            {
+              "pose": "nabhi-kriya-para-la-digestion-21",
+              "fase": "21 · De nuevo a dos manos",
+              "musculos": [
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      47.0,
+                      34.0,
+                      54.0,
+                      46.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    62,
+                    23
+                  ]
+                },
+                {
+                  "musculo": "Tríceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      54.0,
+                      48.0,
+                      65.0,
+                      65.0,
+                      6.0
+                    ]
+                  ],
+                  "marca": [
+                    70,
+                    40
+                  ]
+                },
+                {
+                  "musculo": "Isquiotibiales",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      28.0,
+                      15.0,
+                      19.0,
+                      43.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    34,
+                    12
+                  ]
+                },
+                {
+                  "musculo": "Gastrocnemio",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      17.0,
+                      50.0,
+                      11.0,
+                      73.0,
+                      6.0
+                    ]
+                  ],
+                  "marca": [
+                    25,
+                    44
+                  ]
+                }
+              ],
+              "laminas": [
+                21
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Pinza sentada",
+      "laminas": [
+        22,
+        23
+      ],
+      "tiempo": "≈ 1 min 20 s",
+      "practica": [
+        "Estira ambas piernas. Sujeta los dedos gordos, los tobillos o una cinta. Inhala y alarga la columna. Exhala e inclínate desde las caderas. Inhala al volver arriba y aplica suavemente el cierre de raíz si ya lo practicas. Suelta y observa unas respiraciones sentado."
+      ],
+      "energia": "El cambio de altura del torso ofrece una transición entre el calentamiento activo y la atención al ombligo.",
+      "original_anatomia": "La flexión de cadera con rodillas extendidas alarga los isquiotibiales. Flexionar un poco las rodillas reduce esa tensión si te cuesta mantener la espalda larga. [8, 9]",
+      "anatomia": "En A, los erectores organizan la vertical y el cuádriceps sostiene las rodillas. En B, la gravedad asiste la flexión y los extensores de cadera pueden frenar el descenso mientras se alargan. Al inhalar y volver arriba, los erectores y extensores de cadera colaboran con el regreso.",
+      "notas": [
+        [
+          "En clase",
+          "«Gira sobre los isquiones sin tirar de los pies.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 197,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "nabhi-kriya-para-la-digestion-22",
+              "fase": "22 · A · Crece al inhalar",
+              "musculos": [
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      16.0,
+                      70.0,
+                      16.0,
+                      32.0,
+                      6.0
+                    ]
+                  ],
+                  "marca": [
+                    27,
+                    34
+                  ]
+                },
+                {
+                  "musculo": "Glúteo mayor",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      13.0,
+                      80.0,
+                      21.0,
+                      91.0,
+                      10.0
+                    ]
+                  ],
+                  "marca": [
+                    28,
+                    68
+                  ]
+                },
+                {
+                  "musculo": "Cuádriceps",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      32.0,
+                      87.0,
+                      63.0,
+                      90.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    58,
+                    72
+                  ]
+                }
+              ],
+              "laminas": [
+                22
+              ]
+            },
+            {
+              "pose": "nabhi-kriya-para-la-digestion-23",
+              "fase": "23 · B · Inclínate al exhalar",
+              "musculos": [
+                {
+                  "musculo": "Isquiotibiales",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      19.0,
+                      89.0,
+                      60.0,
+                      90.0,
+                      9.0
+                    ]
+                  ],
+                  "marca": [
+                    50,
+                    72
+                  ]
+                },
+                {
+                  "musculo": "Glúteo mayor",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      12.0,
+                      73.0,
+                      17.0,
+                      88.0,
+                      12.0
+                    ]
+                  ],
+                  "marca": [
+                    26,
+                    64
+                  ]
+                },
+                {
+                  "musculo": "Gastrocnemio",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      64.0,
+                      92.0,
+                      83.0,
+                      92.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    84,
+                    75
+                  ]
+                },
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      13.0,
+                      62.0,
+                      34.0,
+                      34.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    34,
+                    31
+                  ]
+                }
+              ],
+              "laminas": [
+                23
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Kriya 01 · Langosta",
+      "laminas": [
+        24,
+        25
+      ],
+      "tiempo": "≈ 1 min 25 s",
+      "practica": [
+        "Túmbate boca abajo y apoya la frente o la barbilla en el suelo. Coloca los puños bajo la pelvis, hacia dentro de los huesos de las caderas. Como variante, deja las manos a los lados del cuerpo, con las palmas hacia abajo. Eleva las dos piernas rectas y conserva el apoyo de la cabeza. Respira lento y profundo. Al final, inhala, aplica suavemente el cierre de raíz si lo practicas y baja al exhalar."
+      ],
+      "energia": "La presión de los puños y el movimiento de la respiración llevan la atención al punto del ombligo. [1, 3]",
+      "original_anatomia": "El glúteo mayor y los isquiotibiales contribuyen a extender las caderas. Mantener las rodillas largas y la pelvis estable ayuda a repartir el esfuerzo. Eleva solo hasta donde puedas respirar sin comprimir la zona lumbar. [8, 9]",
+      "anatomia": "Glúteo mayor e isquiotibiales elevan y sostienen las piernas juntas contra gravedad; el cuádriceps mantiene rodillas largas. Los extensores vertebrales ayudan a sostener la espalda y el suelo recibe el peso de la cabeza y el pecho. Exhala y baja con control, manteniendo el recorrido pequeño.",
+      "notas": [
+        [
+          "En clase",
+          "«Alarga las piernas hacia atrás y eleva solo lo que te permita respirar.»"
+        ],
+        [
+          "EMG relacionada",
+          "Sakamoto et al. registraron el inicio de la actividad de glúteo mayor, semitendinoso y erectores en extensiones de cadera terapéuticas, incluida una con rodilla extendida. La langosta eleva ambas piernas. [13]"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "La fase B muestra la alternativa de brazos al lado y la variante de puños bajo la pelvis.",
+          "alto": 164,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "nabhi-kriya-para-la-digestion-24",
+              "fase": "24 · A · Preparación boca abajo",
+              "musculos": [
+                {
+                  "musculo": "Diafragma",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      30.0,
+                      46.0,
+                      38.0,
+                      59.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    45,
+                    36
+                  ]
+                },
+                {
+                  "musculo": "Intercostales externos",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      24.0,
+                      42.0,
+                      32.0,
+                      51.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    14,
+                    60
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      36.0,
+                      56.0,
+                      44.0,
+                      67.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    53,
+                    78
+                  ]
+                }
+              ],
+              "laminas": [
+                24
+              ]
+            },
+            {
+              "pose": "nabhi-kriya-para-la-digestion-25",
+              "fase": "25 · B · Eleva las dos piernas",
+              "musculos": [
+                {
+                  "musculo": "Glúteo mayor",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      50.0,
+                      49.0,
+                      61.0,
+                      54.0,
+                      13.0
+                    ]
+                  ],
+                  "marca": [
+                    68,
+                    68
+                  ]
+                },
+                {
+                  "musculo": "Isquiotibiales",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      62.0,
+                      56.0,
+                      77.0,
+                      42.0,
+                      10.0
+                    ]
+                  ],
+                  "marca": [
+                    56,
+                    34
+                  ]
+                },
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      28.0,
+                      38.0,
+                      43.0,
+                      43.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    22,
+                    54
+                  ]
+                },
+                {
+                  "musculo": "Cuádriceps",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      64.0,
+                      44.0,
+                      78.0,
+                      30.0,
+                      8.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    82,
+                    20
+                  ]
+                }
+              ],
+              "laminas": [
+                25
+              ]
+            },
+            {
+              "pose": "nabhi-kriya-para-la-digestion-25v",
+              "fase": "25 · B / Puños bajo la pelvis",
+              "musculos": [
+                {
+                  "musculo": "Glúteo mayor",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      49,
+                      56,
+                      60,
+                      55,
+                      12
+                    ]
+                  ],
+                  "marca": [
+                    70,
+                    44
+                  ]
+                },
+                {
+                  "musculo": "Isquiotibiales",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      61,
+                      61,
+                      79,
+                      47,
+                      10
+                    ]
+                  ],
+                  "marca": [
+                    85,
+                    42
+                  ]
+                },
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      23,
+                      34,
+                      44,
+                      43,
+                      9
+                    ]
+                  ],
+                  "marca": [
+                    48,
+                    26
+                  ]
+                },
+                {
+                  "musculo": "Cuádriceps",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      60,
+                      43,
+                      76,
+                      37,
+                      8
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    83,
+                    28
+                  ]
+                }
+              ],
+              "laminas": [
+                25
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Descanso boca abajo",
+      "laminas": [
+        26
+      ],
+      "tiempo": "≈ 1 min",
+      "practica": [
+        "Apoya las piernas, deja los brazos cómodos y gira la cabeza a un lado. Quédate así hasta recuperar una respiración tranquila."
+      ],
+      "energia": "Observa el contraste entre la elevación de las piernas y el peso del cuerpo en la esterilla.",
+      "original_anatomia": "Al apoyar las piernas desciende la demanda de los extensores de cadera. Deja que el movimiento de las costillas y el abdomen se vuelva más suave. [8, 9]",
+      "anatomia": "El diafragma y los intercostales externos siguen interviniendo al inspirar. Al liberar la pelvis y los brazos, el suelo asume el sostén. Si el giro cervical incomoda, ajusta la cabeza sin presionar la mandíbula.",
+      "notas": [
+        [
+          "En clase",
+          "«Suelta piernas y brazos y deja que se ordene el aliento.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 270,
+          "leyenda_debajo": false,
+          "paneles": [
+            {
+              "pose": "nabhi-kriya-para-la-digestion-26",
+              "fase": "26 · Reposo con mejilla apoyada",
+              "musculos": [
+                {
+                  "musculo": "Diafragma",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      65.0,
+                      40.0,
+                      61.0,
+                      53.0,
+                      8.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    74,
+                    30
+                  ]
+                },
+                {
+                  "musculo": "Intercostales externos",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      77.0,
+                      43.0,
+                      68.0,
+                      54.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    86,
+                    64
+                  ]
+                }
+              ],
+              "laminas": [
+                26
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Kriya 02 · Roca y respiración de fuego",
+      "laminas": [
+        27,
+        28
+      ],
+      "tiempo": "≈ 2 min de respiración",
+      "practica": [
+        "Siéntate en los talones y usa una manta bajo las rodillas si hace falta. En cada mano, reúne las cinco yemas en un mismo punto. Lleva ambos grupos de yemas al ombligo y presiona con suavidad. Inclínate y apoya la frente. Respira por la nariz con un ritmo regular, recogiendo el abdomen en cada exhalación. Si estás aprendiendo, reduce el ritmo o mantén un aliento nasal cómodo. Termina con una inhalación, exhala y aplica brevemente mulbandh si ya lo practicas."
+      ],
+      "energia": "El bombeo rítmico orienta la atención al centro del ombligo. La tradición llama agni praan a este aliento. [1, 3, 4]",
+      "original_anatomia": "En la exhalación activa participa la pared abdominal. Al ceder la contracción, el diafragma vuelve a participar en la entrada de aire. Mantén la garganta libre y evita forzar el ritmo. [9, 10]",
+      "anatomia": "En roca, flexores de dedos y músculos de la mano reúnen las yemas con poca presión. En la exhalación rápida, transverso y oblicuos recogen el abdomen. Al dejar ceder ese esfuerzo, el diafragma participa al volver a tomar aire. Mantén la frente apoyada y la garganta suave.",
+      "notas": [
+        [
+          "En clase",
+          "«Recoge el abdomen al soltar el aire y deja que vuelva al ceder.»"
+        ],
+        [
+          "EMG relacionada",
+          "Abe et al. registraron recto, oblicuos y transverso durante respiración tranquila y ventilación estimulada. La coordinación del pranayama de esta ficha se interpreta por biomecánica. [14]"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 164,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "nabhi-kriya-para-la-digestion-27",
+              "fase": "27 · Roca y yemas al ombligo",
+              "musculos": [
+                {
+                  "musculo": "Flexores de la muñeca y los dedos",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      19.0,
+                      63.0,
+                      21.0,
+                      67.0,
+                      4.0
+                    ],
+                    [
+                      25.0,
+                      64.0,
+                      25.0,
+                      69.0,
+                      4.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    33,
+                    81
+                  ]
+                },
+                {
+                  "musculo": "Bíceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      11.0,
+                      54.0,
+                      14.0,
+                      59.0,
+                      5.0
+                    ]
+                  ],
+                  "marca": [
+                    34,
+                    58
+                  ]
+                },
+                {
+                  "musculo": "Erectores espinales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      19.0,
+                      40.0,
+                      21.0,
+                      61.0,
+                      5.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    31,
+                    34
+                  ]
+                }
+              ],
+              "laminas": [
+                27
+              ]
+            },
+            {
+              "pose": "nabhi-kriya-para-la-digestion-28",
+              "fase": "28 · B · Exhalación de fuego",
+              "musculos": [
+                {
+                  "musculo": "Transverso abdominal",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      34.0,
+                      48.0,
+                      40.0,
+                      58.0,
+                      8.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    48,
+                    36
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      27.0,
+                      42.0,
+                      32.0,
+                      52.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    16,
+                    61
+                  ]
+                },
+                {
+                  "musculo": "Flexores largos de los dedos",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      26.0,
+                      51.0,
+                      33.0,
+                      52.0,
+                      5.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    42,
+                    68
+                  ]
+                }
+              ],
+              "laminas": [
+                28
+              ]
+            },
+            {
+              "pose": "nabhi-kriya-para-la-digestion-28i",
+              "fase": "28 · B · Entrada de aire",
+              "musculos": [
+                {
+                  "musculo": "Diafragma",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      36.0,
+                      49.0,
+                      48.0,
+                      54.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    53,
+                    34
+                  ]
+                },
+                {
+                  "musculo": "Intercostales externos",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      49.0,
+                      45.0,
+                      58.0,
+                      49.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    66,
+                    63
+                  ]
+                },
+                {
+                  "musculo": "Flexores largos de los dedos",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      25.0,
+                      52.0,
+                      32.0,
+                      53.0,
+                      5.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    42,
+                    68
+                  ]
+                }
+              ],
+              "laminas": [
+                28
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Kriya 03 · Serpiente y respiración nasal",
+      "laminas": [
+        29,
+        30
+      ],
+      "tiempo": "≈ 2 min de siseo + ≈ 1 min 25 s por la nariz",
+      "practica": [
+        "Con la frente apoyada y las yemas en el ombligo, inhala por la nariz. Exhala por la boca haciendo un siseo suave, con la lengua junto a los dientes superiores. Después respira lento y profundo solo por la nariz. Para terminar, inhala, aplica mulbandh si lo conoces, exhala y vuelve a roca, con la cabeza subiendo al final."
+      ],
+      "energia": "El siseo hace audible la salida del aire. Cuando vuelves al aliento nasal, conserva el mismo punto de atención sin el apoyo del sonido. [1]",
+      "original_anatomia": "La lengua y los dientes estrechan el paso del aire y producen el siseo. El diafragma y los intercostales participan en las inhalaciones de ambas fases. [9]",
+      "anatomia": "En el siseo, la lengua mantiene un canal de aire junto a los dientes; la pared abdominal puede acompañar una espiración sostenida. En ambas inspiraciones, diafragma e intercostales expanden la caja torácica. El paso a respiración nasal lenta requiere un esfuerzo abdominal menor.",
+      "notas": [
+        [
+          "En clase",
+          "«Haz un siseo suave y luego conserva el mismo apoyo al respirar por la nariz.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 197,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "nabhi-kriya-para-la-digestion-29",
+              "fase": "29 · Aliento de serpiente · Siseo",
+              "musculos": [
+                {
+                  "musculo": "Geniogloso",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      82.0,
+                      76.0,
+                      87.0,
+                      78.0,
+                      4.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    70,
+                    91
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      30.0,
+                      43.0,
+                      36.0,
+                      53.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    44,
+                    31
+                  ]
+                },
+                {
+                  "musculo": "Flexores largos de los dedos",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      29.0,
+                      50.0,
+                      34.0,
+                      52.0,
+                      5.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    44,
+                    67
+                  ]
+                }
+              ],
+              "laminas": [
+                29
+              ]
+            },
+            {
+              "pose": "nabhi-kriya-para-la-digestion-30",
+              "fase": "30 · Respiración nasal · Inspiración",
+              "musculos": [
+                {
+                  "musculo": "Diafragma",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      41.0,
+                      51.0,
+                      51.0,
+                      56.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    57,
+                    36
+                  ]
+                },
+                {
+                  "musculo": "Intercostales externos",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      54.0,
+                      46.0,
+                      64.0,
+                      51.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    72,
+                    64
+                  ]
+                },
+                {
+                  "musculo": "Flexores largos de los dedos",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      26.0,
+                      52.0,
+                      34.0,
+                      54.0,
+                      4.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    43,
+                    69
+                  ]
+                }
+              ],
+              "laminas": [
+                30
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Kriya 04 · Sat Kriya",
+      "laminas": [
+        31
+      ],
+      "tiempo": "≈ 3 min de mantra",
+      "practica": [
+        "En roca, eleva los brazos con hombros relajados. Entrelaza los dedos, extiende los índices y cruza los pulgares. Según la pauta tradicional de esta práctica, las mujeres cruzan el izquierdo sobre el derecho y los hombres al revés. Lleva la atención al entrecejo. Recoge el ombligo al cantar Sat y suéltalo en Nam. Inhala al terminar, exhala y aplica brevemente el cierre de raíz si ya lo practicas. Suelta y baja los brazos."
+      ],
+      "energia": "Sat Nam se interpreta como «verdadera identidad». La voz y el bombeo del ombligo comparten un mismo pulso. [1, 3, 5]",
+      "original_anatomia": "Sostener los brazos elevados requiere flexión de hombros y rotación superior de las escápulas. La pared abdominal alterna contracción y distensión al ritmo del mantra. [8, 9]",
+      "anatomia": "El deltoides anterior sostiene los brazos en flexión con rotación ascendente de las escápulas asistida por serrato y trapecio. Transverso y oblicuos recogen el abdomen durante Sat; el esfuerzo cede en Nam. Mantén el peso sobre los talones y evita ganar altura arqueando la espalda.",
+      "notas": [
+        [
+          "En clase",
+          "«Alarga los brazos y deja que el ombligo pulse con Sat Nam.»"
+        ],
+        [
+          "EMG relacionada",
+          "Ludewig y Cook registraron por fases serrato anterior y trapecio superior e inferior durante la elevación en el plano escapular, con distintas cargas. El gesto sentado de esta ficha se interpreta por biomecánica. [15]"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 270,
+          "leyenda_debajo": false,
+          "paneles": [
+            {
+              "pose": "nabhi-kriya-para-la-digestion-31",
+              "fase": "31 · Sat Kriya · Roca y brazos arriba",
+              "musculos": [
+                {
+                  "musculo": "Deltoides anterior",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      21,
+                      44,
+                      26,
+                      34,
+                      8
+                    ]
+                  ],
+                  "marca": [
+                    38,
+                    27
+                  ]
+                },
+                {
+                  "musculo": "Serrato anterior",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      30,
+                      49,
+                      35,
+                      59,
+                      7
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    48,
+                    42
+                  ]
+                },
+                {
+                  "musculo": "Transverso abdominal",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      36,
+                      67,
+                      49,
+                      70,
+                      7
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    58,
+                    56
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      35,
+                      55,
+                      42,
+                      66,
+                      8
+                    ]
+                  ],
+                  "marca": [
+                    54,
+                    48
+                  ]
+                }
+              ],
+              "laminas": [
+                31
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Savasana",
+      "laminas": [
+        32
+      ],
+      "tiempo": "≈ 7 min 20 s",
+      "practica": [
+        "Túmbate boca arriba. Deja que los pies caigan hacia los lados y gira las palmas hacia arriba. Cúbrete con una manta si tienes frío. Deja que el aliento recupere su propio ritmo."
+      ],
+      "energia": "Tras el esfuerzo y el canto, la atención vuelve al peso del cuerpo y a las sensaciones en reposo. [5, 10]",
+      "original_anatomia": "El suelo sostiene el tronco y las piernas. Disminuye la demanda de la musculatura postural y la respiración puede continuar sin bombeo voluntario. [8, 9]",
+      "anatomia": "El suelo recibe el peso de la pelvis y las extremidades. El diafragma y los intercostales externos expanden las costillas al inspirar; la espiración tranquila se beneficia del retroceso elástico.",
+      "notas": [
+        [
+          "En clase",
+          "«Deja caer el peso y respira sin dirigir el ritmo.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 270,
+          "leyenda_debajo": false,
+          "paneles": [
+            {
+              "pose": "nabhi-kriya-para-la-digestion-32",
+              "fase": "32 · Savasana",
+              "musculos": [
+                {
+                  "musculo": "Diafragma",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      30.0,
+                      34.0,
+                      35.0,
+                      49.0,
+                      8.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    44,
+                    24
+                  ]
+                },
+                {
+                  "musculo": "Intercostales externos",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      23.0,
+                      33.0,
+                      26.0,
+                      42.0,
+                      6.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    38,
+                    54
+                  ]
+                }
+              ],
+              "laminas": [
+                32
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Regreso y torsión tumbada",
+      "laminas": [
+        33
+      ],
+      "tiempo": "Breve · ambos lados",
+      "practica": [
+        "Mueve dedos, muñecas y tobillos. Lleva una rodilla flexionada suavemente al otro lado, vuelve al centro y cambia. Después incorpórate para meditar."
+      ],
+      "energia": "Recupera el movimiento poco a poco y conserva la atención que encontraste durante el descanso.",
+      "original_anatomia": "El gesto combina flexión de cadera con rotación del tronco. El suelo permite graduar el giro antes de volver a la posición sentada. [8, 9]",
+      "anatomia": "La rodilla cruza por aducción de cadera y la pelvis gira respecto al tórax. La gravedad asiste la bajada, los oblicuos gradúan el giro y los glúteos del lado que cruza pueden alargarse. Vuelve al centro antes de cambiar de lado.",
+      "notas": [
+        [
+          "En clase",
+          "«Deja que la rodilla caiga hasta donde los hombros sigan cómodos.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 270,
+          "leyenda_debajo": false,
+          "paneles": [
+            {
+              "pose": "nabhi-kriya-para-la-digestion-33",
+              "fase": "33 · Torsión tumbada",
+              "musculos": [
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      33.0,
+                      33.0,
+                      42.0,
+                      37.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    48,
+                    18
+                  ]
+                },
+                {
+                  "musculo": "Glúteo mayor",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      48.0,
+                      52.0,
+                      55.0,
+                      61.0,
+                      10.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    62,
+                    40
+                  ]
+                },
+                {
+                  "musculo": "Glúteo medio",
+                  "funcion": "elongación",
+                  "trazos": [
+                    [
+                      48.0,
+                      44.0,
+                      55.0,
+                      50.0,
+                      7.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    64,
+                    63
+                  ]
+                }
+              ],
+              "laminas": [
+                33
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Meditación para los nervios",
+      "laminas": [
+        34
+      ],
+      "tiempo": "≈ 6 min 30 s",
+      "practica": [
+        "Siéntate en postura fácil, con la espalda larga y los ojos apenas abiertos. En Ravi o Surya Mudra, junta las yemas del pulgar y el anular con la palma hacia delante, a la altura de la oreja. En Buddhi Mudra, junta pulgar y meñique y deja la palma hacia arriba en el regazo. La pauta tradicional coloca Ravi a la izquierda en las mujeres y a la derecha en los hombres. Respira largo, lento y sin esfuerzo. Al terminar, inhala y suelta los mudras. Deja las manos en las rodillas y observa."
+      ],
+      "energia": "Ravi se vincula simbólicamente con el Sol y la vitalidad. Buddhi se vincula con Mercurio y la comunicación. El aliento y la mirada entreabierta sostienen la atención en la quietud. [6, 7]",
+      "original_anatomia": "La mano elevada necesita sostén del hombro y el codo. La otra descansa con el antebrazo girado hacia arriba. Mantén la mandíbula y los hombros relajados. [8, 9]",
+      "anatomia": "Deltoides y flexores de codo mantienen la mano elevada con poca carga. Los músculos tenares oponen el pulgar al anular o meñique, según el mudra, con ayuda de los flexores de los dedos. En el regazo, el antebrazo supinado descansa sobre el muslo.",
+      "notas": [
+        [
+          "En clase",
+          "«Une las yemas con suavidad y deja ambos hombros tranquilos.»"
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "La mano elevada mantiene Ravi, con pulgar y anular. Buddhi une pulgar y meñique en el regazo.",
+          "alto": 164,
+          "leyenda_debajo": true,
+          "paneles": [
+            {
+              "pose": "nabhi-kriya-para-la-digestion-34",
+              "fase": "34 · Ravi y Buddhi",
+              "musculos": [
+                {
+                  "musculo": "Deltoides medio",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      67.0,
+                      37.0,
+                      74.0,
+                      43.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    56,
+                    25
+                  ]
+                },
+                {
+                  "musculo": "Bíceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      75.0,
+                      45.0,
+                      81.0,
+                      49.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    91,
+                    63
+                  ]
+                },
+                {
+                  "musculo": "Oponente y flexor corto del pulgar",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      79.0,
+                      23.0,
+                      82.0,
+                      27.0,
+                      5.0
+                    ],
+                    [
+                      48.0,
+                      79.0,
+                      53.0,
+                      79.0,
+                      4.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    92,
+                    8
+                  ]
+                },
+                {
+                  "musculo": "Diafragma",
+                  "funcion": "motor",
+                  "trazos": [
+                    [
+                      39.0,
+                      52.0,
+                      60.0,
+                      53.0,
+                      5.0
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    62,
+                    68
+                  ]
+                }
+              ],
+              "laminas": [
+                34
+              ]
+            },
+            {
+              "pose": "nabhi-kriya-para-la-digestion-34r",
+              "fase": "Detalle · Ravi",
+              "musculos": [
+                {
+                  "musculo": "Oponente y flexor corto del pulgar",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      69,
+                      64,
+                      78,
+                      48,
+                      13
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    88,
+                    44
+                  ]
+                },
+                {
+                  "musculo": "Flexores largos de los dedos",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      44,
+                      49,
+                      55,
+                      37,
+                      7
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    64,
+                    31
+                  ]
+                }
+              ],
+              "laminas": [
+                34
+              ]
+            },
+            {
+              "pose": "nabhi-kriya-para-la-digestion-34b",
+              "fase": "Detalle · Buddhi",
+              "musculos": [
+                {
+                  "musculo": "Oponente y flexor corto del pulgar",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      24,
+                      66,
+                      37,
+                      49,
+                      13
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    46,
+                    46
+                  ]
+                },
+                {
+                  "musculo": "Flexores largos de los dedos",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      43,
+                      70,
+                      64,
+                      58,
+                      8
+                    ]
+                  ],
+                  "proyeccion": true,
+                  "marca": [
+                    68,
+                    52
+                  ]
+                }
+              ],
+              "laminas": [
+                34
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "El Eterno Sol",
+      "laminas": [
+        35
+      ],
+      "tiempo": "≈ 1 min",
+      "practica": [
+        "Junta las palmas al esternón y canta El Eterno Sol. Si quieres, dedica el canto a alguien. Cierra con Sat Nam y deja reposar las manos."
+      ],
+      "energia": "La dedicatoria dirige la atención hacia otras personas y el mantra vuelve a reunir la voz y el aliento. [3, 4]",
+      "original_anatomia": "El aire sale de manera gradual al cantar. Al bajar las manos, los hombros y antebrazos pueden soltar la presión del mudra. [8, 9]",
+      "anatomia": "El pectoral mayor y los flexores de codo sostienen el gesto en el esternón. La pared abdominal puede modular la última parte de cada frase; el diafragma toma el relevo en la inspiración.",
+      "notas": [
+        [
+          "En clase",
+          "«Canta con un hilo de aire y luego deja descansar las manos.»"
+        ],
+        [
+          "Al terminar",
+          "Deja que el aliento se asiente antes de levantarte."
+        ]
+      ],
+      "mapas": [
+        {
+          "pie": "Se indican las funciones musculares de la fase ilustrada.",
+          "alto": 270,
+          "leyenda_debajo": false,
+          "paneles": [
+            {
+              "pose": "nabhi-kriya-para-la-digestion-35",
+              "fase": "35 · Oración y canto",
+              "musculos": [
+                {
+                  "musculo": "Pectoral mayor",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      52.0,
+                      40.0,
+                      65.0,
+                      40.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    70,
+                    23
+                  ]
+                },
+                {
+                  "musculo": "Bíceps braquial",
+                  "funcion": "estabilizador",
+                  "trazos": [
+                    [
+                      73.0,
+                      48.0,
+                      77.0,
+                      59.0,
+                      8.0
+                    ]
+                  ],
+                  "marca": [
+                    86,
+                    36
+                  ]
+                },
+                {
+                  "musculo": "Oblicuos abdominales",
+                  "funcion": "sinergista",
+                  "trazos": [
+                    [
+                      55.0,
+                      64.0,
+                      59.0,
+                      74.0,
+                      7.0
+                    ]
+                  ],
+                  "marca": [
+                    70,
+                    85
+                  ]
+                }
+              ],
+              "laminas": [
+                35
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "salida": "Nabhi_Kriya_para_la_digestion_Guia_A4_Anatomia.pdf"
+}
