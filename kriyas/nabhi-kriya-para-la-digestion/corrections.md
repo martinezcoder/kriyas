@@ -1,5 +1,7 @@
 # Nabhi Kriya para la digestión · edición anatómica
 
+Las láminas en blanco y negro reúnen el ciclo de bebé, vaca y perro, incluidas la preparación y la pausa. El cuadro de roca conserva el detalle de las yemas y el de meditación muestra los dos mudras.
+
 La edición compacta mantiene Savasana y la torsión de los recuadros 32–33 en la lámina. El desarrollo de ambas posturas se reúne en la sección común del libro.
 
 ## 4 de diciembre de 2026

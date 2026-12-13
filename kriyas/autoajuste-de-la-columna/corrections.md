@@ -1,5 +1,7 @@
 # Autoajuste de la columna · edición anatómica
 
+Las láminas en blanco y negro reúnen los dos lados del árbol y conservan sus dos posiciones de brazos. El cuadro de meditación presenta las cuatro fases de Adi Shakti con sus tiempos.
+
 La edición compacta mantiene el recuadro 35 de Savasana en la lámina y remite el desarrollo al libro. El balanceo de regreso se conserva como indicación de esta práctica.
 
 ## 4 de diciembre de 2026

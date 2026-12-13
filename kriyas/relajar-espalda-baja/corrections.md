@@ -1,5 +1,7 @@
 # Decisiones de esta edición
 
+- La edición de láminas 2 × 2 reúne las fases por ejercicio y conserva en el último cuadro el canto, la dedicatoria y la reverencia. Los guiones para alumnos quedan en las láminas y las fichas remiten al nuevo número de cuadro.
+
 - Gato-vaca conserva los dedos hacia delante. La variante con dedos hacia las rodillas de otra guía tiene apoyos distintos.
 - Se identifica la silla como sentadilla profunda con palmas en oración. La rana usa los dedos en el suelo y los talones juntos y altos.
 - Se representan manos atrás, candado por encima de la cabeza y manos frente al pecho como variantes distintas.
