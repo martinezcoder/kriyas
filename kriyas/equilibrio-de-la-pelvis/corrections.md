@@ -2,6 +2,8 @@
 
 Las láminas en blanco y negro reúnen por ejercicio la rueda y su variante de puente, las fases del saludo al sol y los dos lados de la cuadrupedia. La ficha de quietud sigue enlazada al cuadro de cierre.
 
+Las láminas se redibujan con los rostros sencillos y los contornos únicos de *Despertar nuestro trueno interior*. Se comprueba el apoyo de manos en gato-vaca, los pies del saludo al sol y los dos lados de la cuadrupedia.
+
 La edición compacta conserva en las láminas el reposo del recuadro 15 y Savasana y la torsión de los recuadros 31–32. La explicación común se consulta en el libro. El pistón y Balasana conservan sus fichas.
 
 ## 4 de diciembre de 2026

@@ -1,6 +1,7 @@
 # Decisiones de esta edición
 
 - La edición de láminas 2 × 2 reúne las fases por ejercicio y conserva en el último cuadro el canto, la dedicatoria y la reverencia. Los guiones para alumnos quedan en las láminas y las fichas remiten al nuevo número de cuadro.
+- Las láminas se redibujan con el modelo de *Despertar nuestro trueno interior*. En los círculos cervicales, el rostro tiene rasgos simples y la inclinación se muestra con las manos apoyadas en las rodillas. Los contornos únicos y el fondo blanco siguen el mismo criterio en las demás posturas.
 
 - Gato-vaca conserva los dedos hacia delante. La variante con dedos hacia las rodillas de otra guía tiene apoyos distintos.
 - Se identifica la silla como sentadilla profunda con palmas en oración. La rana usa los dedos en el suelo y los talones juntos y altos.

@@ -108,7 +108,16 @@ def render_plates(title, cards, common, catalog, library, style):
     ]:
         style[key] = style[parent].clone(key, textColor=black, fontSize=size, leading=leading)
     poses = {pose for card in cards for pose, _ in card["figuras"]}
-    images = {pose: figure_reader(library / catalog[pose]["archivo"], grayscale=True) for pose in poses}
+    line_files = {}
+    for pose in sorted(poses):
+        asset = catalog[pose]
+        if asset.get("archivo_lamina"):
+            line_files[pose] = library / asset["archivo_lamina"]
+        elif asset.get("dibujo_lineal"):
+            line_files[pose] = library / asset["archivo"]
+    if missing := poses - line_files.keys():
+        raise ValueError(f"Faltan dibujos de línea en «{title}»: {', '.join(sorted(missing))}")
+    images = {pose: figure_reader(path, grayscale=True) for pose, path in line_files.items()}
     areas = {}
     for page, group in enumerate(blocks(cards, CARDS_PER_PAGE)):
         upper = HEIGHT - MARGIN

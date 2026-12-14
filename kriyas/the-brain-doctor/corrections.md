@@ -2,6 +2,8 @@
 
 Las láminas en blanco y negro reúnen el bombeo y los cuatro gestos de Har Har Har Hari en un cuadro. Se conservan las pausas de Savasana, los dos mantras de la serie y el orden de escucha, canto y silencio.
 
+Las láminas se redibujan con los rostros sencillos y los contornos únicos de *Despertar nuestro trueno interior*. Se revisan los cuatro gestos de las palmadas y los apoyos de las extensiones y los impulsos.
+
 La edición compacta mantiene las pausas de Savasana de los recuadros 19, 30 y 45 y la torsión del recuadro 46 en las láminas. El desarrollo se reúne en la sección común del libro. El balanceo del recuadro 47 conserva su ficha.
 
 ## 4 de diciembre de 2026
